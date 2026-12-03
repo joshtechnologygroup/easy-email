@@ -33,9 +33,8 @@ export function SourceCodePanel() {
   const onChangeCode = useCallback(
     (event: React.FocusEvent<HTMLTextAreaElement>) => {
       try {
-        const parseValue = JSON.parse(
-          JSON.stringify(eval('(' + event.target.value + ')'))
-        ) as IBlockData;
+        // CSP: JSON.parse, not eval: the panel shows JSON, and eval is blocked without 'unsafe-eval'
+        const parseValue = JSON.parse(event.target.value) as IBlockData;
 
         const block = BlockManager.getBlockByType(parseValue.type);
         if (!block) {
