@@ -48229,10 +48229,13 @@ var OverlayScrollbars$1 = { exports: {} };
             var strReplace = "replace";
             var evalFunc = function(expression) {
               expression = String(expression);
-              if (/[^0-9eE.+\-*\/()\s]/.test(expression)) {
+              if (/[^0-9eE.+\-*\/()\s]/.test(expression) || /\+\+|--/.test(expression)) {
                 return NaN;
               }
-              var tokens = expression.match(/\d*\.?\d+(?:[eE][+-]?\d+)?|[-+*\/()]/g) || [];
+              var tokens = expression.match(/(?:\d+\.?\d*|\.\d+)(?:[eE][+-]?\d+)?|[-+*\/()]/g) || [];
+              if (tokens.join("") !== expression.replace(/\s+/g, "")) {
+                return NaN;
+              }
               var position = 0;
               var parseFactor = function() {
                 var token = tokens[position++];
@@ -48242,8 +48245,7 @@ var OverlayScrollbars$1 = { exports: {} };
                   return parseFactor();
                 if (token === "(") {
                   var inner = parseExpression();
-                  position++;
-                  return inner;
+                  return tokens[position++] === ")" ? inner : NaN;
                 }
                 return parseFloat(token);
               };
