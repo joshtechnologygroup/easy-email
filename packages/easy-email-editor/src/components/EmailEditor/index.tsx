@@ -52,6 +52,7 @@ export const EmailEditor = () => {
             <IconFont iconName='icon-editor' />
           </Stack>
         )}
+        label='Edit'
         key={ActiveTabKeys.EDIT}
       >
         <EditEmailPreview />
@@ -64,6 +65,7 @@ export const EmailEditor = () => {
           <IconFont iconName='icon-desktop' />
         </Stack>
       )}
+      label='Desktop preview'
       key={ActiveTabKeys.PC}
     >
       <DesktopEmailPreview />
@@ -75,6 +77,7 @@ export const EmailEditor = () => {
           <IconFont iconName='icon-mobile' />
         </Stack>
       )}
+      label='Mobile preview'
       key={ActiveTabKeys.MOBILE}
     >
       <MobileEmailPreview />
@@ -94,6 +97,7 @@ export const EmailEditor = () => {
         }}
       >
         <Tabs
+          ariaLabel='Email view'
           activeTab={activeTab}
           onBeforeChange={onBeforeChangeTab}
           onChange={onChangeTab}

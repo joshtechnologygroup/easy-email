@@ -14,9 +14,13 @@ export interface TabsProps {
   onBeforeChange?: (current: string, next: string) => boolean;
   defaultActiveTab?: string;
   activeTab?: string;
+  // Accessible name of the group of tab buttons
+  ariaLabel?: string;
 }
 export interface TabPaneProps {
   tab: React.ReactNode;
+  // Accessible name and tooltip of the tab button, for tabs that show only an icon
+  label?: string;
   key: string;
   style?: React.CSSProperties;
   className?: string;
@@ -52,29 +56,40 @@ const Tabs: React.FC<TabsProps> = (props) => {
     <div style={props.style} className={props.className}>
       <div className='easy-email-editor-tabWrapper'>
         <Stack distribution='equalSpacing' alignment='center'>
-          <Stack alignment='center'>
-            {React.Children.map(
-              props.children as any,
-              (item: { props: { tab: TabPaneProps; }; key: string; }, index) => {
-                return (
-                  <div
-                    key={item.key}
-                    onClick={() => onClick(item.key)}
-                    className={classnames(
-                      'easy-email-editor-tabItem',
-                      !activeTab &&
-                      index === 0 &&
-                      'easy-email-editor-tabActiveItem',
-                      activeTab === item.key &&
-                      'easy-email-editor-tabActiveItem'
-                    )}
-                  >
-                    <Button noBorder>{item.props.tab}</Button>
-                  </div>
-                );
-              }
-            )}
-          </Stack>
+          <div role='group' aria-label={props.ariaLabel}>
+            <Stack alignment='center'>
+              {React.Children.map(
+                props.children as any,
+                (item: { props: TabPaneProps; key: string; }, index) => {
+                  const isActive =
+                    (!activeTab && index === 0) || activeTab === item.key;
+                  return (
+                    <div
+                      key={item.key}
+                      onClick={() => onClick(item.key)}
+                      className={classnames(
+                        'easy-email-editor-tabItem',
+                        isActive && 'easy-email-editor-tabActiveItem'
+                      )}
+                    >
+                      <Button
+                        noBorder
+                        title={item.props.label}
+                        ariaLabel={item.props.label}
+                        ariaPressed={isActive}
+                      >
+                        {item.props.label ? (
+                          <div aria-hidden='true'>{item.props.tab}</div>
+                        ) : (
+                          item.props.tab
+                        )}
+                      </Button>
+                    </div>
+                  );
+                }
+              )}
+            </Stack>
+          </div>
           {props.tabBarMiddleContent}
           {props.tabBarExtraContent}
         </Stack>
