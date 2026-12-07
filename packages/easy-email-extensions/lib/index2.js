@@ -5500,8 +5500,8 @@ function EyeIcon$1({
 }
 function _extends() {
   _extends = Object.assign || function(target2) {
-    for (var i2 = 1; i2 < arguments.length; i2++) {
-      var source = arguments[i2];
+    for (var i = 1; i < arguments.length; i++) {
+      var source = arguments[i];
       for (var key in source) {
         if (Object.prototype.hasOwnProperty.call(source, key)) {
           target2[key] = source[key];
@@ -5517,9 +5517,9 @@ function _objectWithoutPropertiesLoose(source, excluded) {
     return {};
   var target2 = {};
   var sourceKeys = Object.keys(source);
-  var key, i2;
-  for (i2 = 0; i2 < sourceKeys.length; i2++) {
-    key = sourceKeys[i2];
+  var key, i;
+  for (i = 0; i < sourceKeys.length; i++) {
+    key = sourceKeys[i];
     if (excluded.indexOf(key) >= 0)
       continue;
     target2[key] = source[key];
@@ -5784,11 +5784,11 @@ var Transition = /* @__PURE__ */ function(_React$Component) {
   _proto.setNextCallback = function setNextCallback(callback) {
     var _this4 = this;
     var active = true;
-    this.nextCallback = function(event2) {
+    this.nextCallback = function(event) {
       if (active) {
         active = false;
         _this4.nextCallback = null;
-        callback(event2);
+        callback(event);
       }
     };
     this.nextCallback.cancel = function() {
@@ -6039,19 +6039,19 @@ function mergeChildMappings(prev, next) {
       pendingKeys.push(prevKey);
     }
   }
-  var i2;
+  var i;
   var childMapping = {};
   for (var nextKey in next) {
     if (nextKeysPending[nextKey]) {
-      for (i2 = 0; i2 < nextKeysPending[nextKey].length; i2++) {
-        var pendingNextKey = nextKeysPending[nextKey][i2];
-        childMapping[nextKeysPending[nextKey][i2]] = getValueForKey(pendingNextKey);
+      for (i = 0; i < nextKeysPending[nextKey].length; i++) {
+        var pendingNextKey = nextKeysPending[nextKey][i];
+        childMapping[nextKeysPending[nextKey][i]] = getValueForKey(pendingNextKey);
       }
     }
     childMapping[nextKey] = getValueForKey(nextKey);
   }
-  for (i2 = 0; i2 < pendingKeys.length; i2++) {
-    childMapping[pendingKeys[i2]] = getValueForKey(pendingKeys[i2]);
+  for (i = 0; i < pendingKeys.length; i++) {
+    childMapping[pendingKeys[i]] = getValueForKey(pendingKeys[i]);
   }
   return childMapping;
 }
@@ -6198,10 +6198,10 @@ var modes = {
   out: "out-in",
   in: "in-out"
 };
-var callHook = function callHook2(element, name2, cb) {
+var callHook = function callHook2(element, name, cb) {
   return function() {
     var _element$props;
-    element.props[name2] && (_element$props = element.props)[name2].apply(_element$props, arguments);
+    element.props[name] && (_element$props = element.props)[name].apply(_element$props, arguments);
     cb();
   };
 };
@@ -6357,9 +6357,9 @@ function ownKeys$B(object, enumerableOnly) {
   return keys2;
 }
 function _objectSpread$B(target2) {
-  for (var i2 = 1; i2 < arguments.length; i2++) {
-    var source = arguments[i2] != null ? arguments[i2] : {};
-    if (i2 % 2) {
+  for (var i = 1; i < arguments.length; i++) {
+    var source = arguments[i] != null ? arguments[i] : {};
+    if (i % 2) {
       ownKeys$B(Object(source), true).forEach(function(key) {
         _defineProperty$1(target2, key, source[key]);
       });
@@ -6421,9 +6421,9 @@ function ownKeys$A(object, enumerableOnly) {
   return keys2;
 }
 function _objectSpread$A(target2) {
-  for (var i2 = 1; i2 < arguments.length; i2++) {
-    var source = arguments[i2] != null ? arguments[i2] : {};
-    if (i2 % 2) {
+  for (var i = 1; i < arguments.length; i++) {
+    var source = arguments[i] != null ? arguments[i] : {};
+    if (i % 2) {
       ownKeys$A(Object(source), true).forEach(function(key) {
         _defineProperty$1(target2, key, source[key]);
       });
@@ -6485,9 +6485,9 @@ function ownKeys$z(object, enumerableOnly) {
   return keys2;
 }
 function _objectSpread$z(target2) {
-  for (var i2 = 1; i2 < arguments.length; i2++) {
-    var source = arguments[i2] != null ? arguments[i2] : {};
-    if (i2 % 2) {
+  for (var i = 1; i < arguments.length; i++) {
+    var source = arguments[i] != null ? arguments[i] : {};
+    if (i % 2) {
       ownKeys$z(Object(source), true).forEach(function(key) {
         _defineProperty$1(target2, key, source[key]);
       });
@@ -6549,9 +6549,9 @@ function ownKeys$y(object, enumerableOnly) {
   return keys2;
 }
 function _objectSpread$y(target2) {
-  for (var i2 = 1; i2 < arguments.length; i2++) {
-    var source = arguments[i2] != null ? arguments[i2] : {};
-    if (i2 % 2) {
+  for (var i = 1; i < arguments.length; i++) {
+    var source = arguments[i] != null ? arguments[i] : {};
+    if (i % 2) {
       ownKeys$y(Object(source), true).forEach(function(key) {
         _defineProperty$1(target2, key, source[key]);
       });
@@ -6613,9 +6613,9 @@ function ownKeys$x(object, enumerableOnly) {
   return keys2;
 }
 function _objectSpread$x(target2) {
-  for (var i2 = 1; i2 < arguments.length; i2++) {
-    var source = arguments[i2] != null ? arguments[i2] : {};
-    if (i2 % 2) {
+  for (var i = 1; i < arguments.length; i++) {
+    var source = arguments[i] != null ? arguments[i] : {};
+    if (i % 2) {
       ownKeys$x(Object(source), true).forEach(function(key) {
         _defineProperty$1(target2, key, source[key]);
       });
@@ -6691,16 +6691,16 @@ var __read$1j = globalThis && globalThis.__read || function(o, n) {
   var m = typeof Symbol === "function" && o[Symbol.iterator];
   if (!m)
     return o;
-  var i2 = m.call(o), r, ar = [], e;
+  var i = m.call(o), r, ar = [], e;
   try {
-    while ((n === void 0 || n-- > 0) && !(r = i2.next()).done)
+    while ((n === void 0 || n-- > 0) && !(r = i.next()).done)
       ar.push(r.value);
   } catch (error2) {
     e = { error: error2 };
   } finally {
     try {
-      if (r && !r.done && (m = i2["return"]))
-        m.call(i2);
+      if (r && !r.done && (m = i["return"]))
+        m.call(i);
     } finally {
       if (e)
         throw e.error;
@@ -6710,11 +6710,11 @@ var __read$1j = globalThis && globalThis.__read || function(o, n) {
 };
 var __spreadArray$x = globalThis && globalThis.__spreadArray || function(to, from, pack) {
   if (pack || arguments.length === 2)
-    for (var i2 = 0, l = from.length, ar; i2 < l; i2++) {
-      if (ar || !(i2 in from)) {
+    for (var i = 0, l = from.length, ar; i < l; i++) {
+      if (ar || !(i in from)) {
         if (!ar)
-          ar = Array.prototype.slice.call(from, 0, i2);
-        ar[i2] = from[i2];
+          ar = Array.prototype.slice.call(from, 0, i);
+        ar[i] = from[i];
       }
     }
   return to.concat(ar || Array.prototype.slice.call(from));
@@ -6726,8 +6726,8 @@ function cs$1() {
   }
   var length2 = args.length;
   var classNames = [];
-  var _loop_1 = function(i3) {
-    var v = args[i3];
+  var _loop_1 = function(i2) {
+    var v = args[i2];
     if (!v) {
       return "continue";
     }
@@ -6744,8 +6744,8 @@ function cs$1() {
     } else
       ;
   };
-  for (var i2 = 0; i2 < length2; i2++) {
-    _loop_1(i2);
+  for (var i = 0; i < length2; i++) {
+    _loop_1(i);
   }
   return __spreadArray$x([], __read$1j(new Set(classNames)), false).join(" ");
 }
@@ -6755,21 +6755,21 @@ var dayjs_min = { exports: {} };
   !function(t2, e) {
     module.exports = e();
   }(commonjsGlobal, function() {
-    var t2 = 1e3, e = 6e4, n = 36e5, r = "millisecond", i2 = "second", s = "minute", u = "hour", a = "day", o = "week", f = "month", h = "quarter", c = "year", d = "date", $ = "Invalid Date", l = /^(\d{4})[-/]?(\d{1,2})?[-/]?(\d{0,2})[Tt\s]*(\d{1,2})?:?(\d{1,2})?:?(\d{1,2})?[.:]?(\d+)?$/, y = /\[([^\]]+)]|Y{1,4}|M{1,4}|D{1,2}|d{1,4}|H{1,2}|h{1,2}|a|A|m{1,2}|s{1,2}|Z{1,2}|SSS/g, M = { name: "en", weekdays: "Sunday_Monday_Tuesday_Wednesday_Thursday_Friday_Saturday".split("_"), months: "January_February_March_April_May_June_July_August_September_October_November_December".split("_") }, m = function(t3, e2, n2) {
+    var t2 = 1e3, e = 6e4, n = 36e5, r = "millisecond", i = "second", s = "minute", u = "hour", a = "day", o = "week", f = "month", h = "quarter", c = "year", d = "date", $ = "Invalid Date", l = /^(\d{4})[-/]?(\d{1,2})?[-/]?(\d{0,2})[Tt\s]*(\d{1,2})?:?(\d{1,2})?:?(\d{1,2})?[.:]?(\d+)?$/, y = /\[([^\]]+)]|Y{1,4}|M{1,4}|D{1,2}|d{1,4}|H{1,2}|h{1,2}|a|A|m{1,2}|s{1,2}|Z{1,2}|SSS/g, M = { name: "en", weekdays: "Sunday_Monday_Tuesday_Wednesday_Thursday_Friday_Saturday".split("_"), months: "January_February_March_April_May_June_July_August_September_October_November_December".split("_") }, m = function(t3, e2, n2) {
       var r2 = String(t3);
       return !r2 || r2.length >= e2 ? t3 : "" + Array(e2 + 1 - r2.length).join(n2) + t3;
     }, g = { s: m, z: function(t3) {
-      var e2 = -t3.utcOffset(), n2 = Math.abs(e2), r2 = Math.floor(n2 / 60), i3 = n2 % 60;
-      return (e2 <= 0 ? "+" : "-") + m(r2, 2, "0") + ":" + m(i3, 2, "0");
+      var e2 = -t3.utcOffset(), n2 = Math.abs(e2), r2 = Math.floor(n2 / 60), i2 = n2 % 60;
+      return (e2 <= 0 ? "+" : "-") + m(r2, 2, "0") + ":" + m(i2, 2, "0");
     }, m: function t3(e2, n2) {
       if (e2.date() < n2.date())
         return -t3(n2, e2);
-      var r2 = 12 * (n2.year() - e2.year()) + (n2.month() - e2.month()), i3 = e2.clone().add(r2, f), s2 = n2 - i3 < 0, u2 = e2.clone().add(r2 + (s2 ? -1 : 1), f);
-      return +(-(r2 + (n2 - i3) / (s2 ? i3 - u2 : u2 - i3)) || 0);
+      var r2 = 12 * (n2.year() - e2.year()) + (n2.month() - e2.month()), i2 = e2.clone().add(r2, f), s2 = n2 - i2 < 0, u2 = e2.clone().add(r2 + (s2 ? -1 : 1), f);
+      return +(-(r2 + (n2 - i2) / (s2 ? i2 - u2 : u2 - i2)) || 0);
     }, a: function(t3) {
       return t3 < 0 ? Math.ceil(t3) || 0 : Math.floor(t3);
     }, p: function(t3) {
-      return { M: f, y: c, w: o, d: a, D: d, h: u, m: s, s: i2, ms: r, Q: h }[t3] || String(t3 || "").toLowerCase().replace(/s$/, "");
+      return { M: f, y: c, w: o, d: a, D: d, h: u, m: s, s: i, ms: r, Q: h }[t3] || String(t3 || "").toLowerCase().replace(/s$/, "");
     }, u: function(t3) {
       return t3 === void 0;
     } }, D = "en", v = {};
@@ -6783,8 +6783,8 @@ var dayjs_min = { exports: {} };
       if (typeof t3 == "string")
         v[t3] && (r2 = t3), e2 && (v[t3] = e2, r2 = t3);
       else {
-        var i3 = t3.name;
-        v[i3] = t3, r2 = i3;
+        var i2 = t3.name;
+        v[i2] = t3, r2 = i2;
       }
       return !n2 && r2 && (D = r2), r2 || !n2 && D;
     }, w = function(t3, e2) {
@@ -6813,8 +6813,8 @@ var dayjs_min = { exports: {} };
           if (typeof e2 == "string" && !/Z$/i.test(e2)) {
             var r2 = e2.match(l);
             if (r2) {
-              var i3 = r2[2] - 1 || 0, s2 = (r2[7] || "0").substring(0, 3);
-              return n2 ? new Date(Date.UTC(r2[1], i3, r2[3] || 1, r2[4] || 0, r2[5] || 0, r2[6] || 0, s2)) : new Date(r2[1], i3, r2[3] || 1, r2[4] || 0, r2[5] || 0, r2[6] || 0, s2);
+              var i2 = r2[2] - 1 || 0, s2 = (r2[7] || "0").substring(0, 3);
+              return n2 ? new Date(Date.UTC(r2[1], i2, r2[3] || 1, r2[4] || 0, r2[5] || 0, r2[6] || 0, s2)) : new Date(r2[1], i2, r2[3] || 1, r2[4] || 0, r2[5] || 0, r2[6] || 0, s2);
             }
           }
           return new Date(e2);
@@ -6841,8 +6841,8 @@ var dayjs_min = { exports: {} };
         return this.$d.getTime();
       }, m2.startOf = function(t3, e2) {
         var n2 = this, r2 = !!O.u(e2) || e2, h2 = O.p(t3), $2 = function(t4, e3) {
-          var i3 = O.w(n2.$u ? Date.UTC(n2.$y, e3, t4) : new Date(n2.$y, e3, t4), n2);
-          return r2 ? i3 : i3.endOf(a);
+          var i2 = O.w(n2.$u ? Date.UTC(n2.$y, e3, t4) : new Date(n2.$y, e3, t4), n2);
+          return r2 ? i2 : i2.endOf(a);
         }, l2 = function(t4, e3) {
           return O.w(n2.toDate()[t4].apply(n2.toDate("s"), (r2 ? [0, 0, 0, 0] : [23, 59, 59, 999]).slice(e3)), n2);
         }, y2 = this.$W, M3 = this.$M, m3 = this.$D, g2 = "set" + (this.$u ? "UTC" : "");
@@ -6861,7 +6861,7 @@ var dayjs_min = { exports: {} };
             return l2(g2 + "Minutes", 1);
           case s:
             return l2(g2 + "Seconds", 2);
-          case i2:
+          case i:
             return l2(g2 + "Milliseconds", 3);
           default:
             return this.clone();
@@ -6869,7 +6869,7 @@ var dayjs_min = { exports: {} };
       }, m2.endOf = function(t3) {
         return this.startOf(t3, false);
       }, m2.$set = function(t3, e2) {
-        var n2, o2 = O.p(t3), h2 = "set" + (this.$u ? "UTC" : ""), $2 = (n2 = {}, n2[a] = h2 + "Date", n2[d] = h2 + "Date", n2[f] = h2 + "Month", n2[c] = h2 + "FullYear", n2[u] = h2 + "Hours", n2[s] = h2 + "Minutes", n2[i2] = h2 + "Seconds", n2[r] = h2 + "Milliseconds", n2)[o2], l2 = o2 === a ? this.$D + (e2 - this.$W) : e2;
+        var n2, o2 = O.p(t3), h2 = "set" + (this.$u ? "UTC" : ""), $2 = (n2 = {}, n2[a] = h2 + "Date", n2[d] = h2 + "Date", n2[f] = h2 + "Month", n2[c] = h2 + "FullYear", n2[u] = h2 + "Hours", n2[s] = h2 + "Minutes", n2[i] = h2 + "Seconds", n2[r] = h2 + "Milliseconds", n2)[o2], l2 = o2 === a ? this.$D + (e2 - this.$W) : e2;
         if (o2 === f || o2 === c) {
           var y2 = this.clone().set(d, 1);
           y2.$d[$2](l2), y2.init(), this.$d = y2.set(d, Math.min(this.$D, y2.daysInMonth())).$d;
@@ -6895,7 +6895,7 @@ var dayjs_min = { exports: {} };
           return y2(1);
         if (l2 === o)
           return y2(7);
-        var M3 = (d2 = {}, d2[s] = e, d2[u] = n, d2[i2] = t2, d2)[l2] || 1, m3 = this.$d.getTime() + r2 * M3;
+        var M3 = (d2 = {}, d2[s] = e, d2[u] = n, d2[i] = t2, d2)[l2] || 1, m3 = this.$d.getTime() + r2 * M3;
         return O.w(m3, this);
       }, m2.subtract = function(t3, e2) {
         return this.add(-1 * t3, e2);
@@ -6903,22 +6903,22 @@ var dayjs_min = { exports: {} };
         var e2 = this, n2 = this.$locale();
         if (!this.isValid())
           return n2.invalidDate || $;
-        var r2 = t3 || "YYYY-MM-DDTHH:mm:ssZ", i3 = O.z(this), s2 = this.$H, u2 = this.$m, a2 = this.$M, o2 = n2.weekdays, f2 = n2.months, h2 = function(t4, n3, i4, s3) {
-          return t4 && (t4[n3] || t4(e2, r2)) || i4[n3].substr(0, s3);
+        var r2 = t3 || "YYYY-MM-DDTHH:mm:ssZ", i2 = O.z(this), s2 = this.$H, u2 = this.$m, a2 = this.$M, o2 = n2.weekdays, f2 = n2.months, h2 = function(t4, n3, i3, s3) {
+          return t4 && (t4[n3] || t4(e2, r2)) || i3[n3].substr(0, s3);
         }, c2 = function(t4) {
           return O.s(s2 % 12 || 12, t4, "0");
         }, d2 = n2.meridiem || function(t4, e3, n3) {
           var r3 = t4 < 12 ? "AM" : "PM";
           return n3 ? r3.toLowerCase() : r3;
-        }, l2 = { YY: String(this.$y).slice(-2), YYYY: this.$y, M: a2 + 1, MM: O.s(a2 + 1, 2, "0"), MMM: h2(n2.monthsShort, a2, f2, 3), MMMM: h2(f2, a2), D: this.$D, DD: O.s(this.$D, 2, "0"), d: String(this.$W), dd: h2(n2.weekdaysMin, this.$W, o2, 2), ddd: h2(n2.weekdaysShort, this.$W, o2, 3), dddd: o2[this.$W], H: String(s2), HH: O.s(s2, 2, "0"), h: c2(1), hh: c2(2), a: d2(s2, u2, true), A: d2(s2, u2, false), m: String(u2), mm: O.s(u2, 2, "0"), s: String(this.$s), ss: O.s(this.$s, 2, "0"), SSS: O.s(this.$ms, 3, "0"), Z: i3 };
+        }, l2 = { YY: String(this.$y).slice(-2), YYYY: this.$y, M: a2 + 1, MM: O.s(a2 + 1, 2, "0"), MMM: h2(n2.monthsShort, a2, f2, 3), MMMM: h2(f2, a2), D: this.$D, DD: O.s(this.$D, 2, "0"), d: String(this.$W), dd: h2(n2.weekdaysMin, this.$W, o2, 2), ddd: h2(n2.weekdaysShort, this.$W, o2, 3), dddd: o2[this.$W], H: String(s2), HH: O.s(s2, 2, "0"), h: c2(1), hh: c2(2), a: d2(s2, u2, true), A: d2(s2, u2, false), m: String(u2), mm: O.s(u2, 2, "0"), s: String(this.$s), ss: O.s(this.$s, 2, "0"), SSS: O.s(this.$ms, 3, "0"), Z: i2 };
         return r2.replace(y, function(t4, e3) {
-          return e3 || l2[t4] || i3.replace(":", "");
+          return e3 || l2[t4] || i2.replace(":", "");
         });
       }, m2.utcOffset = function() {
         return 15 * -Math.round(this.$d.getTimezoneOffset() / 15);
       }, m2.diff = function(r2, d2, $2) {
         var l2, y2 = O.p(d2), M3 = w(r2), m3 = (M3.utcOffset() - this.utcOffset()) * e, g2 = this - M3, D2 = O.m(this, M3);
-        return D2 = (l2 = {}, l2[c] = D2 / 12, l2[f] = D2, l2[h] = D2 / 3, l2[o] = (g2 - m3) / 6048e5, l2[a] = (g2 - m3) / 864e5, l2[u] = g2 / n, l2[s] = g2 / e, l2[i2] = g2 / t2, l2)[y2] || g2, $2 ? D2 : O.a(D2);
+        return D2 = (l2 = {}, l2[c] = D2 / 12, l2[f] = D2, l2[h] = D2 / 3, l2[o] = (g2 - m3) / 6048e5, l2[a] = (g2 - m3) / 864e5, l2[u] = g2 / n, l2[s] = g2 / e, l2[i] = g2 / t2, l2)[y2] || g2, $2 ? D2 : O.a(D2);
       }, m2.daysInMonth = function() {
         return this.endOf(f).$D;
       }, m2.$locale = function() {
@@ -6940,7 +6940,7 @@ var dayjs_min = { exports: {} };
         return this.$d.toUTCString();
       }, M2;
     }(), b = _.prototype;
-    return w.prototype = b, [["$ms", r], ["$s", i2], ["$m", s], ["$H", u], ["$W", a], ["$M", f], ["$y", c], ["$D", d]].forEach(function(t3) {
+    return w.prototype = b, [["$ms", r], ["$s", i], ["$m", s], ["$H", u], ["$W", a], ["$M", f], ["$y", c], ["$D", d]].forEach(function(t3) {
       b[t3[1]] = function(e2) {
         return this.$g(e2, t3[0], t3[1]);
       };
@@ -7270,8 +7270,8 @@ function hsltorgb(hsl) {
   }
   var t1 = 2 * l - t2;
   var rgb = [0, 0, 0];
-  for (var i2 = 0; i2 < 3; i2++) {
-    t3 = h + 1 / 3 * -(i2 - 1);
+  for (var i = 0; i < 3; i++) {
+    t3 = h + 1 / 3 * -(i - 1);
     if (t3 < 0) {
       t3++;
     }
@@ -7287,7 +7287,7 @@ function hsltorgb(hsl) {
     } else {
       val = t1;
     }
-    rgb[i2] = val * 255;
+    rgb[i] = val * 255;
   }
   return rgb;
 }
@@ -7314,8 +7314,8 @@ var __extends$b = globalThis && globalThis.__extends || function() {
 }();
 var __assign$1O = globalThis && globalThis.__assign || function() {
   __assign$1O = Object.assign || function(t2) {
-    for (var s, i2 = 1, n = arguments.length; i2 < n; i2++) {
-      s = arguments[i2];
+    for (var s, i = 1, n = arguments.length; i < n; i++) {
+      s = arguments[i];
       for (var p in s)
         if (Object.prototype.hasOwnProperty.call(s, p))
           t2[p] = s[p];
@@ -7408,9 +7408,9 @@ function ownKeys$w(object, enumerableOnly) {
   return keys2;
 }
 function _objectSpread$w(target2) {
-  for (var i2 = 1; i2 < arguments.length; i2++) {
-    var source = arguments[i2] != null ? arguments[i2] : {};
-    if (i2 % 2) {
+  for (var i = 1; i < arguments.length; i++) {
+    var source = arguments[i] != null ? arguments[i] : {};
+    if (i % 2) {
       ownKeys$w(Object(source), true).forEach(function(key) {
         _defineProperty$1(target2, key, source[key]);
       });
@@ -7456,8 +7456,8 @@ IconLoading.displayName = "IconLoading";
 var IconLoading$1 = IconLoading;
 var __assign$1N = globalThis && globalThis.__assign || function() {
   __assign$1N = Object.assign || function(t2) {
-    for (var s, i2 = 1, n = arguments.length; i2 < n; i2++) {
-      s = arguments[i2];
+    for (var s, i = 1, n = arguments.length; i < n; i++) {
+      s = arguments[i];
       for (var p in s)
         if (Object.prototype.hasOwnProperty.call(s, p))
           t2[p] = s[p];
@@ -7472,9 +7472,9 @@ var __rest$R = globalThis && globalThis.__rest || function(s, e) {
     if (Object.prototype.hasOwnProperty.call(s, p) && e.indexOf(p) < 0)
       t2[p] = s[p];
   if (s != null && typeof Object.getOwnPropertySymbols === "function")
-    for (var i2 = 0, p = Object.getOwnPropertySymbols(s); i2 < p.length; i2++) {
-      if (e.indexOf(p[i2]) < 0 && Object.prototype.propertyIsEnumerable.call(s, p[i2]))
-        t2[p[i2]] = s[p[i2]];
+    for (var i = 0, p = Object.getOwnPropertySymbols(s); i < p.length; i++) {
+      if (e.indexOf(p[i]) < 0 && Object.prototype.propertyIsEnumerable.call(s, p[i]))
+        t2[p[i]] = s[p[i]];
     }
   return t2;
 };
@@ -7624,8 +7624,8 @@ var __extends$9 = globalThis && globalThis.__extends || function() {
 }();
 var __assign$1M = globalThis && globalThis.__assign || function() {
   __assign$1M = Object.assign || function(t2) {
-    for (var s, i2 = 1, n = arguments.length; i2 < n; i2++) {
-      s = arguments[i2];
+    for (var s, i = 1, n = arguments.length; i < n; i++) {
+      s = arguments[i];
       for (var p in s)
         if (Object.prototype.hasOwnProperty.call(s, p))
           t2[p] = s[p];
@@ -7765,8 +7765,8 @@ var __extends$8 = globalThis && globalThis.__extends || function() {
 }();
 var __assign$1L = globalThis && globalThis.__assign || function() {
   __assign$1L = Object.assign || function(t2) {
-    for (var s, i2 = 1, n = arguments.length; i2 < n; i2++) {
-      s = arguments[i2];
+    for (var s, i = 1, n = arguments.length; i < n; i++) {
+      s = arguments[i];
       for (var p in s)
         if (Object.prototype.hasOwnProperty.call(s, p))
           t2[p] = s[p];
@@ -7900,9 +7900,9 @@ function ownKeys$v(object, enumerableOnly) {
   return keys2;
 }
 function _objectSpread$v(target2) {
-  for (var i2 = 1; i2 < arguments.length; i2++) {
-    var source = arguments[i2] != null ? arguments[i2] : {};
-    if (i2 % 2) {
+  for (var i = 1; i < arguments.length; i++) {
+    var source = arguments[i] != null ? arguments[i] : {};
+    if (i % 2) {
       ownKeys$v(Object(source), true).forEach(function(key) {
         _defineProperty$1(target2, key, source[key]);
       });
@@ -7948,8 +7948,8 @@ IconEmpty.displayName = "IconEmpty";
 var IconEmpty$1 = IconEmpty;
 var __assign$1K = globalThis && globalThis.__assign || function() {
   __assign$1K = Object.assign || function(t2) {
-    for (var s, i2 = 1, n = arguments.length; i2 < n; i2++) {
-      s = arguments[i2];
+    for (var s, i = 1, n = arguments.length; i < n; i++) {
+      s = arguments[i];
       for (var p in s)
         if (Object.prototype.hasOwnProperty.call(s, p))
           t2[p] = s[p];
@@ -7969,8 +7969,8 @@ function omit$1(obj, keys2) {
 }
 var __assign$1J = globalThis && globalThis.__assign || function() {
   __assign$1J = Object.assign || function(t2) {
-    for (var s, i2 = 1, n = arguments.length; i2 < n; i2++) {
-      s = arguments[i2];
+    for (var s, i = 1, n = arguments.length; i < n; i++) {
+      s = arguments[i];
       for (var p in s)
         if (Object.prototype.hasOwnProperty.call(s, p))
           t2[p] = s[p];
@@ -8010,8 +8010,8 @@ EmptyComponent.displayName = "Empty";
 var Empty$1 = memo(EmptyComponent);
 var __assign$1I = globalThis && globalThis.__assign || function() {
   __assign$1I = Object.assign || function(t2) {
-    for (var s, i2 = 1, n = arguments.length; i2 < n; i2++) {
-      s = arguments[i2];
+    for (var s, i = 1, n = arguments.length; i < n; i++) {
+      s = arguments[i];
       for (var p in s)
         if (Object.prototype.hasOwnProperty.call(s, p))
           t2[p] = s[p];
@@ -8039,8 +8039,8 @@ var getModalConfig = function() {
 var destroyList = [];
 var __assign$1H = globalThis && globalThis.__assign || function() {
   __assign$1H = Object.assign || function(t2) {
-    for (var s, i2 = 1, n = arguments.length; i2 < n; i2++) {
-      s = arguments[i2];
+    for (var s, i = 1, n = arguments.length; i < n; i++) {
+      s = arguments[i];
       for (var p in s)
         if (Object.prototype.hasOwnProperty.call(s, p))
           t2[p] = s[p];
@@ -8380,7 +8380,7 @@ function alignNearest(scrollingEdgeStart, scrollingEdgeEnd, scrollingSize, scrol
   return 0;
 }
 var compute = function(target2, options2) {
-  var scrollMode = options2.scrollMode, block2 = options2.block, inline = options2.inline, boundary = options2.boundary, skipOverflowHiddenElements = options2.skipOverflowHiddenElements;
+  var scrollMode = options2.scrollMode, block = options2.block, inline = options2.inline, boundary = options2.boundary, skipOverflowHiddenElements = options2.skipOverflowHiddenElements;
   var checkBoundary2 = typeof boundary === "function" ? boundary : function(node) {
     return node !== boundary;
   };
@@ -8408,7 +8408,7 @@ var compute = function(target2, options2) {
   var viewportX = window.scrollX || pageXOffset;
   var viewportY = window.scrollY || pageYOffset;
   var _target$getBoundingCl = target2.getBoundingClientRect(), targetHeight = _target$getBoundingCl.height, targetWidth = _target$getBoundingCl.width, targetTop = _target$getBoundingCl.top, targetRight = _target$getBoundingCl.right, targetBottom = _target$getBoundingCl.bottom, targetLeft = _target$getBoundingCl.left;
-  var targetBlock = block2 === "start" || block2 === "nearest" ? targetTop : block2 === "end" ? targetBottom : targetTop + targetHeight / 2;
+  var targetBlock = block === "start" || block === "nearest" ? targetTop : block === "end" ? targetBottom : targetTop + targetHeight / 2;
   var targetInline = inline === "center" ? targetLeft + targetWidth / 2 : inline === "end" ? targetRight : targetLeft;
   var computations = [];
   for (var index2 = 0; index2 < frames.length; index2++) {
@@ -8427,11 +8427,11 @@ var compute = function(target2, options2) {
     var scrollbarWidth = "offsetWidth" in frame ? frame.offsetWidth - frame.clientWidth - borderLeft - borderRight : 0;
     var scrollbarHeight = "offsetHeight" in frame ? frame.offsetHeight - frame.clientHeight - borderTop - borderBottom : 0;
     if (scrollingElement === frame) {
-      if (block2 === "start") {
+      if (block === "start") {
         blockScroll = targetBlock;
-      } else if (block2 === "end") {
+      } else if (block === "end") {
         blockScroll = targetBlock - viewportHeight;
-      } else if (block2 === "nearest") {
+      } else if (block === "nearest") {
         blockScroll = alignNearest(viewportY, viewportY + viewportHeight, viewportHeight, borderTop, borderBottom, viewportY + targetBlock, viewportY + targetBlock + targetHeight, targetHeight);
       } else {
         blockScroll = targetBlock - viewportHeight / 2;
@@ -8448,11 +8448,11 @@ var compute = function(target2, options2) {
       blockScroll = Math.max(0, blockScroll + viewportY);
       inlineScroll = Math.max(0, inlineScroll + viewportX);
     } else {
-      if (block2 === "start") {
+      if (block === "start") {
         blockScroll = targetBlock - _top - borderTop;
-      } else if (block2 === "end") {
+      } else if (block === "end") {
         blockScroll = targetBlock - bottom + borderBottom + scrollbarHeight;
-      } else if (block2 === "nearest") {
+      } else if (block === "nearest") {
         blockScroll = alignNearest(_top, bottom, _height, borderTop, borderBottom + scrollbarHeight, targetBlock, targetBlock + targetHeight, targetHeight);
       } else {
         blockScroll = targetBlock - (_top + _height / 2) + scrollbarHeight / 2;
@@ -8566,16 +8566,16 @@ var on = function() {
   if (isServerRendering) {
     return NOOP;
   }
-  return function(element, event2, handler, options2) {
-    element && element.addEventListener(event2, handler, options2 || false);
+  return function(element, event, handler, options2) {
+    element && element.addEventListener(event, handler, options2 || false);
   };
 }();
 var off = function() {
   if (isServerRendering) {
     return NOOP;
   }
-  return function(element, event2, handler, options2) {
-    element && element.removeEventListener(event2, handler, options2 || false);
+  return function(element, event, handler, options2) {
+    element && element.removeEventListener(event, handler, options2 || false);
   };
 }();
 var contains = function(root2, ele) {
@@ -8644,16 +8644,16 @@ var __read$1i = globalThis && globalThis.__read || function(o, n) {
   var m = typeof Symbol === "function" && o[Symbol.iterator];
   if (!m)
     return o;
-  var i2 = m.call(o), r, ar = [], e;
+  var i = m.call(o), r, ar = [], e;
   try {
-    while ((n === void 0 || n-- > 0) && !(r = i2.next()).done)
+    while ((n === void 0 || n-- > 0) && !(r = i.next()).done)
       ar.push(r.value);
   } catch (error2) {
     e = { error: error2 };
   } finally {
     try {
-      if (r && !r.done && (m = i2["return"]))
-        m.call(i2);
+      if (r && !r.done && (m = i["return"]))
+        m.call(i);
     } finally {
       if (e)
         throw e.error;
@@ -8663,11 +8663,11 @@ var __read$1i = globalThis && globalThis.__read || function(o, n) {
 };
 var __spreadArray$w = globalThis && globalThis.__spreadArray || function(to, from, pack) {
   if (pack || arguments.length === 2)
-    for (var i2 = 0, l = from.length, ar; i2 < l; i2++) {
-      if (ar || !(i2 in from)) {
+    for (var i = 0, l = from.length, ar; i < l; i++) {
+      if (ar || !(i in from)) {
         if (!ar)
-          ar = Array.prototype.slice.call(from, 0, i2);
-        ar[i2] = from[i2];
+          ar = Array.prototype.slice.call(from, 0, i);
+        ar[i] = from[i];
       }
     }
   return to.concat(ar || Array.prototype.slice.call(from));
@@ -9389,16 +9389,16 @@ var __read$1h = globalThis && globalThis.__read || function(o, n) {
   var m = typeof Symbol === "function" && o[Symbol.iterator];
   if (!m)
     return o;
-  var i2 = m.call(o), r, ar = [], e;
+  var i = m.call(o), r, ar = [], e;
   try {
-    while ((n === void 0 || n-- > 0) && !(r = i2.next()).done)
+    while ((n === void 0 || n-- > 0) && !(r = i.next()).done)
       ar.push(r.value);
   } catch (error2) {
     e = { error: error2 };
   } finally {
     try {
-      if (r && !r.done && (m = i2["return"]))
-        m.call(i2);
+      if (r && !r.done && (m = i["return"]))
+        m.call(i);
     } finally {
       if (e)
         throw e.error;
@@ -9445,8 +9445,8 @@ GroupComponent.displayName = "ButtonGroup";
 var Group$6 = GroupComponent;
 var __assign$1G = globalThis && globalThis.__assign || function() {
   __assign$1G = Object.assign || function(t2) {
-    for (var s, i2 = 1, n = arguments.length; i2 < n; i2++) {
-      s = arguments[i2];
+    for (var s, i = 1, n = arguments.length; i < n; i++) {
+      s = arguments[i];
       for (var p in s)
         if (Object.prototype.hasOwnProperty.call(s, p))
           t2[p] = s[p];
@@ -9461,9 +9461,9 @@ var __rest$Q = globalThis && globalThis.__rest || function(s, e) {
     if (Object.prototype.hasOwnProperty.call(s, p) && e.indexOf(p) < 0)
       t2[p] = s[p];
   if (s != null && typeof Object.getOwnPropertySymbols === "function")
-    for (var i2 = 0, p = Object.getOwnPropertySymbols(s); i2 < p.length; i2++) {
-      if (e.indexOf(p[i2]) < 0 && Object.prototype.propertyIsEnumerable.call(s, p[i2]))
-        t2[p[i2]] = s[p[i2]];
+    for (var i = 0, p = Object.getOwnPropertySymbols(s); i < p.length; i++) {
+      if (e.indexOf(p[i]) < 0 && Object.prototype.propertyIsEnumerable.call(s, p[i]))
+        t2[p[i]] = s[p[i]];
     }
   return t2;
 };
@@ -9471,16 +9471,16 @@ var __read$1g = globalThis && globalThis.__read || function(o, n) {
   var m = typeof Symbol === "function" && o[Symbol.iterator];
   if (!m)
     return o;
-  var i2 = m.call(o), r, ar = [], e;
+  var i = m.call(o), r, ar = [], e;
   try {
-    while ((n === void 0 || n-- > 0) && !(r = i2.next()).done)
+    while ((n === void 0 || n-- > 0) && !(r = i.next()).done)
       ar.push(r.value);
   } catch (error2) {
     e = { error: error2 };
   } finally {
     try {
-      if (r && !r.done && (m = i2["return"]))
-        m.call(i2);
+      if (r && !r.done && (m = i["return"]))
+        m.call(i);
     } finally {
       if (e)
         throw e.error;
@@ -9536,12 +9536,12 @@ function Button$3(baseProps, ref) {
   var prefixCls2 = getPrefixCls("btn");
   var _type = type === "default" ? "secondary" : type;
   var classNames = cs$1(prefixCls2, prefixCls2 + "-" + _type, prefixCls2 + "-size-" + (size || ctxSize), prefixCls2 + "-shape-" + shape, (_a = {}, _a[prefixCls2 + "-long"] = long, _a[prefixCls2 + "-status-" + status] = status, _a[prefixCls2 + "-loading-fixed-width"] = loadingFixedWidth, _a[prefixCls2 + "-loading"] = loading, _a[prefixCls2 + "-link"] = href, _a[prefixCls2 + "-icon-only"] = iconOnly || !children && children !== 0 && iconNode, _a[prefixCls2 + "-disabled"] = disabled, _a[prefixCls2 + "-two-chinese-chars"] = isTwoCNChar, _a[prefixCls2 + "-rtl"] = rtl, _a), className);
-  var handleClick = function(event2) {
+  var handleClick = function(event) {
     if (loading) {
-      typeof (event2 === null || event2 === void 0 ? void 0 : event2.preventDefault) === "function" && event2.preventDefault();
+      typeof (event === null || event === void 0 ? void 0 : event.preventDefault) === "function" && event.preventDefault();
       return;
     }
-    onClick && onClick(event2);
+    onClick && onClick(event);
   };
   var InnerContent = React__default.createElement(React__default.Fragment, null, iconNode, processChildren$1(children));
   if (href) {
@@ -9575,9 +9575,9 @@ function ownKeys$u(object, enumerableOnly) {
   return keys2;
 }
 function _objectSpread$u(target2) {
-  for (var i2 = 1; i2 < arguments.length; i2++) {
-    var source = arguments[i2] != null ? arguments[i2] : {};
-    if (i2 % 2) {
+  for (var i = 1; i < arguments.length; i++) {
+    var source = arguments[i] != null ? arguments[i] : {};
+    if (i % 2) {
       ownKeys$u(Object(source), true).forEach(function(key) {
         _defineProperty$1(target2, key, source[key]);
       });
@@ -9625,16 +9625,16 @@ var __read$1f = globalThis && globalThis.__read || function(o, n) {
   var m = typeof Symbol === "function" && o[Symbol.iterator];
   if (!m)
     return o;
-  var i2 = m.call(o), r, ar = [], e;
+  var i = m.call(o), r, ar = [], e;
   try {
-    while ((n === void 0 || n-- > 0) && !(r = i2.next()).done)
+    while ((n === void 0 || n-- > 0) && !(r = i.next()).done)
       ar.push(r.value);
   } catch (error2) {
     e = { error: error2 };
   } finally {
     try {
-      if (r && !r.done && (m = i2["return"]))
-        m.call(i2);
+      if (r && !r.done && (m = i["return"]))
+        m.call(i);
     } finally {
       if (e)
         throw e.error;
@@ -9660,8 +9660,8 @@ function useMergeValue(defaultStateValue, props) {
 }
 var __assign$1F = globalThis && globalThis.__assign || function() {
   __assign$1F = Object.assign || function(t2) {
-    for (var s, i2 = 1, n = arguments.length; i2 < n; i2++) {
-      s = arguments[i2];
+    for (var s, i = 1, n = arguments.length; i < n; i++) {
+      s = arguments[i];
       for (var p in s)
         if (Object.prototype.hasOwnProperty.call(s, p))
           t2[p] = s[p];
@@ -9676,9 +9676,9 @@ var __rest$P = globalThis && globalThis.__rest || function(s, e) {
     if (Object.prototype.hasOwnProperty.call(s, p) && e.indexOf(p) < 0)
       t2[p] = s[p];
   if (s != null && typeof Object.getOwnPropertySymbols === "function")
-    for (var i2 = 0, p = Object.getOwnPropertySymbols(s); i2 < p.length; i2++) {
-      if (e.indexOf(p[i2]) < 0 && Object.prototype.propertyIsEnumerable.call(s, p[i2]))
-        t2[p[i2]] = s[p[i2]];
+    for (var i = 0, p = Object.getOwnPropertySymbols(s); i < p.length; i++) {
+      if (e.indexOf(p[i]) < 0 && Object.prototype.propertyIsEnumerable.call(s, p[i]))
+        t2[p[i]] = s[p[i]];
     }
   return t2;
 };
@@ -9686,16 +9686,16 @@ var __read$1e = globalThis && globalThis.__read || function(o, n) {
   var m = typeof Symbol === "function" && o[Symbol.iterator];
   if (!m)
     return o;
-  var i2 = m.call(o), r, ar = [], e;
+  var i = m.call(o), r, ar = [], e;
   try {
-    while ((n === void 0 || n-- > 0) && !(r = i2.next()).done)
+    while ((n === void 0 || n-- > 0) && !(r = i.next()).done)
       ar.push(r.value);
   } catch (error2) {
     e = { error: error2 };
   } finally {
     try {
-      if (r && !r.done && (m = i2["return"]))
-        m.call(i2);
+      if (r && !r.done && (m = i["return"]))
+        m.call(i);
     } finally {
       if (e)
         throw e.error;
@@ -9848,16 +9848,16 @@ var __read$1d = globalThis && globalThis.__read || function(o, n) {
   var m = typeof Symbol === "function" && o[Symbol.iterator];
   if (!m)
     return o;
-  var i2 = m.call(o), r, ar = [], e;
+  var i = m.call(o), r, ar = [], e;
   try {
-    while ((n === void 0 || n-- > 0) && !(r = i2.next()).done)
+    while ((n === void 0 || n-- > 0) && !(r = i.next()).done)
       ar.push(r.value);
   } catch (error2) {
     e = { error: error2 };
   } finally {
     try {
-      if (r && !r.done && (m = i2["return"]))
-        m.call(i2);
+      if (r && !r.done && (m = i["return"]))
+        m.call(i);
     } finally {
       if (e)
         throw e.error;
@@ -9910,8 +9910,8 @@ function useComposition(_a) {
 }
 var __assign$1E = globalThis && globalThis.__assign || function() {
   __assign$1E = Object.assign || function(t2) {
-    for (var s, i2 = 1, n = arguments.length; i2 < n; i2++) {
-      s = arguments[i2];
+    for (var s, i = 1, n = arguments.length; i < n; i++) {
+      s = arguments[i];
       for (var p in s)
         if (Object.prototype.hasOwnProperty.call(s, p))
           t2[p] = s[p];
@@ -9926,9 +9926,9 @@ var __rest$O = globalThis && globalThis.__rest || function(s, e) {
     if (Object.prototype.hasOwnProperty.call(s, p) && e.indexOf(p) < 0)
       t2[p] = s[p];
   if (s != null && typeof Object.getOwnPropertySymbols === "function")
-    for (var i2 = 0, p = Object.getOwnPropertySymbols(s); i2 < p.length; i2++) {
-      if (e.indexOf(p[i2]) < 0 && Object.prototype.propertyIsEnumerable.call(s, p[i2]))
-        t2[p[i2]] = s[p[i2]];
+    for (var i = 0, p = Object.getOwnPropertySymbols(s); i < p.length; i++) {
+      if (e.indexOf(p[i]) < 0 && Object.prototype.propertyIsEnumerable.call(s, p[i]))
+        t2[p[i]] = s[p[i]];
     }
   return t2;
 };
@@ -9936,16 +9936,16 @@ var __read$1c = globalThis && globalThis.__read || function(o, n) {
   var m = typeof Symbol === "function" && o[Symbol.iterator];
   if (!m)
     return o;
-  var i2 = m.call(o), r, ar = [], e;
+  var i = m.call(o), r, ar = [], e;
   try {
-    while ((n === void 0 || n-- > 0) && !(r = i2.next()).done)
+    while ((n === void 0 || n-- > 0) && !(r = i.next()).done)
       ar.push(r.value);
   } catch (error2) {
     e = { error: error2 };
   } finally {
     try {
-      if (r && !r.done && (m = i2["return"]))
-        m.call(i2);
+      if (r && !r.done && (m = i["return"]))
+        m.call(i);
     } finally {
       if (e)
         throw e.error;
@@ -10054,9 +10054,9 @@ function ownKeys$t(object, enumerableOnly) {
   return keys2;
 }
 function _objectSpread$t(target2) {
-  for (var i2 = 1; i2 < arguments.length; i2++) {
-    var source = arguments[i2] != null ? arguments[i2] : {};
-    if (i2 % 2) {
+  for (var i = 1; i < arguments.length; i++) {
+    var source = arguments[i] != null ? arguments[i] : {};
+    if (i % 2) {
       ownKeys$t(Object(source), true).forEach(function(key) {
         _defineProperty$1(target2, key, source[key]);
       });
@@ -10117,9 +10117,9 @@ function ownKeys$s(object, enumerableOnly) {
   return keys2;
 }
 function _objectSpread$s(target2) {
-  for (var i2 = 1; i2 < arguments.length; i2++) {
-    var source = arguments[i2] != null ? arguments[i2] : {};
-    if (i2 % 2) {
+  for (var i = 1; i < arguments.length; i++) {
+    var source = arguments[i] != null ? arguments[i] : {};
+    if (i % 2) {
       ownKeys$s(Object(source), true).forEach(function(key) {
         _defineProperty$1(target2, key, source[key]);
       });
@@ -10167,8 +10167,8 @@ IconEyeInvisible.displayName = "IconEyeInvisible";
 var IconEyeInvisible$1 = IconEyeInvisible;
 var __assign$1D = globalThis && globalThis.__assign || function() {
   __assign$1D = Object.assign || function(t2) {
-    for (var s, i2 = 1, n = arguments.length; i2 < n; i2++) {
-      s = arguments[i2];
+    for (var s, i = 1, n = arguments.length; i < n; i++) {
+      s = arguments[i];
       for (var p in s)
         if (Object.prototype.hasOwnProperty.call(s, p))
           t2[p] = s[p];
@@ -10183,9 +10183,9 @@ var __rest$N = globalThis && globalThis.__rest || function(s, e) {
     if (Object.prototype.hasOwnProperty.call(s, p) && e.indexOf(p) < 0)
       t2[p] = s[p];
   if (s != null && typeof Object.getOwnPropertySymbols === "function")
-    for (var i2 = 0, p = Object.getOwnPropertySymbols(s); i2 < p.length; i2++) {
-      if (e.indexOf(p[i2]) < 0 && Object.prototype.propertyIsEnumerable.call(s, p[i2]))
-        t2[p[i2]] = s[p[i2]];
+    for (var i = 0, p = Object.getOwnPropertySymbols(s); i < p.length; i++) {
+      if (e.indexOf(p[i]) < 0 && Object.prototype.propertyIsEnumerable.call(s, p[i]))
+        t2[p[i]] = s[p[i]];
     }
   return t2;
 };
@@ -10193,16 +10193,16 @@ var __read$1b = globalThis && globalThis.__read || function(o, n) {
   var m = typeof Symbol === "function" && o[Symbol.iterator];
   if (!m)
     return o;
-  var i2 = m.call(o), r, ar = [], e;
+  var i = m.call(o), r, ar = [], e;
   try {
-    while ((n === void 0 || n-- > 0) && !(r = i2.next()).done)
+    while ((n === void 0 || n-- > 0) && !(r = i.next()).done)
       ar.push(r.value);
   } catch (error2) {
     e = { error: error2 };
   } finally {
     try {
-      if (r && !r.done && (m = i2["return"]))
-        m.call(i2);
+      if (r && !r.done && (m = i["return"]))
+        m.call(i);
     } finally {
       if (e)
         throw e.error;
@@ -10255,8 +10255,8 @@ Password.defaultProps = {
 var Password$1 = Password;
 var __assign$1C = globalThis && globalThis.__assign || function() {
   __assign$1C = Object.assign || function(t2) {
-    for (var s, i2 = 1, n = arguments.length; i2 < n; i2++) {
-      s = arguments[i2];
+    for (var s, i = 1, n = arguments.length; i < n; i++) {
+      s = arguments[i];
       for (var p in s)
         if (Object.prototype.hasOwnProperty.call(s, p))
           t2[p] = s[p];
@@ -10271,9 +10271,9 @@ var __rest$M = globalThis && globalThis.__rest || function(s, e) {
     if (Object.prototype.hasOwnProperty.call(s, p) && e.indexOf(p) < 0)
       t2[p] = s[p];
   if (s != null && typeof Object.getOwnPropertySymbols === "function")
-    for (var i2 = 0, p = Object.getOwnPropertySymbols(s); i2 < p.length; i2++) {
-      if (e.indexOf(p[i2]) < 0 && Object.prototype.propertyIsEnumerable.call(s, p[i2]))
-        t2[p[i2]] = s[p[i2]];
+    for (var i = 0, p = Object.getOwnPropertySymbols(s); i < p.length; i++) {
+      if (e.indexOf(p[i]) < 0 && Object.prototype.propertyIsEnumerable.call(s, p[i]))
+        t2[p[i]] = s[p[i]];
     }
   return t2;
 };
@@ -10345,8 +10345,8 @@ InputComponent.displayName = "InputComponent";
 var InputComponent$1 = InputComponent;
 var __assign$1B = globalThis && globalThis.__assign || function() {
   __assign$1B = Object.assign || function(t2) {
-    for (var s, i2 = 1, n = arguments.length; i2 < n; i2++) {
-      s = arguments[i2];
+    for (var s, i = 1, n = arguments.length; i < n; i++) {
+      s = arguments[i];
       for (var p in s)
         if (Object.prototype.hasOwnProperty.call(s, p))
           t2[p] = s[p];
@@ -10361,9 +10361,9 @@ var __rest$L = globalThis && globalThis.__rest || function(s, e) {
     if (Object.prototype.hasOwnProperty.call(s, p) && e.indexOf(p) < 0)
       t2[p] = s[p];
   if (s != null && typeof Object.getOwnPropertySymbols === "function")
-    for (var i2 = 0, p = Object.getOwnPropertySymbols(s); i2 < p.length; i2++) {
-      if (e.indexOf(p[i2]) < 0 && Object.prototype.propertyIsEnumerable.call(s, p[i2]))
-        t2[p[i2]] = s[p[i2]];
+    for (var i = 0, p = Object.getOwnPropertySymbols(s); i < p.length; i++) {
+      if (e.indexOf(p[i]) < 0 && Object.prototype.propertyIsEnumerable.call(s, p[i]))
+        t2[p[i]] = s[p[i]];
     }
   return t2;
 };
@@ -10379,8 +10379,8 @@ Group$3.displayName = "InputGroup";
 var Group$4 = Group$3;
 var __assign$1A = globalThis && globalThis.__assign || function() {
   __assign$1A = Object.assign || function(t2) {
-    for (var s, i2 = 1, n = arguments.length; i2 < n; i2++) {
-      s = arguments[i2];
+    for (var s, i = 1, n = arguments.length; i < n; i++) {
+      s = arguments[i];
       for (var p in s)
         if (Object.prototype.hasOwnProperty.call(s, p))
           t2[p] = s[p];
@@ -10393,16 +10393,16 @@ var __read$1a = globalThis && globalThis.__read || function(o, n) {
   var m = typeof Symbol === "function" && o[Symbol.iterator];
   if (!m)
     return o;
-  var i2 = m.call(o), r, ar = [], e;
+  var i = m.call(o), r, ar = [], e;
   try {
-    while ((n === void 0 || n-- > 0) && !(r = i2.next()).done)
+    while ((n === void 0 || n-- > 0) && !(r = i.next()).done)
       ar.push(r.value);
   } catch (error2) {
     e = { error: error2 };
   } finally {
     try {
-      if (r && !r.done && (m = i2["return"]))
-        m.call(i2);
+      if (r && !r.done && (m = i["return"]))
+        m.call(i);
     } finally {
       if (e)
         throw e.error;
@@ -10514,8 +10514,8 @@ var Portal$3 = function(props) {
 var Portal$4 = Portal$3;
 var __assign$1z = globalThis && globalThis.__assign || function() {
   __assign$1z = Object.assign || function(t2) {
-    for (var s, i2 = 1, n = arguments.length; i2 < n; i2++) {
-      s = arguments[i2];
+    for (var s, i = 1, n = arguments.length; i < n; i++) {
+      s = arguments[i];
       for (var p in s)
         if (Object.prototype.hasOwnProperty.call(s, p))
           t2[p] = s[p];
@@ -10791,8 +10791,8 @@ var getStyle$1 = function(props, content, child, mountContainer, mouseLocation) 
 };
 var __assign$1y = globalThis && globalThis.__assign || function() {
   __assign$1y = Object.assign || function(t2) {
-    for (var s, i2 = 1, n = arguments.length; i2 < n; i2++) {
-      s = arguments[i2];
+    for (var s, i = 1, n = arguments.length; i < n; i++) {
+      s = arguments[i];
       for (var p in s)
         if (Object.prototype.hasOwnProperty.call(s, p))
           t2[p] = s[p];
@@ -10834,8 +10834,8 @@ var __extends$6 = globalThis && globalThis.__extends || function() {
 }();
 var __assign$1x = globalThis && globalThis.__assign || function() {
   __assign$1x = Object.assign || function(t2) {
-    for (var s, i2 = 1, n = arguments.length; i2 < n; i2++) {
-      s = arguments[i2];
+    for (var s, i = 1, n = arguments.length; i < n; i++) {
+      s = arguments[i];
       for (var p in s)
         if (Object.prototype.hasOwnProperty.call(s, p))
           t2[p] = s[p];
@@ -11564,8 +11564,8 @@ var Trigger = function(_super) {
 var Trigger$1 = Trigger;
 var __assign$1w = globalThis && globalThis.__assign || function() {
   __assign$1w = Object.assign || function(t2) {
-    for (var s, i2 = 1, n = arguments.length; i2 < n; i2++) {
-      s = arguments[i2];
+    for (var s, i = 1, n = arguments.length; i < n; i++) {
+      s = arguments[i];
       for (var p in s)
         if (Object.prototype.hasOwnProperty.call(s, p))
           t2[p] = s[p];
@@ -11580,9 +11580,9 @@ var __rest$K = globalThis && globalThis.__rest || function(s, e) {
     if (Object.prototype.hasOwnProperty.call(s, p) && e.indexOf(p) < 0)
       t2[p] = s[p];
   if (s != null && typeof Object.getOwnPropertySymbols === "function")
-    for (var i2 = 0, p = Object.getOwnPropertySymbols(s); i2 < p.length; i2++) {
-      if (e.indexOf(p[i2]) < 0 && Object.prototype.propertyIsEnumerable.call(s, p[i2]))
-        t2[p[i2]] = s[p[i2]];
+    for (var i = 0, p = Object.getOwnPropertySymbols(s); i < p.length; i++) {
+      if (e.indexOf(p[i]) < 0 && Object.prototype.propertyIsEnumerable.call(s, p[i]))
+        t2[p[i]] = s[p[i]];
     }
   return t2;
 };
@@ -11599,16 +11599,16 @@ var __read$19 = globalThis && globalThis.__read || function(o, n) {
   var m = typeof Symbol === "function" && o[Symbol.iterator];
   if (!m)
     return o;
-  var i2 = m.call(o), r, ar = [], e;
+  var i = m.call(o), r, ar = [], e;
   try {
-    while ((n === void 0 || n-- > 0) && !(r = i2.next()).done)
+    while ((n === void 0 || n-- > 0) && !(r = i.next()).done)
       ar.push(r.value);
   } catch (error2) {
     e = { error: error2 };
   } finally {
     try {
-      if (r && !r.done && (m = i2["return"]))
-        m.call(i2);
+      if (r && !r.done && (m = i["return"]))
+        m.call(i);
     } finally {
       if (e)
         throw e.error;
@@ -11618,11 +11618,11 @@ var __read$19 = globalThis && globalThis.__read || function(o, n) {
 };
 var __spreadArray$v = globalThis && globalThis.__spreadArray || function(to, from, pack) {
   if (pack || arguments.length === 2)
-    for (var i2 = 0, l = from.length, ar; i2 < l; i2++) {
-      if (ar || !(i2 in from)) {
+    for (var i = 0, l = from.length, ar; i < l; i++) {
+      if (ar || !(i in from)) {
         if (!ar)
-          ar = Array.prototype.slice.call(from, 0, i2);
-        ar[i2] = from[i2];
+          ar = Array.prototype.slice.call(from, 0, i);
+        ar[i] = from[i];
       }
     }
   return to.concat(ar || Array.prototype.slice.call(from));
@@ -11688,16 +11688,16 @@ var __read$18 = globalThis && globalThis.__read || function(o, n) {
   var m = typeof Symbol === "function" && o[Symbol.iterator];
   if (!m)
     return o;
-  var i2 = m.call(o), r, ar = [], e;
+  var i = m.call(o), r, ar = [], e;
   try {
-    while ((n === void 0 || n-- > 0) && !(r = i2.next()).done)
+    while ((n === void 0 || n-- > 0) && !(r = i.next()).done)
       ar.push(r.value);
   } catch (error2) {
     e = { error: error2 };
   } finally {
     try {
-      if (r && !r.done && (m = i2["return"]))
-        m.call(i2);
+      if (r && !r.done && (m = i["return"]))
+        m.call(i);
     } finally {
       if (e)
         throw e.error;
@@ -11707,11 +11707,11 @@ var __read$18 = globalThis && globalThis.__read || function(o, n) {
 };
 var __spreadArray$u = globalThis && globalThis.__spreadArray || function(to, from, pack) {
   if (pack || arguments.length === 2)
-    for (var i2 = 0, l = from.length, ar; i2 < l; i2++) {
-      if (ar || !(i2 in from)) {
+    for (var i = 0, l = from.length, ar; i < l; i++) {
+      if (ar || !(i in from)) {
         if (!ar)
-          ar = Array.prototype.slice.call(from, 0, i2);
-        ar[i2] = from[i2];
+          ar = Array.prototype.slice.call(from, 0, i);
+        ar[i] = from[i];
       }
     }
   return to.concat(ar || Array.prototype.slice.call(from));
@@ -11799,8 +11799,8 @@ function IconCheck(_a) {
 }
 var __assign$1v = globalThis && globalThis.__assign || function() {
   __assign$1v = Object.assign || function(t2) {
-    for (var s, i2 = 1, n = arguments.length; i2 < n; i2++) {
-      s = arguments[i2];
+    for (var s, i = 1, n = arguments.length; i < n; i++) {
+      s = arguments[i];
       for (var p in s)
         if (Object.prototype.hasOwnProperty.call(s, p))
           t2[p] = s[p];
@@ -11815,9 +11815,9 @@ var __rest$J = globalThis && globalThis.__rest || function(s, e) {
     if (Object.prototype.hasOwnProperty.call(s, p) && e.indexOf(p) < 0)
       t2[p] = s[p];
   if (s != null && typeof Object.getOwnPropertySymbols === "function")
-    for (var i2 = 0, p = Object.getOwnPropertySymbols(s); i2 < p.length; i2++) {
-      if (e.indexOf(p[i2]) < 0 && Object.prototype.propertyIsEnumerable.call(s, p[i2]))
-        t2[p[i2]] = s[p[i2]];
+    for (var i = 0, p = Object.getOwnPropertySymbols(s); i < p.length; i++) {
+      if (e.indexOf(p[i]) < 0 && Object.prototype.propertyIsEnumerable.call(s, p[i]))
+        t2[p[i]] = s[p[i]];
     }
   return t2;
 };
@@ -11825,16 +11825,16 @@ var __read$17 = globalThis && globalThis.__read || function(o, n) {
   var m = typeof Symbol === "function" && o[Symbol.iterator];
   if (!m)
     return o;
-  var i2 = m.call(o), r, ar = [], e;
+  var i = m.call(o), r, ar = [], e;
   try {
-    while ((n === void 0 || n-- > 0) && !(r = i2.next()).done)
+    while ((n === void 0 || n-- > 0) && !(r = i.next()).done)
       ar.push(r.value);
   } catch (error2) {
     e = { error: error2 };
   } finally {
     try {
-      if (r && !r.done && (m = i2["return"]))
-        m.call(i2);
+      if (r && !r.done && (m = i["return"]))
+        m.call(i);
     } finally {
       if (e)
         throw e.error;
@@ -11902,8 +11902,8 @@ CheckboxComponent.useCheckbox = useCheckbox$1;
 var Checkbox$1 = CheckboxComponent;
 var __assign$1u = globalThis && globalThis.__assign || function() {
   __assign$1u = Object.assign || function(t2) {
-    for (var s, i2 = 1, n = arguments.length; i2 < n; i2++) {
-      s = arguments[i2];
+    for (var s, i = 1, n = arguments.length; i < n; i++) {
+      s = arguments[i];
       for (var p in s)
         if (Object.prototype.hasOwnProperty.call(s, p))
           t2[p] = s[p];
@@ -11918,9 +11918,9 @@ var __rest$I = globalThis && globalThis.__rest || function(s, e) {
     if (Object.prototype.hasOwnProperty.call(s, p) && e.indexOf(p) < 0)
       t2[p] = s[p];
   if (s != null && typeof Object.getOwnPropertySymbols === "function")
-    for (var i2 = 0, p = Object.getOwnPropertySymbols(s); i2 < p.length; i2++) {
-      if (e.indexOf(p[i2]) < 0 && Object.prototype.propertyIsEnumerable.call(s, p[i2]))
-        t2[p[i2]] = s[p[i2]];
+    for (var i = 0, p = Object.getOwnPropertySymbols(s); i < p.length; i++) {
+      if (e.indexOf(p[i]) < 0 && Object.prototype.propertyIsEnumerable.call(s, p[i]))
+        t2[p[i]] = s[p[i]];
     }
   return t2;
 };
@@ -11930,15 +11930,15 @@ function Option$2(props, ref) {
   var value = "value" in props ? propValue : "" + propChildren;
   var childNode = "children" in props ? propChildren : "" + propValue;
   var isChecked = _isMultipleMode ? _valueSelect.indexOf(value) !== -1 : _valueSelect === value;
-  var optionLabelProps = __assign$1u({ style, className: cs$1(prefixCls2 + "-option", (_a = {}, _a[prefixCls2 + "-option-selected"] = isChecked, _a[prefixCls2 + "-option-disabled"] = disabled, _a[prefixCls2 + "-option-hover"] = value === _valueActive, _a[prefixCls2 + "-option-empty"] = !childNode && childNode !== 0, _a), className), onMouseEnter: function(event2) {
+  var optionLabelProps = __assign$1u({ style, className: cs$1(prefixCls2 + "-option", (_a = {}, _a[prefixCls2 + "-option-selected"] = isChecked, _a[prefixCls2 + "-option-disabled"] = disabled, _a[prefixCls2 + "-option-hover"] = value === _valueActive, _a[prefixCls2 + "-option-empty"] = !childNode && childNode !== 0, _a), className), onMouseEnter: function(event) {
     _onMouseEnter && _onMouseEnter(value);
-    rest.onMouseEnter && rest.onMouseEnter(event2);
-  }, onMouseLeave: function(event2) {
+    rest.onMouseEnter && rest.onMouseEnter(event);
+  }, onMouseLeave: function(event) {
     _onMouseLeave && _onMouseLeave();
-    rest.onMouseLeave && rest.onMouseLeave(event2);
-  }, onClick: function(event2) {
+    rest.onMouseLeave && rest.onMouseLeave(event);
+  }, onClick: function(event) {
     _onClick && _onClick(value, disabled);
-    rest.onClick && rest.onClick(event2);
+    rest.onClick && rest.onClick(event);
   } }, omit$1(rest, ["_key", "extra", "isSelectOption", "onClick", "onMouseEnter", "onMouseLeave"]));
   var wrapperProps = {
     ref,
@@ -11972,19 +11972,19 @@ function getHotkeyHandler(hotkeyMap) {
     hotkey = typeof hotkey === "number" ? { code: hotkey } : hotkey;
     map[stringifyHotkey(hotkey)] = callback;
   });
-  return function(event2) {
+  return function(event) {
     var key = stringifyHotkey({
-      code: event2.keyCode || event2.which,
-      ctrl: !!event2.ctrlKey,
-      shift: !!event2.shiftKey,
-      alt: !!event2.altKey,
-      meta: !!event2.metaKey
+      code: event.keyCode || event.which,
+      ctrl: !!event.ctrlKey,
+      shift: !!event.shiftKey,
+      alt: !!event.altKey,
+      meta: !!event.metaKey
     });
     var callback = map[key];
     if (callback) {
-      event2.stopPropagation();
-      if (callback(event2) === false) {
-        event2.preventDefault();
+      event.stopPropagation();
+      if (callback(event) === false) {
+        event.preventDefault();
       }
     }
   };
@@ -12003,9 +12003,9 @@ function ownKeys$r(object, enumerableOnly) {
   return keys2;
 }
 function _objectSpread$r(target2) {
-  for (var i2 = 1; i2 < arguments.length; i2++) {
-    var source = arguments[i2] != null ? arguments[i2] : {};
-    if (i2 % 2) {
+  for (var i = 1; i < arguments.length; i++) {
+    var source = arguments[i] != null ? arguments[i] : {};
+    if (i % 2) {
       ownKeys$r(Object(source), true).forEach(function(key) {
         _defineProperty$1(target2, key, source[key]);
       });
@@ -12063,9 +12063,9 @@ function ownKeys$q(object, enumerableOnly) {
   return keys2;
 }
 function _objectSpread$q(target2) {
-  for (var i2 = 1; i2 < arguments.length; i2++) {
-    var source = arguments[i2] != null ? arguments[i2] : {};
-    if (i2 % 2) {
+  for (var i = 1; i < arguments.length; i++) {
+    var source = arguments[i] != null ? arguments[i] : {};
+    if (i % 2) {
       ownKeys$q(Object(source), true).forEach(function(key) {
         _defineProperty$1(target2, key, source[key]);
       });
@@ -12111,8 +12111,8 @@ IconExpand.displayName = "IconExpand";
 var IconExpand$1 = IconExpand;
 var __assign$1t = globalThis && globalThis.__assign || function() {
   __assign$1t = Object.assign || function(t2) {
-    for (var s, i2 = 1, n = arguments.length; i2 < n; i2++) {
-      s = arguments[i2];
+    for (var s, i = 1, n = arguments.length; i < n; i++) {
+      s = arguments[i];
       for (var p in s)
         if (Object.prototype.hasOwnProperty.call(s, p))
           t2[p] = s[p];
@@ -12127,9 +12127,9 @@ var __rest$H = globalThis && globalThis.__rest || function(s, e) {
     if (Object.prototype.hasOwnProperty.call(s, p) && e.indexOf(p) < 0)
       t2[p] = s[p];
   if (s != null && typeof Object.getOwnPropertySymbols === "function")
-    for (var i2 = 0, p = Object.getOwnPropertySymbols(s); i2 < p.length; i2++) {
-      if (e.indexOf(p[i2]) < 0 && Object.prototype.propertyIsEnumerable.call(s, p[i2]))
-        t2[p[i2]] = s[p[i2]];
+    for (var i = 0, p = Object.getOwnPropertySymbols(s); i < p.length; i++) {
+      if (e.indexOf(p[i]) < 0 && Object.prototype.propertyIsEnumerable.call(s, p[i]))
+        t2[p[i]] = s[p[i]];
     }
   return t2;
 };
@@ -12137,16 +12137,16 @@ var __read$16 = globalThis && globalThis.__read || function(o, n) {
   var m = typeof Symbol === "function" && o[Symbol.iterator];
   if (!m)
     return o;
-  var i2 = m.call(o), r, ar = [], e;
+  var i = m.call(o), r, ar = [], e;
   try {
-    while ((n === void 0 || n-- > 0) && !(r = i2.next()).done)
+    while ((n === void 0 || n-- > 0) && !(r = i.next()).done)
       ar.push(r.value);
   } catch (error2) {
     e = { error: error2 };
   } finally {
     try {
-      if (r && !r.done && (m = i2["return"]))
-        m.call(i2);
+      if (r && !r.done && (m = i["return"]))
+        m.call(i);
     } finally {
       if (e)
         throw e.error;
@@ -12225,16 +12225,16 @@ var __read$15 = globalThis && globalThis.__read || function(o, n) {
   var m = typeof Symbol === "function" && o[Symbol.iterator];
   if (!m)
     return o;
-  var i2 = m.call(o), r, ar = [], e;
+  var i = m.call(o), r, ar = [], e;
   try {
-    while ((n === void 0 || n-- > 0) && !(r = i2.next()).done)
+    while ((n === void 0 || n-- > 0) && !(r = i.next()).done)
       ar.push(r.value);
   } catch (error2) {
     e = { error: error2 };
   } finally {
     try {
-      if (r && !r.done && (m = i2["return"]))
-        m.call(i2);
+      if (r && !r.done && (m = i["return"]))
+        m.call(i);
     } finally {
       if (e)
         throw e.error;
@@ -12262,46 +12262,46 @@ function Item$6(props) {
       }, 1e3);
     }
   }, [dragStatus]);
-  return React__default.createElement("li", { draggable: true, ref: refItem, style, className: cs$1(prefixCls2 + "-item", (_a = {}, _a[prefixCls2 + "-item-" + dragStatus] = dragStatus !== "none", _a[prefixCls2 + "-item-gap-" + dragPosition] = dragPosition, _a[prefixCls2 + "-item-disabled"] = disabled, _a[prefixCls2 + "-item-dragover"] = dragOver, _a)), onDragStart: function(event2) {
-    event2.stopPropagation();
+  return React__default.createElement("li", { draggable: true, ref: refItem, style, className: cs$1(prefixCls2 + "-item", (_a = {}, _a[prefixCls2 + "-item-" + dragStatus] = dragStatus !== "none", _a[prefixCls2 + "-item-gap-" + dragPosition] = dragPosition, _a[prefixCls2 + "-item-disabled"] = disabled, _a[prefixCls2 + "-item-dragover"] = dragOver, _a)), onDragStart: function(event) {
+    event.stopPropagation();
     setDragStatus("dragging");
     try {
-      event2.dataTransfer.setData("text/plain", "");
+      event.dataTransfer.setData("text/plain", "");
     } catch (error2) {
     }
-    onDragStart && onDragStart(event2);
-  }, onDragEnd: function(event2) {
-    event2.stopPropagation();
+    onDragStart && onDragStart(event);
+  }, onDragEnd: function(event) {
+    event.stopPropagation();
     setDragOver(false);
     setDragStatus("dragged");
-    onDragEnd && onDragEnd(event2);
-  }, onDragOver: function(event2) {
+    onDragEnd && onDragEnd(event);
+  }, onDragOver: function(event) {
     if (droppable) {
-      event2.stopPropagation();
-      event2.preventDefault();
+      event.stopPropagation();
+      event.preventDefault();
       var rect = refItem.current.getBoundingClientRect();
       if (direction === "vertical") {
-        setDragPosition(event2.pageY > window.pageYOffset + rect.top + rect.height / 2 ? "bottom" : "top");
+        setDragPosition(event.pageY > window.pageYOffset + rect.top + rect.height / 2 ? "bottom" : "top");
       } else {
-        setDragPosition(event2.pageX > window.pageXOffset + rect.left + rect.width / 2 ? "right" : "left");
+        setDragPosition(event.pageX > window.pageXOffset + rect.left + rect.width / 2 ? "right" : "left");
       }
       setDragOver(true);
-      onDragOver && onDragOver(event2);
+      onDragOver && onDragOver(event);
     }
-  }, onDragLeave: function(event2) {
+  }, onDragLeave: function(event) {
     if (droppable) {
-      event2.stopPropagation();
+      event.stopPropagation();
       setDragOver(false);
-      onDragLeave && onDragLeave(event2);
+      onDragLeave && onDragLeave(event);
     }
-  }, onDrop: function(event2) {
+  }, onDrop: function(event) {
     if (droppable) {
-      event2.stopPropagation();
-      event2.preventDefault();
+      event.stopPropagation();
+      event.preventDefault();
       setDragOver(false);
       setDragPosition(null);
       setDragStatus("none");
-      onDrop && onDrop(event2, dragPosition);
+      onDrop && onDrop(event, dragPosition);
     }
   } }, children);
 }
@@ -12312,16 +12312,16 @@ var __read$14 = globalThis && globalThis.__read || function(o, n) {
   var m = typeof Symbol === "function" && o[Symbol.iterator];
   if (!m)
     return o;
-  var i2 = m.call(o), r, ar = [], e;
+  var i = m.call(o), r, ar = [], e;
   try {
-    while ((n === void 0 || n-- > 0) && !(r = i2.next()).done)
+    while ((n === void 0 || n-- > 0) && !(r = i.next()).done)
       ar.push(r.value);
   } catch (error2) {
     e = { error: error2 };
   } finally {
     try {
-      if (r && !r.done && (m = i2["return"]))
-        m.call(i2);
+      if (r && !r.done && (m = i["return"]))
+        m.call(i);
     } finally {
       if (e)
         throw e.error;
@@ -12353,8 +12353,8 @@ Draggable.defaultProps = {
 };
 var __assign$1s = globalThis && globalThis.__assign || function() {
   __assign$1s = Object.assign || function(t2) {
-    for (var s, i2 = 1, n = arguments.length; i2 < n; i2++) {
-      s = arguments[i2];
+    for (var s, i = 1, n = arguments.length; i < n; i++) {
+      s = arguments[i];
       for (var p in s)
         if (Object.prototype.hasOwnProperty.call(s, p))
           t2[p] = s[p];
@@ -12470,16 +12470,16 @@ var __read$13 = globalThis && globalThis.__read || function(o, n) {
   var m = typeof Symbol === "function" && o[Symbol.iterator];
   if (!m)
     return o;
-  var i2 = m.call(o), r, ar = [], e;
+  var i = m.call(o), r, ar = [], e;
   try {
-    while ((n === void 0 || n-- > 0) && !(r = i2.next()).done)
+    while ((n === void 0 || n-- > 0) && !(r = i.next()).done)
       ar.push(r.value);
   } catch (error2) {
     e = { error: error2 };
   } finally {
     try {
-      if (r && !r.done && (m = i2["return"]))
-        m.call(i2);
+      if (r && !r.done && (m = i["return"]))
+        m.call(i);
     } finally {
       if (e)
         throw e.error;
@@ -12489,11 +12489,11 @@ var __read$13 = globalThis && globalThis.__read || function(o, n) {
 };
 var __spreadArray$t = globalThis && globalThis.__spreadArray || function(to, from, pack) {
   if (pack || arguments.length === 2)
-    for (var i2 = 0, l = from.length, ar; i2 < l; i2++) {
-      if (ar || !(i2 in from)) {
+    for (var i = 0, l = from.length, ar; i < l; i++) {
+      if (ar || !(i in from)) {
         if (!ar)
-          ar = Array.prototype.slice.call(from, 0, i2);
-        ar[i2] = from[i2];
+          ar = Array.prototype.slice.call(from, 0, i);
+        ar[i] = from[i];
       }
     }
   return to.concat(ar || Array.prototype.slice.call(from));
@@ -12571,19 +12571,19 @@ function InputTag(baseProps, ref) {
       return x.value;
     }), reason);
   };
-  var tagCloseHandler = function(itemValue, index2, event2) {
-    onRemove && onRemove(itemValue, index2, event2);
+  var tagCloseHandler = function(itemValue, index2, event) {
+    onRemove && onRemove(itemValue, index2, event);
     valueChangeHandler(__spreadArray$t(__spreadArray$t([], __read$13(value.slice(0, index2)), false), __read$13(value.slice(index2 + 1)), false), "remove");
   };
   var hotkeyHandler = getHotkeyHandler(new Map([
     [
       Backspace.code,
-      function(event2) {
-        if (!event2.target.value && value.length) {
+      function(event) {
+        if (!event.target.value && value.length) {
           for (var index2 = value.length - 1; index2 >= 0; index2--) {
             var itemValue = value[index2];
             if (itemValue.closable !== false) {
-              tagCloseHandler(itemValue, index2, event2);
+              tagCloseHandler(itemValue, index2, event);
               return;
             }
           }
@@ -12628,8 +12628,8 @@ function InputTag(baseProps, ref) {
     var _a2;
     var itemValue = item2.value, label = item2.label;
     var closable = !readOnly && !disabled && item2.closable !== false;
-    var onClose = function(event2) {
-      tagCloseHandler(item2, index2, event2);
+    var onClose = function(event) {
+      tagCloseHandler(item2, index2, event);
     };
     if (renderTag) {
       return renderTag({
@@ -12650,12 +12650,12 @@ function InputTag(baseProps, ref) {
     onClear && onClear();
   }, onMouseDown: keepFocus }, icon && icon.clearIcon || React__default.createElement(IconClose$1, null)) : null;
   var hasSuffix = !!(clearIcon || suffix);
-  var childrenWithAnimation = value.map(function(x, i2) {
+  var childrenWithAnimation = value.map(function(x, i) {
     var isRepeat = value.findIndex(function(item2) {
       return item2.value === x.value;
-    }) !== i2;
-    var eleTag = mergedRenderTag(x, i2);
-    return React__default.isValidElement(eleTag) ? React__default.createElement(CSSTransition$1, { key: typeof x.value === "object" ? i2 : isRepeat ? x.value + "-" + i2 : x.value, timeout: CSS_TRANSITION_DURATION, classNames: "zoomIn" }, eleTag) : eleTag;
+    }) !== i;
+    var eleTag = mergedRenderTag(x, i);
+    return React__default.isValidElement(eleTag) ? React__default.createElement(CSSTransition$1, { key: typeof x.value === "object" ? i : isRepeat ? x.value + "-" + i : x.value, timeout: CSS_TRANSITION_DURATION, classNames: "zoomIn" }, eleTag) : eleTag;
   }).concat(React__default.createElement(CSSTransition$1, { key: REACT_KEY_FOR_INPUT, timeout: CSS_TRANSITION_DURATION, classNames: "zoomIn" }, React__default.createElement(InputComponent$1, { autoComplete: "off", size, disabled: disabled || disableInput, readOnly, ref: inputRef, autoFocus, placeholder: !value.length ? placeholder : "", prefixCls: prefixCls2 + "-input", autoFitWidth: {
     delay: function() {
       return refDelay.current;
@@ -12701,12 +12701,12 @@ function InputTag(baseProps, ref) {
   }, value: inputValue, onChange: function(v, e) {
     setInputValue(v);
     onInputChange && onInputChange(v, e);
-  }, onKeyDown: function(event2) {
-    hotkeyHandler(event2);
-    onKeyDown && onKeyDown(event2);
+  }, onKeyDown: function(event) {
+    hotkeyHandler(event);
+    onKeyDown && onKeyDown(event);
   }, onPaste })));
-  return React__default.createElement("div", __assign$1s({}, pickTriggerPropsFromRest(props), { style, className: cs$1(prefixCls2, (_a = {}, _a[prefixCls2 + "-size-" + size] = size, _a[prefixCls2 + "-disabled"] = disabled, _a[prefixCls2 + "-error"] = error2, _a[prefixCls2 + "-focus"] = focused, _a[prefixCls2 + "-readonly"] = readOnly, _a[prefixCls2 + "-has-suffix"] = hasSuffix, _a[prefixCls2 + "-has-placeholder"] = !value.length, _a), className), onMouseDown: function(event2) {
-    focused && keepFocus(event2);
+  return React__default.createElement("div", __assign$1s({}, pickTriggerPropsFromRest(props), { style, className: cs$1(prefixCls2, (_a = {}, _a[prefixCls2 + "-size-" + size] = size, _a[prefixCls2 + "-disabled"] = disabled, _a[prefixCls2 + "-error"] = error2, _a[prefixCls2 + "-focus"] = focused, _a[prefixCls2 + "-readonly"] = readOnly, _a[prefixCls2 + "-has-suffix"] = hasSuffix, _a[prefixCls2 + "-has-placeholder"] = !value.length, _a), className), onMouseDown: function(event) {
+    focused && keepFocus(event);
   }, onClick: function(e) {
     !focused && inputRef.current && inputRef.current.focus();
     if (onClick) {
@@ -12739,16 +12739,16 @@ var __read$12 = globalThis && globalThis.__read || function(o, n) {
   var m = typeof Symbol === "function" && o[Symbol.iterator];
   if (!m)
     return o;
-  var i2 = m.call(o), r, ar = [], e;
+  var i = m.call(o), r, ar = [], e;
   try {
-    while ((n === void 0 || n-- > 0) && !(r = i2.next()).done)
+    while ((n === void 0 || n-- > 0) && !(r = i.next()).done)
       ar.push(r.value);
   } catch (error2) {
     e = { error: error2 };
   } finally {
     try {
-      if (r && !r.done && (m = i2["return"]))
-        m.call(i2);
+      if (r && !r.done && (m = i["return"]))
+        m.call(i);
     } finally {
       if (e)
         throw e.error;
@@ -12764,8 +12764,8 @@ function useForceUpdate() {
 }
 var __assign$1r = globalThis && globalThis.__assign || function() {
   __assign$1r = Object.assign || function(t2) {
-    for (var s, i2 = 1, n = arguments.length; i2 < n; i2++) {
-      s = arguments[i2];
+    for (var s, i = 1, n = arguments.length; i < n; i++) {
+      s = arguments[i];
       for (var p in s)
         if (Object.prototype.hasOwnProperty.call(s, p))
           t2[p] = s[p];
@@ -12780,9 +12780,9 @@ var __rest$G = globalThis && globalThis.__rest || function(s, e) {
     if (Object.prototype.hasOwnProperty.call(s, p) && e.indexOf(p) < 0)
       t2[p] = s[p];
   if (s != null && typeof Object.getOwnPropertySymbols === "function")
-    for (var i2 = 0, p = Object.getOwnPropertySymbols(s); i2 < p.length; i2++) {
-      if (e.indexOf(p[i2]) < 0 && Object.prototype.propertyIsEnumerable.call(s, p[i2]))
-        t2[p[i2]] = s[p[i2]];
+    for (var i = 0, p = Object.getOwnPropertySymbols(s); i < p.length; i++) {
+      if (e.indexOf(p[i]) < 0 && Object.prototype.propertyIsEnumerable.call(s, p[i]))
+        t2[p[i]] = s[p[i]];
     }
   return t2;
 };
@@ -12790,16 +12790,16 @@ var __read$11 = globalThis && globalThis.__read || function(o, n) {
   var m = typeof Symbol === "function" && o[Symbol.iterator];
   if (!m)
     return o;
-  var i2 = m.call(o), r, ar = [], e;
+  var i = m.call(o), r, ar = [], e;
   try {
-    while ((n === void 0 || n-- > 0) && !(r = i2.next()).done)
+    while ((n === void 0 || n-- > 0) && !(r = i.next()).done)
       ar.push(r.value);
   } catch (error2) {
     e = { error: error2 };
   } finally {
     try {
-      if (r && !r.done && (m = i2["return"]))
-        m.call(i2);
+      if (r && !r.done && (m = i["return"]))
+        m.call(i);
     } finally {
       if (e)
         throw e.error;
@@ -12827,8 +12827,8 @@ var SelectView = function(props, ref) {
   var mergedFocused = focused || popupVisible;
   var isRetainInputValueSearch = isObject$e(showSearch) && showSearch.retainInputValue;
   var renderedValue = !isMultiple && value !== void 0 ? renderText(value).text : "";
-  var keepFocus2 = function(event2) {
-    event2 && event2.preventDefault();
+  var keepFocus2 = function(event) {
+    event && event.preventDefault();
   };
   var handleFocus = function(action) {
     var element = canFocusInput ? refInput.current : refWrapper.current;
@@ -12836,27 +12836,27 @@ var SelectView = function(props, ref) {
       action === "focus" ? element.focus() : element.blur();
     }
   };
-  var tryTriggerFocusChange = function(action, event2) {
-    if (canFocusInput && event2.target === refWrapper.current) {
+  var tryTriggerFocusChange = function(action, event) {
+    if (canFocusInput && event.target === refWrapper.current) {
       return;
     }
     if (action === "focus") {
       setFocused(true);
-      onFocus3 && onFocus3(event2);
+      onFocus3 && onFocus3(event);
     } else {
       setFocused(false);
-      onBlur3 && onBlur3(event2);
+      onBlur3 && onBlur3(event);
     }
   };
-  var tryTriggerKeyDown = function(event2) {
-    if (canFocusInput && event2.currentTarget === refWrapper.current) {
+  var tryTriggerKeyDown = function(event) {
+    if (canFocusInput && event.currentTarget === refWrapper.current) {
       return;
     }
-    var keyCode = event2.keyCode || event2.which;
+    var keyCode = event.keyCode || event.which;
     if (keyCode === Enter.code) {
-      event2.preventDefault();
+      event.preventDefault();
     }
-    onKeyDown && onKeyDown(event2);
+    onKeyDown && onKeyDown(event);
   };
   useEffect(function() {
     handleFocus(popupVisible ? "focus" : "blur");
@@ -12879,17 +12879,17 @@ var SelectView = function(props, ref) {
   var inputEventHandlers = {
     paste: onPaste,
     keyDown: tryTriggerKeyDown,
-    focus: function(event2) {
-      event2.stopPropagation();
-      tryTriggerFocusChange("focus", event2);
+    focus: function(event) {
+      event.stopPropagation();
+      tryTriggerFocusChange("focus", event);
     },
-    blur: function(event2) {
-      event2.stopPropagation();
-      tryTriggerFocusChange("blur", event2);
+    blur: function(event) {
+      event.stopPropagation();
+      tryTriggerFocusChange("blur", event);
     },
-    change: function(newValue, event2) {
+    change: function(newValue, event) {
       setSearchStatus(SearchStatus.EDITING);
-      onChangeInputValue && onChangeInputValue(newValue, event2);
+      onChangeInputValue && onChangeInputValue(newValue, event);
     }
   };
   var renderSingle = function() {
@@ -12929,10 +12929,10 @@ var SelectView = function(props, ref) {
     var usedMaxTagCount = typeof maxTagCount === "number" ? Math.max(maxTagCount, 0) : usedValue.length;
     var tagsToShow = [];
     var lastClosableTagIndex = -1;
-    for (var i2 = usedValue.length - 1; i2 >= 0; i2--) {
-      var v = usedValue[i2];
+    for (var i = usedValue.length - 1; i >= 0; i--) {
+      var v = usedValue[i];
       var result = renderText(v);
-      if (i2 < usedMaxTagCount) {
+      if (i < usedMaxTagCount) {
         tagsToShow.unshift({
           value: v,
           label: result.text,
@@ -12940,7 +12940,7 @@ var SelectView = function(props, ref) {
         });
       }
       if (!result.disabled && lastClosableTagIndex === -1) {
-        lastClosableTagIndex = i2;
+        lastClosableTagIndex = i;
       }
     }
     var invisibleTagCount = usedValue.length - usedMaxTagCount;
@@ -12957,14 +12957,14 @@ var SelectView = function(props, ref) {
       onFocus: inputEventHandlers.focus,
       onBlur: inputEventHandlers.blur,
       onInputChange: inputEventHandlers.change,
-      onRemove: function(value2, index2, event2) {
-        var keyCode = event2.keyCode || event2.which;
+      onRemove: function(value2, index2, event) {
+        var keyCode = event.keyCode || event.which;
         if (keyCode === Backspace.code && lastClosableTagIndex > -1) {
           value2 = usedValue[lastClosableTagIndex];
           index2 = lastClosableTagIndex;
         }
         maxTagCount && forceUpdate();
-        onRemoveCheckedItem && onRemoveCheckedItem(value2, index2, event2);
+        onRemoveCheckedItem && onRemoveCheckedItem(value2, index2, event);
       }
     };
     return React__default.createElement(InputTag$1, __assign$1r({
@@ -12996,24 +12996,24 @@ var SelectView = function(props, ref) {
     style,
     className: classNames,
     onKeyDown: tryTriggerKeyDown,
-    onFocus: function(event2) {
+    onFocus: function(event) {
       if (!disabled && !dragToSort) {
         if (canFocusInput) {
           refInput.current && refInput.current.focus();
         } else {
-          tryTriggerFocusChange("focus", event2);
+          tryTriggerFocusChange("focus", event);
         }
       }
     },
-    onBlur: function(event2) {
-      return tryTriggerFocusChange("blur", event2);
+    onBlur: function(event) {
+      return tryTriggerFocusChange("blur", event);
     }
   }), React__default.createElement("div", { title: typeof renderedValue === "string" ? renderedValue : void 0, className: cs$1(prefixCls2 + "-view", (_b = {}, _b[prefixCls2 + "-view-with-prefix"] = prefix, _b)), onClick: function(e) {
     return popupVisible && canFocusInput && e.stopPropagation();
-  } }, prefix && React__default.createElement("div", { "aria-hidden": "true", className: cs$1(prefixCls2 + "-prefix"), onMouseDown: function(event2) {
-    return focused && keepFocus2(event2);
-  } }, prefix), isMultiple ? renderMultiple() : renderSingle(), React__default.createElement("div", { "aria-hidden": "true", className: prefixCls2 + "-suffix", onMouseDown: function(event2) {
-    return focused && keepFocus2(event2);
+  } }, prefix && React__default.createElement("div", { "aria-hidden": "true", className: cs$1(prefixCls2 + "-prefix"), onMouseDown: function(event) {
+    return focused && keepFocus2(event);
+  } }, prefix), isMultiple ? renderMultiple() : renderSingle(), React__default.createElement("div", { "aria-hidden": "true", className: prefixCls2 + "-suffix", onMouseDown: function(event) {
+    return focused && keepFocus2(event);
   } }, mergedClearIcon, mergedSuffixIcon)));
 };
 var SelectViewComponent = React__default.forwardRef(SelectView);
@@ -13021,8 +13021,8 @@ SelectViewComponent.displayName = "SelectView";
 var SelectView$1 = SelectViewComponent;
 function getStringLength(str) {
   var len = 0;
-  for (var i2 = 0; i2 < str.length; i2++) {
-    if (str.charCodeAt(i2) > 127 || str.charCodeAt(i2) === 94) {
+  for (var i = 0; i < str.length; i++) {
+    if (str.charCodeAt(i) > 127 || str.charCodeAt(i) === 94) {
       len += 2;
     } else {
       len++;
@@ -13036,9 +13036,9 @@ var __rest$F = globalThis && globalThis.__rest || function(s, e) {
     if (Object.prototype.hasOwnProperty.call(s, p) && e.indexOf(p) < 0)
       t2[p] = s[p];
   if (s != null && typeof Object.getOwnPropertySymbols === "function")
-    for (var i2 = 0, p = Object.getOwnPropertySymbols(s); i2 < p.length; i2++) {
-      if (e.indexOf(p[i2]) < 0 && Object.prototype.propertyIsEnumerable.call(s, p[i2]))
-        t2[p[i2]] = s[p[i2]];
+    for (var i = 0, p = Object.getOwnPropertySymbols(s); i < p.length; i++) {
+      if (e.indexOf(p[i]) < 0 && Object.prototype.propertyIsEnumerable.call(s, p[i]))
+        t2[p[i]] = s[p[i]];
     }
   return t2;
 };
@@ -13167,12 +13167,12 @@ function findListDiffIndex(originList, targetList, getKey2) {
   }
   var diffIndex = null;
   var multiple = Math.abs(originLen - targetLen) !== 1;
-  for (var i2 = 0; i2 < longList.length; i2 += 1) {
-    var shortKey = getItemKey(shortList[i2], i2);
-    var longKey = getItemKey(longList[i2], i2);
+  for (var i = 0; i < longList.length; i += 1) {
+    var shortKey = getItemKey(shortList[i], i);
+    var longKey = getItemKey(longList[i], i);
     if (shortKey !== longKey) {
-      diffIndex = i2;
-      multiple = multiple || shortKey !== getItemKey(longList[i2 + 1], i2 + 1);
+      diffIndex = i;
+      multiple = multiple || shortKey !== getItemKey(longList[i + 1], i + 1);
       break;
     }
   }
@@ -13180,8 +13180,8 @@ function findListDiffIndex(originList, targetList, getKey2) {
 }
 var __assign$1q = globalThis && globalThis.__assign || function() {
   __assign$1q = Object.assign || function(t2) {
-    for (var s, i2 = 1, n = arguments.length; i2 < n; i2++) {
-      s = arguments[i2];
+    for (var s, i = 1, n = arguments.length; i < n; i++) {
+      s = arguments[i];
       for (var p in s)
         if (Object.prototype.hasOwnProperty.call(s, p))
           t2[p] = s[p];
@@ -13206,8 +13206,8 @@ var Filler = function(_a) {
 var Filler$1 = Filler;
 var __assign$1p = globalThis && globalThis.__assign || function() {
   __assign$1p = Object.assign || function(t2) {
-    for (var s, i2 = 1, n = arguments.length; i2 < n; i2++) {
-      s = arguments[i2];
+    for (var s, i = 1, n = arguments.length; i < n; i++) {
+      s = arguments[i];
       for (var p in s)
         if (Object.prototype.hasOwnProperty.call(s, p))
           t2[p] = s[p];
@@ -13222,9 +13222,9 @@ var __rest$E = globalThis && globalThis.__rest || function(s, e) {
     if (Object.prototype.hasOwnProperty.call(s, p) && e.indexOf(p) < 0)
       t2[p] = s[p];
   if (s != null && typeof Object.getOwnPropertySymbols === "function")
-    for (var i2 = 0, p = Object.getOwnPropertySymbols(s); i2 < p.length; i2++) {
-      if (e.indexOf(p[i2]) < 0 && Object.prototype.propertyIsEnumerable.call(s, p[i2]))
-        t2[p[i2]] = s[p[i2]];
+    for (var i = 0, p = Object.getOwnPropertySymbols(s); i < p.length; i++) {
+      if (e.indexOf(p[i]) < 0 && Object.prototype.propertyIsEnumerable.call(s, p[i]))
+        t2[p[i]] = s[p[i]];
     }
   return t2;
 };
@@ -13232,16 +13232,16 @@ var __read$10 = globalThis && globalThis.__read || function(o, n) {
   var m = typeof Symbol === "function" && o[Symbol.iterator];
   if (!m)
     return o;
-  var i2 = m.call(o), r, ar = [], e;
+  var i = m.call(o), r, ar = [], e;
   try {
-    while ((n === void 0 || n-- > 0) && !(r = i2.next()).done)
+    while ((n === void 0 || n-- > 0) && !(r = i.next()).done)
       ar.push(r.value);
   } catch (error2) {
     e = { error: error2 };
   } finally {
     try {
-      if (r && !r.done && (m = i2["return"]))
-        m.call(i2);
+      if (r && !r.done && (m = i["return"]))
+        m.call(i);
     } finally {
       if (e)
         throw e.error;
@@ -13349,8 +13349,8 @@ var VirtualList = React__default.forwardRef(function(props, ref) {
     var bestStartIndex = null;
     var bestEndIndex = null;
     var missSimilarity = 0;
-    for (var i2 = 0; i2 < maxScrollTop; i2++) {
-      var scrollTop = getIndexByStartLoc(0, maxScrollTop, originScrollTop, i2);
+    for (var i = 0; i < maxScrollTop; i++) {
+      var scrollTop = getIndexByStartLoc(0, maxScrollTop, originScrollTop, i);
       var scrollPtg = getScrollPercentage({ scrollTop, scrollHeight, clientHeight });
       var _b2 = getRangeIndex(scrollPtg, itemCount, itemCountVisible), itemIndex = _b2.itemIndex, itemOffsetPtg = _b2.itemOffsetPtg, startIndex = _b2.startIndex, endIndex = _b2.endIndex;
       if (startIndex <= compareItemIndex && compareItemIndex <= endIndex) {
@@ -13396,7 +13396,7 @@ var VirtualList = React__default.forwardRef(function(props, ref) {
       refLockScroll.current = false;
     });
   };
-  var rawListScrollHandler = function(event2) {
+  var rawListScrollHandler = function(event) {
     var _a2 = refList.current, rawScrollTop = _a2.scrollTop, clientHeight = _a2.clientHeight, scrollHeight = _a2.scrollHeight;
     var scrollTop = getValidScrollTop(rawScrollTop, scrollHeight - clientHeight);
     var scrollPtg = getScrollPercentage({
@@ -13406,9 +13406,9 @@ var VirtualList = React__default.forwardRef(function(props, ref) {
     });
     var _b2 = getLocationItem(scrollPtg, itemCount), index2 = _b2.index, offsetPtg = _b2.offsetPtg;
     setState(__assign$1p(__assign$1p({}, state), { scrollTop, itemIndex: index2, itemOffsetPtg: offsetPtg }));
-    event2 && onScroll && onScroll(event2);
+    event && onScroll && onScroll(event);
   };
-  var virtualListScrollHandler = function(event2, isInit) {
+  var virtualListScrollHandler = function(event, isInit) {
     if (isInit === void 0) {
       isInit = false;
     }
@@ -13424,7 +13424,7 @@ var VirtualList = React__default.forwardRef(function(props, ref) {
     });
     var _b2 = getRangeIndex(scrollPtg, itemCount, itemCountVisible), itemIndex = _b2.itemIndex, itemOffsetPtg = _b2.itemOffsetPtg, startIndex = _b2.startIndex, endIndex = _b2.endIndex;
     setState(__assign$1p(__assign$1p({}, state), { scrollTop, itemIndex, itemOffsetPtg, startIndex, endIndex, status: "MEASURE_START" }));
-    event2 && onScroll && onScroll(event2);
+    event && onScroll && onScroll(event);
   };
   useEffect(function() {
     return function() {
@@ -13529,12 +13529,12 @@ var VirtualList = React__default.forwardRef(function(props, ref) {
                   scrollPtg: getScrollPercentage(refList.current)
                 });
                 if (index2 < itemIndex) {
-                  for (var i2 = index2; i2 < itemIndex; i2++) {
-                    itemTop -= getCachedItemHeight(getItemKeyByIndex(i2));
+                  for (var i = index2; i < itemIndex; i++) {
+                    itemTop -= getCachedItemHeight(getItemKeyByIndex(i));
                   }
                 } else {
-                  for (var i2 = itemIndex; i2 < index2; i2++) {
-                    itemTop += getCachedItemHeight(getItemKeyByIndex(i2));
+                  for (var i = itemIndex; i < index2; i++) {
+                    itemTop += getCachedItemHeight(getItemKeyByIndex(i));
                   }
                 }
                 if (itemTop < 0 || itemTop > clientHeight) {
@@ -13556,8 +13556,8 @@ var VirtualList = React__default.forwardRef(function(props, ref) {
           } else {
             var indexItemHeight = getCachedItemHeight(getItemKeyByIndex(index2));
             var itemTop = 0;
-            for (var i2 = 0; i2 < index2; i2++) {
-              itemTop += getCachedItemHeight(getItemKeyByIndex(i2));
+            for (var i = 0; i < index2; i++) {
+              itemTop += getCachedItemHeight(getItemKeyByIndex(i));
             }
             var itemBottom = itemTop + indexItemHeight;
             if (align === "nearest") {
@@ -14037,8 +14037,8 @@ function HighlightText(_a) {
 }
 var __assign$1o = globalThis && globalThis.__assign || function() {
   __assign$1o = Object.assign || function(t2) {
-    for (var s, i2 = 1, n = arguments.length; i2 < n; i2++) {
-      s = arguments[i2];
+    for (var s, i = 1, n = arguments.length; i < n; i++) {
+      s = arguments[i];
       for (var p in s)
         if (Object.prototype.hasOwnProperty.call(s, p))
           t2[p] = s[p];
@@ -14176,8 +14176,8 @@ function flatChildren(_a, _b, _c) {
 }
 var __assign$1n = globalThis && globalThis.__assign || function() {
   __assign$1n = Object.assign || function(t2) {
-    for (var s, i2 = 1, n = arguments.length; i2 < n; i2++) {
-      s = arguments[i2];
+    for (var s, i = 1, n = arguments.length; i < n; i++) {
+      s = arguments[i];
       for (var p in s)
         if (Object.prototype.hasOwnProperty.call(s, p))
           t2[p] = s[p];
@@ -14190,16 +14190,16 @@ var __read$$ = globalThis && globalThis.__read || function(o, n) {
   var m = typeof Symbol === "function" && o[Symbol.iterator];
   if (!m)
     return o;
-  var i2 = m.call(o), r, ar = [], e;
+  var i = m.call(o), r, ar = [], e;
   try {
-    while ((n === void 0 || n-- > 0) && !(r = i2.next()).done)
+    while ((n === void 0 || n-- > 0) && !(r = i.next()).done)
       ar.push(r.value);
   } catch (error2) {
     e = { error: error2 };
   } finally {
     try {
-      if (r && !r.done && (m = i2["return"]))
-        m.call(i2);
+      if (r && !r.done && (m = i["return"]))
+        m.call(i);
     } finally {
       if (e)
         throw e.error;
@@ -14208,26 +14208,26 @@ var __read$$ = globalThis && globalThis.__read || function(o, n) {
   return ar;
 };
 var __values$1 = globalThis && globalThis.__values || function(o) {
-  var s = typeof Symbol === "function" && Symbol.iterator, m = s && o[s], i2 = 0;
+  var s = typeof Symbol === "function" && Symbol.iterator, m = s && o[s], i = 0;
   if (m)
     return m.call(o);
   if (o && typeof o.length === "number")
     return {
       next: function() {
-        if (o && i2 >= o.length)
+        if (o && i >= o.length)
           o = void 0;
-        return { value: o && o[i2++], done: !o };
+        return { value: o && o[i++], done: !o };
       }
     };
   throw new TypeError(s ? "Object is not iterable." : "Symbol.iterator is not defined.");
 };
 var __spreadArray$s = globalThis && globalThis.__spreadArray || function(to, from, pack) {
   if (pack || arguments.length === 2)
-    for (var i2 = 0, l = from.length, ar; i2 < l; i2++) {
-      if (ar || !(i2 in from)) {
+    for (var i = 0, l = from.length, ar; i < l; i++) {
+      if (ar || !(i in from)) {
         if (!ar)
-          ar = Array.prototype.slice.call(from, 0, i2);
-        ar[i2] = from[i2];
+          ar = Array.prototype.slice.call(from, 0, i);
+        ar[i] = from[i];
       }
     }
   return to.concat(ar || Array.prototype.slice.call(from));
@@ -14606,23 +14606,23 @@ function Select$1(baseProps, ref) {
   };
   var selectViewEventHandlers = {
     onFocus: onFocus3,
-    onBlur: function(event2) {
-      onBlur3 && onBlur3(event2);
+    onBlur: function(event) {
+      onBlur3 && onBlur3(event);
       !popupVisible && tryUpdateInputValue("", "optionListHide");
     },
-    onKeyDown: function(event2) {
-      if (event2.target.tagName === "INPUT" && event2.target.value) {
-        var isTab = event2.key === Tab.key;
-        var isEnter = event2.key === Enter.key;
+    onKeyDown: function(event) {
+      if (event.target.tagName === "INPUT" && event.target.value) {
+        var isTab = event.key === Tab.key;
+        var isEnter = event.key === Enter.key;
         if (isEnter || isTab) {
           var suffix = isEnter ? "\n" : isTab ? "	" : "";
-          if (handleTokenSeparators(event2.target.value + suffix)) {
+          if (handleTokenSeparators(event.target.value + suffix)) {
             refTSLastSeparateTriggered.current = Date.now();
             tryUpdateInputValue("", "tokenSeparator");
           }
         }
       }
-      hotkeyHandler(event2);
+      hotkeyHandler(event);
     },
     onChangeInputValue: function(value2, _a2) {
       var inputType = _a2.nativeEvent.inputType;
@@ -14641,12 +14641,12 @@ function Select$1(baseProps, ref) {
       }
       onPaste && onPaste(e);
     },
-    onRemoveCheckedItem: function(_, index2, event2) {
-      event2.stopPropagation();
+    onRemoveCheckedItem: function(_, index2, event) {
+      event.stopPropagation();
       uncheckOption(value[index2]);
     },
-    onClear: function(event2) {
-      event2.stopPropagation();
+    onClear: function(event) {
+      event.stopPropagation();
       if (isMultipleMode) {
         var newValue = value.filter(function(v) {
           var item2 = optionInfoMap.get(v);
@@ -14738,8 +14738,8 @@ SelectComponent.OptGroup = OptGroup$1;
 var Select$2 = SelectComponent;
 var __assign$1m = globalThis && globalThis.__assign || function() {
   __assign$1m = Object.assign || function(t2) {
-    for (var s, i2 = 1, n = arguments.length; i2 < n; i2++) {
-      s = arguments[i2];
+    for (var s, i = 1, n = arguments.length; i < n; i++) {
+      s = arguments[i];
       for (var p in s)
         if (Object.prototype.hasOwnProperty.call(s, p))
           t2[p] = s[p];
@@ -14752,16 +14752,16 @@ var __read$_ = globalThis && globalThis.__read || function(o, n) {
   var m = typeof Symbol === "function" && o[Symbol.iterator];
   if (!m)
     return o;
-  var i2 = m.call(o), r, ar = [], e;
+  var i = m.call(o), r, ar = [], e;
   try {
-    while ((n === void 0 || n-- > 0) && !(r = i2.next()).done)
+    while ((n === void 0 || n-- > 0) && !(r = i.next()).done)
       ar.push(r.value);
   } catch (error2) {
     e = { error: error2 };
   } finally {
     try {
-      if (r && !r.done && (m = i2["return"]))
-        m.call(i2);
+      if (r && !r.done && (m = i["return"]))
+        m.call(i);
     } finally {
       if (e)
         throw e.error;
@@ -14824,36 +14824,36 @@ function AutoComplete$1(baseProps, ref) {
     }
   }, className: cs$1("" + prefixCls2, inputProps && inputProps.className, className), style, value, placeholder, error: error2, disabled, allowClear }, inputProps), {
     suffix: loading ? React__default.createElement(IconLoading$1, null) : (inputProps === null || inputProps === void 0 ? void 0 : inputProps.suffix) || React__default.createElement("i", null),
-    onFocus: function(event2) {
+    onFocus: function(event) {
       setIsFocused(true);
-      onFocus3 && onFocus3(event2);
-      inputProps && inputProps.onFocus && inputProps.onFocus(event2);
+      onFocus3 && onFocus3(event);
+      inputProps && inputProps.onFocus && inputProps.onFocus(event);
     },
-    onBlur: function(event2) {
+    onBlur: function(event) {
       setIsFocused(false);
-      onBlur3 && onBlur3(event2);
-      inputProps && inputProps.onBlur && inputProps.onBlur(event2);
+      onBlur3 && onBlur3(event);
+      inputProps && inputProps.onBlur && inputProps.onBlur(event);
     },
-    onKeyDown: function(event2) {
-      var keyCode = event2.keyCode || event2.which;
-      refSelect.current && refSelect.current.hotkeyHandler(event2);
+    onKeyDown: function(event) {
+      var keyCode = event.keyCode || event.which;
+      refSelect.current && refSelect.current.hotkeyHandler(event);
       if (keyCode === Enter.code && onPressEnter) {
         var activeOption = void 0;
         if (refSelect.current) {
           activeOption = refSelect.current.getOptionInfoByValue(refSelect.current.activeOptionValue);
         }
-        onPressEnter(event2, activeOption);
+        onPressEnter(event, activeOption);
       }
       if (keyCode === Esc.code) {
         refInput.current && refInput.current.blur && refInput.current.blur();
       }
-      inputProps && inputProps.onKeyDown && inputProps.onKeyDown(event2);
+      inputProps && inputProps.onKeyDown && inputProps.onKeyDown(event);
     },
-    onChange: function(value2, event2) {
+    onChange: function(value2, event) {
       setValue(value2);
       onSearch && onSearch(value2);
       onChange && onChange(value2);
-      inputProps && inputProps.onChange && inputProps.onChange(value2, event2);
+      inputProps && inputProps.onChange && inputProps.onChange(value2, event);
     }
   }));
   var triggerProps = __assign$1m(__assign$1m({ popupVisible: !!(isFocused && ((data === null || data === void 0 ? void 0 : data.length) || React__default.Children.count(children))) }, props.triggerProps), {
@@ -14888,8 +14888,8 @@ AutoCompleteComponent.OptGroup = Select$2.OptGroup;
 var ArcoAutoComplete = AutoCompleteComponent;
 var __assign$1l = globalThis && globalThis.__assign || function() {
   __assign$1l = Object.assign || function(t2) {
-    for (var s, i2 = 1, n = arguments.length; i2 < n; i2++) {
-      s = arguments[i2];
+    for (var s, i = 1, n = arguments.length; i < n; i++) {
+      s = arguments[i];
       for (var p in s)
         if (Object.prototype.hasOwnProperty.call(s, p))
           t2[p] = s[p];
@@ -14904,9 +14904,9 @@ var __rest$D = globalThis && globalThis.__rest || function(s, e) {
     if (Object.prototype.hasOwnProperty.call(s, p) && e.indexOf(p) < 0)
       t2[p] = s[p];
   if (s != null && typeof Object.getOwnPropertySymbols === "function")
-    for (var i2 = 0, p = Object.getOwnPropertySymbols(s); i2 < p.length; i2++) {
-      if (e.indexOf(p[i2]) < 0 && Object.prototype.propertyIsEnumerable.call(s, p[i2]))
-        t2[p[i2]] = s[p[i2]];
+    for (var i = 0, p = Object.getOwnPropertySymbols(s); i < p.length; i++) {
+      if (e.indexOf(p[i]) < 0 && Object.prototype.propertyIsEnumerable.call(s, p[i]))
+        t2[p[i]] = s[p[i]];
     }
   return t2;
 };
@@ -14975,8 +14975,8 @@ TooltipComponent.displayName = "Tooltip";
 var Tooltip$1 = TooltipComponent;
 var __assign$1k = globalThis && globalThis.__assign || function() {
   __assign$1k = Object.assign || function(t2) {
-    for (var s, i2 = 1, n = arguments.length; i2 < n; i2++) {
-      s = arguments[i2];
+    for (var s, i = 1, n = arguments.length; i < n; i++) {
+      s = arguments[i];
       for (var p in s)
         if (Object.prototype.hasOwnProperty.call(s, p))
           t2[p] = s[p];
@@ -14991,9 +14991,9 @@ var __rest$C = globalThis && globalThis.__rest || function(s, e) {
     if (Object.prototype.hasOwnProperty.call(s, p) && e.indexOf(p) < 0)
       t2[p] = s[p];
   if (s != null && typeof Object.getOwnPropertySymbols === "function")
-    for (var i2 = 0, p = Object.getOwnPropertySymbols(s); i2 < p.length; i2++) {
-      if (e.indexOf(p[i2]) < 0 && Object.prototype.propertyIsEnumerable.call(s, p[i2]))
-        t2[p[i2]] = s[p[i2]];
+    for (var i = 0, p = Object.getOwnPropertySymbols(s); i < p.length; i++) {
+      if (e.indexOf(p[i]) < 0 && Object.prototype.propertyIsEnumerable.call(s, p[i]))
+        t2[p[i]] = s[p[i]];
     }
   return t2;
 };
@@ -15026,9 +15026,9 @@ function ownKeys$p(object, enumerableOnly) {
   return keys2;
 }
 function _objectSpread$p(target2) {
-  for (var i2 = 1; i2 < arguments.length; i2++) {
-    var source = arguments[i2] != null ? arguments[i2] : {};
-    if (i2 % 2) {
+  for (var i = 1; i < arguments.length; i++) {
+    var source = arguments[i] != null ? arguments[i] : {};
+    if (i % 2) {
       ownKeys$p(Object(source), true).forEach(function(key) {
         _defineProperty$1(target2, key, source[key]);
       });
@@ -15078,8 +15078,8 @@ IconMore.displayName = "IconMore";
 var IconMore$1 = IconMore;
 var __assign$1j = globalThis && globalThis.__assign || function() {
   __assign$1j = Object.assign || function(t2) {
-    for (var s, i2 = 1, n = arguments.length; i2 < n; i2++) {
-      s = arguments[i2];
+    for (var s, i = 1, n = arguments.length; i < n; i++) {
+      s = arguments[i];
       for (var p in s)
         if (Object.prototype.hasOwnProperty.call(s, p))
           t2[p] = s[p];
@@ -15092,16 +15092,16 @@ var __read$Z = globalThis && globalThis.__read || function(o, n) {
   var m = typeof Symbol === "function" && o[Symbol.iterator];
   if (!m)
     return o;
-  var i2 = m.call(o), r, ar = [], e;
+  var i = m.call(o), r, ar = [], e;
   try {
-    while ((n === void 0 || n-- > 0) && !(r = i2.next()).done)
+    while ((n === void 0 || n-- > 0) && !(r = i.next()).done)
       ar.push(r.value);
   } catch (error2) {
     e = { error: error2 };
   } finally {
     try {
-      if (r && !r.done && (m = i2["return"]))
-        m.call(i2);
+      if (r && !r.done && (m = i["return"]))
+        m.call(i);
     } finally {
       if (e)
         throw e.error;
@@ -15136,8 +15136,8 @@ ButtonComponent.displayName = "DropdownButton";
 var Button$2 = ButtonComponent;
 var __assign$1i = globalThis && globalThis.__assign || function() {
   __assign$1i = Object.assign || function(t2) {
-    for (var s, i2 = 1, n = arguments.length; i2 < n; i2++) {
-      s = arguments[i2];
+    for (var s, i = 1, n = arguments.length; i < n; i++) {
+      s = arguments[i];
       for (var p in s)
         if (Object.prototype.hasOwnProperty.call(s, p))
           t2[p] = s[p];
@@ -15152,9 +15152,9 @@ var __rest$B = globalThis && globalThis.__rest || function(s, e) {
     if (Object.prototype.hasOwnProperty.call(s, p) && e.indexOf(p) < 0)
       t2[p] = s[p];
   if (s != null && typeof Object.getOwnPropertySymbols === "function")
-    for (var i2 = 0, p = Object.getOwnPropertySymbols(s); i2 < p.length; i2++) {
-      if (e.indexOf(p[i2]) < 0 && Object.prototype.propertyIsEnumerable.call(s, p[i2]))
-        t2[p[i2]] = s[p[i2]];
+    for (var i = 0, p = Object.getOwnPropertySymbols(s); i < p.length; i++) {
+      if (e.indexOf(p[i]) < 0 && Object.prototype.propertyIsEnumerable.call(s, p[i]))
+        t2[p[i]] = s[p[i]];
     }
   return t2;
 };
@@ -15162,16 +15162,16 @@ var __read$Y = globalThis && globalThis.__read || function(o, n) {
   var m = typeof Symbol === "function" && o[Symbol.iterator];
   if (!m)
     return o;
-  var i2 = m.call(o), r, ar = [], e;
+  var i = m.call(o), r, ar = [], e;
   try {
-    while ((n === void 0 || n-- > 0) && !(r = i2.next()).done)
+    while ((n === void 0 || n-- > 0) && !(r = i.next()).done)
       ar.push(r.value);
   } catch (error2) {
     e = { error: error2 };
   } finally {
     try {
-      if (r && !r.done && (m = i2["return"]))
-        m.call(i2);
+      if (r && !r.done && (m = i["return"]))
+        m.call(i);
     } finally {
       if (e)
         throw e.error;
@@ -15180,26 +15180,26 @@ var __read$Y = globalThis && globalThis.__read || function(o, n) {
   return ar;
 };
 var __values = globalThis && globalThis.__values || function(o) {
-  var s = typeof Symbol === "function" && Symbol.iterator, m = s && o[s], i2 = 0;
+  var s = typeof Symbol === "function" && Symbol.iterator, m = s && o[s], i = 0;
   if (m)
     return m.call(o);
   if (o && typeof o.length === "number")
     return {
       next: function() {
-        if (o && i2 >= o.length)
+        if (o && i >= o.length)
           o = void 0;
-        return { value: o && o[i2++], done: !o };
+        return { value: o && o[i++], done: !o };
       }
     };
   throw new TypeError(s ? "Object is not iterable." : "Symbol.iterator is not defined.");
 };
 var __spreadArray$r = globalThis && globalThis.__spreadArray || function(to, from, pack) {
   if (pack || arguments.length === 2)
-    for (var i2 = 0, l = from.length, ar; i2 < l; i2++) {
-      if (ar || !(i2 in from)) {
+    for (var i = 0, l = from.length, ar; i < l; i++) {
+      if (ar || !(i in from)) {
         if (!ar)
-          ar = Array.prototype.slice.call(from, 0, i2);
-        ar[i2] = from[i2];
+          ar = Array.prototype.slice.call(from, 0, i);
+        ar[i] = from[i];
       }
     }
   return to.concat(ar || Array.prototype.slice.call(from));
@@ -15310,16 +15310,16 @@ var __read$X = globalThis && globalThis.__read || function(o, n) {
   var m = typeof Symbol === "function" && o[Symbol.iterator];
   if (!m)
     return o;
-  var i2 = m.call(o), r, ar = [], e;
+  var i = m.call(o), r, ar = [], e;
   try {
-    while ((n === void 0 || n-- > 0) && !(r = i2.next()).done)
+    while ((n === void 0 || n-- > 0) && !(r = i.next()).done)
       ar.push(r.value);
   } catch (error2) {
     e = { error: error2 };
   } finally {
     try {
-      if (r && !r.done && (m = i2["return"]))
-        m.call(i2);
+      if (r && !r.done && (m = i["return"]))
+        m.call(i);
     } finally {
       if (e)
         throw e.error;
@@ -15329,11 +15329,11 @@ var __read$X = globalThis && globalThis.__read || function(o, n) {
 };
 var __spreadArray$q = globalThis && globalThis.__spreadArray || function(to, from, pack) {
   if (pack || arguments.length === 2)
-    for (var i2 = 0, l = from.length, ar; i2 < l; i2++) {
-      if (ar || !(i2 in from)) {
+    for (var i = 0, l = from.length, ar; i < l; i++) {
+      if (ar || !(i in from)) {
         if (!ar)
-          ar = Array.prototype.slice.call(from, 0, i2);
-        ar[i2] = from[i2];
+          ar = Array.prototype.slice.call(from, 0, i);
+        ar[i] = from[i];
       }
     }
   return to.concat(ar || Array.prototype.slice.call(from));
@@ -15348,8 +15348,8 @@ function MenuIndent(props) {
 }
 var __assign$1h = globalThis && globalThis.__assign || function() {
   __assign$1h = Object.assign || function(t2) {
-    for (var s, i2 = 1, n = arguments.length; i2 < n; i2++) {
-      s = arguments[i2];
+    for (var s, i = 1, n = arguments.length; i < n; i++) {
+      s = arguments[i];
       for (var p in s)
         if (Object.prototype.hasOwnProperty.call(s, p))
           t2[p] = s[p];
@@ -15362,16 +15362,16 @@ var __read$W = globalThis && globalThis.__read || function(o, n) {
   var m = typeof Symbol === "function" && o[Symbol.iterator];
   if (!m)
     return o;
-  var i2 = m.call(o), r, ar = [], e;
+  var i = m.call(o), r, ar = [], e;
   try {
-    while ((n === void 0 || n-- > 0) && !(r = i2.next()).done)
+    while ((n === void 0 || n-- > 0) && !(r = i.next()).done)
       ar.push(r.value);
   } catch (error2) {
     e = { error: error2 };
   } finally {
     try {
-      if (r && !r.done && (m = i2["return"]))
-        m.call(i2);
+      if (r && !r.done && (m = i["return"]))
+        m.call(i);
     } finally {
       if (e)
         throw e.error;
@@ -15381,11 +15381,11 @@ var __read$W = globalThis && globalThis.__read || function(o, n) {
 };
 var __spreadArray$p = globalThis && globalThis.__spreadArray || function(to, from, pack) {
   if (pack || arguments.length === 2)
-    for (var i2 = 0, l = from.length, ar; i2 < l; i2++) {
-      if (ar || !(i2 in from)) {
+    for (var i = 0, l = from.length, ar; i < l; i++) {
+      if (ar || !(i in from)) {
         if (!ar)
-          ar = Array.prototype.slice.call(from, 0, i2);
-        ar[i2] = from[i2];
+          ar = Array.prototype.slice.call(from, 0, i);
+        ar[i] = from[i];
       }
     }
   return to.concat(ar || Array.prototype.slice.call(from));
@@ -15484,8 +15484,8 @@ function isChildrenSelected(children, keys2) {
 }
 var __assign$1g = globalThis && globalThis.__assign || function() {
   __assign$1g = Object.assign || function(t2) {
-    for (var s, i2 = 1, n = arguments.length; i2 < n; i2++) {
-      s = arguments[i2];
+    for (var s, i = 1, n = arguments.length; i < n; i++) {
+      s = arguments[i];
       for (var p in s)
         if (Object.prototype.hasOwnProperty.call(s, p))
           t2[p] = s[p];
@@ -15500,9 +15500,9 @@ var __rest$A = globalThis && globalThis.__rest || function(s, e) {
     if (Object.prototype.hasOwnProperty.call(s, p) && e.indexOf(p) < 0)
       t2[p] = s[p];
   if (s != null && typeof Object.getOwnPropertySymbols === "function")
-    for (var i2 = 0, p = Object.getOwnPropertySymbols(s); i2 < p.length; i2++) {
-      if (e.indexOf(p[i2]) < 0 && Object.prototype.propertyIsEnumerable.call(s, p[i2]))
-        t2[p[i2]] = s[p[i2]];
+    for (var i = 0, p = Object.getOwnPropertySymbols(s); i < p.length; i++) {
+      if (e.indexOf(p[i]) < 0 && Object.prototype.propertyIsEnumerable.call(s, p[i]))
+        t2[p[i]] = s[p[i]];
     }
   return t2;
 };
@@ -15523,19 +15523,19 @@ function Item$4(props, ref) {
       }, isFirstRender ? 500 : 0);
     }
   }, [isSelected, autoScrollIntoView]);
-  var menuItemClickHandler = function(event2) {
+  var menuItemClickHandler = function(event) {
     if (!disabled) {
-      onClickMenuItem(_key, event2);
-      onClick && onClick(event2);
+      onClickMenuItem(_key, event);
+      onClick && onClick(event);
     }
   };
   var itemElement = React__default.createElement(WrapperTagName, __assign$1g({ tabIndex: disabled ? -1 : 0, role: "menuitem", ref: function(_ref2) {
     ref = _ref2;
     refElement.current = ref;
-  }, style, className: cs$1(prefixCls2 + "-item", (_a = {}, _a[prefixCls2 + "-disabled"] = disabled, _a[prefixCls2 + "-selected"] = isSelected, _a[prefixCls2 + "-item-indented"] = needTextIndent && !collapse, _a), className), onClick: menuItemClickHandler, onKeyDown: function(event2) {
-    var keyCode = event2.keyCode || event2.which;
+  }, style, className: cs$1(prefixCls2 + "-item", (_a = {}, _a[prefixCls2 + "-disabled"] = disabled, _a[prefixCls2 + "-selected"] = isSelected, _a[prefixCls2 + "-item-indented"] = needTextIndent && !collapse, _a), className), onClick: menuItemClickHandler, onKeyDown: function(event) {
+    var keyCode = event.keyCode || event.which;
     if (keyCode === Enter.code) {
-      menuItemClickHandler(event2);
+      menuItemClickHandler(event);
     }
   } }, omit$1(rest, ["key", "_key"].concat(PROPS_NEED_TO_BE_PASSED_IN_SUBMENU))), needTextIndent && !collapse ? React__default.createElement(React__default.Fragment, null, React__default.createElement(MenuIndent, { prefixCls: prefixCls2, levelIndent, level }), React__default.createElement("span", { className: prefixCls2 + "-item-inner", style: {
     display: "block"
@@ -15561,8 +15561,8 @@ ItemGroupComponent.menuType = "MenuGroup";
 var ItemGroup$1 = ItemGroupComponent;
 var __assign$1f = globalThis && globalThis.__assign || function() {
   __assign$1f = Object.assign || function(t2) {
-    for (var s, i2 = 1, n = arguments.length; i2 < n; i2++) {
-      s = arguments[i2];
+    for (var s, i = 1, n = arguments.length; i < n; i++) {
+      s = arguments[i];
       for (var p in s)
         if (Object.prototype.hasOwnProperty.call(s, p))
           t2[p] = s[p];
@@ -15680,9 +15680,9 @@ var __rest$z = globalThis && globalThis.__rest || function(s, e) {
     if (Object.prototype.hasOwnProperty.call(s, p) && e.indexOf(p) < 0)
       t2[p] = s[p];
   if (s != null && typeof Object.getOwnPropertySymbols === "function")
-    for (var i2 = 0, p = Object.getOwnPropertySymbols(s); i2 < p.length; i2++) {
-      if (e.indexOf(p[i2]) < 0 && Object.prototype.propertyIsEnumerable.call(s, p[i2]))
-        t2[p[i2]] = s[p[i2]];
+    for (var i = 0, p = Object.getOwnPropertySymbols(s); i < p.length; i++) {
+      if (e.indexOf(p[i]) < 0 && Object.prototype.propertyIsEnumerable.call(s, p[i]))
+        t2[p[i]] = s[p[i]];
     }
   return t2;
 };
@@ -15690,16 +15690,16 @@ var __read$V = globalThis && globalThis.__read || function(o, n) {
   var m = typeof Symbol === "function" && o[Symbol.iterator];
   if (!m)
     return o;
-  var i2 = m.call(o), r, ar = [], e;
+  var i = m.call(o), r, ar = [], e;
   try {
-    while ((n === void 0 || n-- > 0) && !(r = i2.next()).done)
+    while ((n === void 0 || n-- > 0) && !(r = i.next()).done)
       ar.push(r.value);
   } catch (error2) {
     e = { error: error2 };
   } finally {
     try {
-      if (r && !r.done && (m = i2["return"]))
-        m.call(i2);
+      if (r && !r.done && (m = i["return"]))
+        m.call(i);
     } finally {
       if (e)
         throw e.error;
@@ -15717,9 +15717,9 @@ var SubMenuInline = function(props) {
   var isOpen = (openKeys === null || openKeys === void 0 ? void 0 : openKeys.indexOf(_key)) > -1;
   var isSelected = selectable && selectedKeys.indexOf(props._key) > -1 || isChildrenSelected(children, selectedKeys);
   var _e = __read$V(useStateWithPromise(isOpen ? { height: "auto" } : CONTENT_HIDDEN_STYLE), 2), contentStyle = _e[0], setContentStyle = _e[1];
-  var subMenuClickHandler = function(event2) {
+  var subMenuClickHandler = function(event) {
     onClickSubMenu(_key, level, "inline");
-    selectable && onClickMenuItem(_key, event2);
+    selectable && onClickMenuItem(_key, event);
   };
   var instanceId = useMemo(function() {
     var id = menuId + "-submenu-inline-" + globalInlineSubMenuIndex;
@@ -15727,10 +15727,10 @@ var SubMenuInline = function(props) {
     return id;
   }, []);
   var childrenList = processChildren(children, __assign$1f(__assign$1f({}, pick(rest, PROPS_NEED_TO_BE_PASSED_IN_SUBMENU)), { level: level + 1, selectable }));
-  var header = React__default.createElement("div", { tabIndex: 0, "aria-expanded": isOpen, "aria-controls": instanceId, className: cs$1(baseClassName + "-header", (_a = {}, _a[prefixCls2 + "-selected"] = isSelected, _a)), onClick: subMenuClickHandler, onKeyDown: function(event2) {
-    var keyCode = event2.keyCode || event2.which;
+  var header = React__default.createElement("div", { tabIndex: 0, "aria-expanded": isOpen, "aria-controls": instanceId, className: cs$1(baseClassName + "-header", (_a = {}, _a[prefixCls2 + "-selected"] = isSelected, _a)), onClick: subMenuClickHandler, onKeyDown: function(event) {
+    var keyCode = event.keyCode || event.which;
     if (keyCode === Enter.code) {
-      subMenuClickHandler(event2);
+      subMenuClickHandler(event);
     }
   } }, React__default.createElement(MenuIndent, { level, prefixCls: prefixCls2, levelIndent }), React__default.createElement("span", null, title2), React__default.createElement("span", { className: prefixCls2 + "-icon-suffix " + (isOpen ? "is-open" : "") }, icons && icons.horizontalArrowDown ? icons.horizontalArrowDown : React__default.createElement(IconDown$1, null)));
   var content = React__default.createElement("div", { id: instanceId, className: cs$1(baseClassName + "-content"), style: contentStyle }, childrenList);
@@ -15783,9 +15783,9 @@ function ownKeys$o(object, enumerableOnly) {
   return keys2;
 }
 function _objectSpread$o(target2) {
-  for (var i2 = 1; i2 < arguments.length; i2++) {
-    var source = arguments[i2] != null ? arguments[i2] : {};
-    if (i2 % 2) {
+  for (var i = 1; i < arguments.length; i++) {
+    var source = arguments[i] != null ? arguments[i] : {};
+    if (i % 2) {
       ownKeys$o(Object(source), true).forEach(function(key) {
         _defineProperty$1(target2, key, source[key]);
       });
@@ -15831,8 +15831,8 @@ IconRight.displayName = "IconRight";
 var IconRight$1 = IconRight;
 var __assign$1e = globalThis && globalThis.__assign || function() {
   __assign$1e = Object.assign || function(t2) {
-    for (var s, i2 = 1, n = arguments.length; i2 < n; i2++) {
-      s = arguments[i2];
+    for (var s, i = 1, n = arguments.length; i < n; i++) {
+      s = arguments[i];
       for (var p in s)
         if (Object.prototype.hasOwnProperty.call(s, p))
           t2[p] = s[p];
@@ -15845,16 +15845,16 @@ var __read$U = globalThis && globalThis.__read || function(o, n) {
   var m = typeof Symbol === "function" && o[Symbol.iterator];
   if (!m)
     return o;
-  var i2 = m.call(o), r, ar = [], e;
+  var i = m.call(o), r, ar = [], e;
   try {
-    while ((n === void 0 || n-- > 0) && !(r = i2.next()).done)
+    while ((n === void 0 || n-- > 0) && !(r = i.next()).done)
       ar.push(r.value);
   } catch (error2) {
     e = { error: error2 };
   } finally {
     try {
-      if (r && !r.done && (m = i2["return"]))
-        m.call(i2);
+      if (r && !r.done && (m = i["return"]))
+        m.call(i);
     } finally {
       if (e)
         throw e.error;
@@ -15883,27 +15883,27 @@ var SubMenuPop = function(props) {
     return React__default.createElement("span", { className: prefixCls2 + "-icon-suffix" }, needPopOnBottom ? MergedIconDown : MergedIconRight);
   };
   var hasSelectedStatus = isChildrenSelected(children, selectedKeys) || isSelected;
-  var subMenuClickHandler = function(event2) {
+  var subMenuClickHandler = function(event) {
     onClickSubMenu(_key, level, "pop");
-    selectable && onClickMenuItem(_key, event2);
+    selectable && onClickMenuItem(_key, event);
   };
   return React__default.createElement(Dropdown$1, { trigger: "hover", onVisibleChange: function(visible) {
     return setPopupVisible(visible);
-  }, droplist: React__default.createElement(Menu$1, { id: instanceId, selectedKeys, onClickMenuItem: function(key, event2) {
-    onClickMenuItem(key, event2);
+  }, droplist: React__default.createElement(Menu$1, { id: instanceId, selectedKeys, onClickMenuItem: function(key, event) {
+    onClickMenuItem(key, event);
     setPopupVisible(false);
-  } }, children), triggerProps: __assign$1e({ position: needPopOnBottom ? "bl" : "rt", popupVisible, showArrow: true, autoAlignPopupMinWidth: true, classNames: "fadeIn", duration: 100, mouseEnterDelay: 50, mouseLeaveDelay: 50, className: cs$1(baseClassName + "-trigger", triggerProps && triggerProps.className) }, omit$1(triggerProps, ["className"])) }, React__default.createElement("div", { tabIndex: 0, "aria-haspopup": true, "aria-expanded": popupVisible, "aria-controls": instanceId, ref: forwardedRef, style, className: cs$1(baseClassName, baseClassName + "-header", (_a = {}, _a[prefixCls2 + "-selected"] = hasSelectedStatus, _a), className), onClick: subMenuClickHandler, onKeyDown: function(event2) {
-    var keyCode = event2.keyCode || event2.which;
+  } }, children), triggerProps: __assign$1e({ position: needPopOnBottom ? "bl" : "rt", popupVisible, showArrow: true, autoAlignPopupMinWidth: true, classNames: "fadeIn", duration: 100, mouseEnterDelay: 50, mouseLeaveDelay: 50, className: cs$1(baseClassName + "-trigger", triggerProps && triggerProps.className) }, omit$1(triggerProps, ["className"])) }, React__default.createElement("div", { tabIndex: 0, "aria-haspopup": true, "aria-expanded": popupVisible, "aria-controls": instanceId, ref: forwardedRef, style, className: cs$1(baseClassName, baseClassName + "-header", (_a = {}, _a[prefixCls2 + "-selected"] = hasSelectedStatus, _a), className), onClick: subMenuClickHandler, onKeyDown: function(event) {
+    var keyCode = event.keyCode || event.which;
     if (keyCode === Enter.code) {
-      subMenuClickHandler(event2);
+      subMenuClickHandler(event);
     }
   } }, React__default.createElement(MenuIndent, { prefixCls: prefixCls2, levelIndent, level }), title2, renderSuffix(), hasSelectedStatus && mode === "horizontal" ? React__default.createElement("div", { className: prefixCls2 + "-selected-label" }) : null));
 };
 var SubMenuPop$1 = SubMenuPop;
 var __assign$1d = globalThis && globalThis.__assign || function() {
   __assign$1d = Object.assign || function(t2) {
-    for (var s, i2 = 1, n = arguments.length; i2 < n; i2++) {
-      s = arguments[i2];
+    for (var s, i = 1, n = arguments.length; i < n; i++) {
+      s = arguments[i];
       for (var p in s)
         if (Object.prototype.hasOwnProperty.call(s, p))
           t2[p] = s[p];
@@ -15940,8 +15940,8 @@ var transformNames = [
 ];
 function setTransformStyle(value) {
   var style = {};
-  transformNames.forEach(function(name2) {
-    style[name2] = value;
+  transformNames.forEach(function(name) {
+    style[name] = value;
   });
   return style;
 }
@@ -15963,8 +15963,8 @@ function getStyle(element, prop) {
 }
 var __assign$1c = globalThis && globalThis.__assign || function() {
   __assign$1c = Object.assign || function(t2) {
-    for (var s, i2 = 1, n = arguments.length; i2 < n; i2++) {
-      s = arguments[i2];
+    for (var s, i = 1, n = arguments.length; i < n; i++) {
+      s = arguments[i];
       for (var p in s)
         if (Object.prototype.hasOwnProperty.call(s, p))
           t2[p] = s[p];
@@ -15977,16 +15977,16 @@ var __read$T = globalThis && globalThis.__read || function(o, n) {
   var m = typeof Symbol === "function" && o[Symbol.iterator];
   if (!m)
     return o;
-  var i2 = m.call(o), r, ar = [], e;
+  var i = m.call(o), r, ar = [], e;
   try {
-    while ((n === void 0 || n-- > 0) && !(r = i2.next()).done)
+    while ((n === void 0 || n-- > 0) && !(r = i.next()).done)
       ar.push(r.value);
   } catch (error2) {
     e = { error: error2 };
   } finally {
     try {
-      if (r && !r.done && (m = i2["return"]))
-        m.call(i2);
+      if (r && !r.done && (m = i["return"]))
+        m.call(i);
     } finally {
       if (e)
         throw e.error;
@@ -15996,11 +15996,11 @@ var __read$T = globalThis && globalThis.__read || function(o, n) {
 };
 var __spreadArray$o = globalThis && globalThis.__spreadArray || function(to, from, pack) {
   if (pack || arguments.length === 2)
-    for (var i2 = 0, l = from.length, ar; i2 < l; i2++) {
-      if (ar || !(i2 in from)) {
+    for (var i = 0, l = from.length, ar; i < l; i++) {
+      if (ar || !(i in from)) {
         if (!ar)
-          ar = Array.prototype.slice.call(from, 0, i2);
-        ar[i2] = from[i2];
+          ar = Array.prototype.slice.call(from, 0, i);
+        ar[i] = from[i];
       }
     }
   return to.concat(ar || Array.prototype.slice.call(from));
@@ -16045,8 +16045,8 @@ var OverflowWrap = function(props) {
     var menuItemIndex = 0;
     var currentItemRight = 0;
     var overflowSubMenuWidth = 0;
-    for (var i2 = 0; i2 < childNodeList.length; i2++) {
-      var node = childNodeList[i2];
+    for (var i = 0; i < childNodeList.length; i++) {
+      var node = childNodeList[i];
       var classNames = node.className.split(" ");
       var isOverflowSubMenu = classNames.indexOf(overflowSubMenuClass) > -1;
       var isOverflowSubMenuMirror = classNames.indexOf(overflowSubMenuMirrorClass) > -1;
@@ -16112,9 +16112,9 @@ function ownKeys$n(object, enumerableOnly) {
   return keys2;
 }
 function _objectSpread$n(target2) {
-  for (var i2 = 1; i2 < arguments.length; i2++) {
-    var source = arguments[i2] != null ? arguments[i2] : {};
-    if (i2 % 2) {
+  for (var i = 1; i < arguments.length; i++) {
+    var source = arguments[i] != null ? arguments[i] : {};
+    if (i % 2) {
       ownKeys$n(Object(source), true).forEach(function(key) {
         _defineProperty$1(target2, key, source[key]);
       });
@@ -16172,9 +16172,9 @@ function ownKeys$m(object, enumerableOnly) {
   return keys2;
 }
 function _objectSpread$m(target2) {
-  for (var i2 = 1; i2 < arguments.length; i2++) {
-    var source = arguments[i2] != null ? arguments[i2] : {};
-    if (i2 % 2) {
+  for (var i = 1; i < arguments.length; i++) {
+    var source = arguments[i] != null ? arguments[i] : {};
+    if (i % 2) {
       ownKeys$m(Object(source), true).forEach(function(key) {
         _defineProperty$1(target2, key, source[key]);
       });
@@ -16236,9 +16236,9 @@ function ownKeys$l(object, enumerableOnly) {
   return keys2;
 }
 function _objectSpread$l(target2) {
-  for (var i2 = 1; i2 < arguments.length; i2++) {
-    var source = arguments[i2] != null ? arguments[i2] : {};
-    if (i2 % 2) {
+  for (var i = 1; i < arguments.length; i++) {
+    var source = arguments[i] != null ? arguments[i] : {};
+    if (i % 2) {
       ownKeys$l(Object(source), true).forEach(function(key) {
         _defineProperty$1(target2, key, source[key]);
       });
@@ -16300,9 +16300,9 @@ function ownKeys$k(object, enumerableOnly) {
   return keys2;
 }
 function _objectSpread$k(target2) {
-  for (var i2 = 1; i2 < arguments.length; i2++) {
-    var source = arguments[i2] != null ? arguments[i2] : {};
-    if (i2 % 2) {
+  for (var i = 1; i < arguments.length; i++) {
+    var source = arguments[i] != null ? arguments[i] : {};
+    if (i % 2) {
       ownKeys$k(Object(source), true).forEach(function(key) {
         _defineProperty$1(target2, key, source[key]);
       });
@@ -16362,9 +16362,9 @@ function ownKeys$j(object, enumerableOnly) {
   return keys2;
 }
 function _objectSpread$j(target2) {
-  for (var i2 = 1; i2 < arguments.length; i2++) {
-    var source = arguments[i2] != null ? arguments[i2] : {};
-    if (i2 % 2) {
+  for (var i = 1; i < arguments.length; i++) {
+    var source = arguments[i] != null ? arguments[i] : {};
+    if (i % 2) {
       ownKeys$j(Object(source), true).forEach(function(key) {
         _defineProperty$1(target2, key, source[key]);
       });
@@ -16424,9 +16424,9 @@ function ownKeys$i(object, enumerableOnly) {
   return keys2;
 }
 function _objectSpread$i(target2) {
-  for (var i2 = 1; i2 < arguments.length; i2++) {
-    var source = arguments[i2] != null ? arguments[i2] : {};
-    if (i2 % 2) {
+  for (var i = 1; i < arguments.length; i++) {
+    var source = arguments[i] != null ? arguments[i] : {};
+    if (i % 2) {
       ownKeys$i(Object(source), true).forEach(function(key) {
         _defineProperty$1(target2, key, source[key]);
       });
@@ -16486,9 +16486,9 @@ function ownKeys$h(object, enumerableOnly) {
   return keys2;
 }
 function _objectSpread$h(target2) {
-  for (var i2 = 1; i2 < arguments.length; i2++) {
-    var source = arguments[i2] != null ? arguments[i2] : {};
-    if (i2 % 2) {
+  for (var i = 1; i < arguments.length; i++) {
+    var source = arguments[i] != null ? arguments[i] : {};
+    if (i % 2) {
       ownKeys$h(Object(source), true).forEach(function(key) {
         _defineProperty$1(target2, key, source[key]);
       });
@@ -16536,8 +16536,8 @@ IconCaretUp.displayName = "IconCaretUp";
 var IconCaretUp$1 = IconCaretUp;
 var __assign$1b = globalThis && globalThis.__assign || function() {
   __assign$1b = Object.assign || function(t2) {
-    for (var s, i2 = 1, n = arguments.length; i2 < n; i2++) {
-      s = arguments[i2];
+    for (var s, i = 1, n = arguments.length; i < n; i++) {
+      s = arguments[i];
       for (var p in s)
         if (Object.prototype.hasOwnProperty.call(s, p))
           t2[p] = s[p];
@@ -16588,16 +16588,16 @@ var __read$S = globalThis && globalThis.__read || function(o, n) {
   var m = typeof Symbol === "function" && o[Symbol.iterator];
   if (!m)
     return o;
-  var i2 = m.call(o), r, ar = [], e;
+  var i = m.call(o), r, ar = [], e;
   try {
-    while ((n === void 0 || n-- > 0) && !(r = i2.next()).done)
+    while ((n === void 0 || n-- > 0) && !(r = i.next()).done)
       ar.push(r.value);
   } catch (error2) {
     e = { error: error2 };
   } finally {
     try {
-      if (r && !r.done && (m = i2["return"]))
-        m.call(i2);
+      if (r && !r.done && (m = i["return"]))
+        m.call(i);
     } finally {
       if (e)
         throw e.error;
@@ -16714,16 +16714,16 @@ var __read$R = globalThis && globalThis.__read || function(o, n) {
   var m = typeof Symbol === "function" && o[Symbol.iterator];
   if (!m)
     return o;
-  var i2 = m.call(o), r, ar = [], e;
+  var i = m.call(o), r, ar = [], e;
   try {
-    while ((n === void 0 || n-- > 0) && !(r = i2.next()).done)
+    while ((n === void 0 || n-- > 0) && !(r = i.next()).done)
       ar.push(r.value);
   } catch (error2) {
     e = { error: error2 };
   } finally {
     try {
-      if (r && !r.done && (m = i2["return"]))
-        m.call(i2);
+      if (r && !r.done && (m = i["return"]))
+        m.call(i);
     } finally {
       if (e)
         throw e.error;
@@ -16733,11 +16733,11 @@ var __read$R = globalThis && globalThis.__read || function(o, n) {
 };
 var __spreadArray$n = globalThis && globalThis.__spreadArray || function(to, from, pack) {
   if (pack || arguments.length === 2)
-    for (var i2 = 0, l = from.length, ar; i2 < l; i2++) {
-      if (ar || !(i2 in from)) {
+    for (var i = 0, l = from.length, ar; i < l; i++) {
+      if (ar || !(i in from)) {
         if (!ar)
-          ar = Array.prototype.slice.call(from, 0, i2);
-        ar[i2] = from[i2];
+          ar = Array.prototype.slice.call(from, 0, i);
+        ar[i] = from[i];
       }
     }
   return to.concat(ar || Array.prototype.slice.call(from));
@@ -16995,8 +16995,8 @@ SplitGroupComponent.displayName = "ResizeBoxSplitGroup";
 var SplitGroup$1 = SplitGroupComponent;
 var __assign$1a = globalThis && globalThis.__assign || function() {
   __assign$1a = Object.assign || function(t2) {
-    for (var s, i2 = 1, n = arguments.length; i2 < n; i2++) {
-      s = arguments[i2];
+    for (var s, i = 1, n = arguments.length; i < n; i++) {
+      s = arguments[i];
       for (var p in s)
         if (Object.prototype.hasOwnProperty.call(s, p))
           t2[p] = s[p];
@@ -17009,16 +17009,16 @@ var __read$Q = globalThis && globalThis.__read || function(o, n) {
   var m = typeof Symbol === "function" && o[Symbol.iterator];
   if (!m)
     return o;
-  var i2 = m.call(o), r, ar = [], e;
+  var i = m.call(o), r, ar = [], e;
   try {
-    while ((n === void 0 || n-- > 0) && !(r = i2.next()).done)
+    while ((n === void 0 || n-- > 0) && !(r = i.next()).done)
       ar.push(r.value);
   } catch (error2) {
     e = { error: error2 };
   } finally {
     try {
-      if (r && !r.done && (m = i2["return"]))
-        m.call(i2);
+      if (r && !r.done && (m = i["return"]))
+        m.call(i);
     } finally {
       if (e)
         throw e.error;
@@ -17170,8 +17170,8 @@ ResizeBoxComponent.displayName = "ResizeBox";
 var ResizeBox$1 = ResizeBoxComponent;
 var __assign$19 = globalThis && globalThis.__assign || function() {
   __assign$19 = Object.assign || function(t2) {
-    for (var s, i2 = 1, n = arguments.length; i2 < n; i2++) {
-      s = arguments[i2];
+    for (var s, i = 1, n = arguments.length; i < n; i++) {
+      s = arguments[i];
       for (var p in s)
         if (Object.prototype.hasOwnProperty.call(s, p))
           t2[p] = s[p];
@@ -17256,8 +17256,8 @@ var responsiveObserve = {
 var ResponsiveObserve = responsiveObserve;
 var __assign$18 = globalThis && globalThis.__assign || function() {
   __assign$18 = Object.assign || function(t2) {
-    for (var s, i2 = 1, n = arguments.length; i2 < n; i2++) {
-      s = arguments[i2];
+    for (var s, i = 1, n = arguments.length; i < n; i++) {
+      s = arguments[i];
       for (var p in s)
         if (Object.prototype.hasOwnProperty.call(s, p))
           t2[p] = s[p];
@@ -17270,16 +17270,16 @@ var __read$P = globalThis && globalThis.__read || function(o, n) {
   var m = typeof Symbol === "function" && o[Symbol.iterator];
   if (!m)
     return o;
-  var i2 = m.call(o), r, ar = [], e;
+  var i = m.call(o), r, ar = [], e;
   try {
-    while ((n === void 0 || n-- > 0) && !(r = i2.next()).done)
+    while ((n === void 0 || n-- > 0) && !(r = i.next()).done)
       ar.push(r.value);
   } catch (error2) {
     e = { error: error2 };
   } finally {
     try {
-      if (r && !r.done && (m = i2["return"]))
-        m.call(i2);
+      if (r && !r.done && (m = i["return"]))
+        m.call(i);
     } finally {
       if (e)
         throw e.error;
@@ -17292,13 +17292,13 @@ var SiderContext = createContext({
   collapsedWidth: 64
 });
 var generateId = function() {
-  var i2 = 0;
+  var i = 0;
   return function(prefix) {
     if (prefix === void 0) {
       prefix = "";
     }
-    i2 += 1;
-    return "" + prefix + i2;
+    i += 1;
+    return "" + prefix + i;
   };
 }();
 function Sider(props, ref) {
@@ -17379,8 +17379,8 @@ SiderComponent.displayName = "LayoutSider";
 var Sider$1 = SiderComponent;
 var __assign$17 = globalThis && globalThis.__assign || function() {
   __assign$17 = Object.assign || function(t2) {
-    for (var s, i2 = 1, n = arguments.length; i2 < n; i2++) {
-      s = arguments[i2];
+    for (var s, i = 1, n = arguments.length; i < n; i++) {
+      s = arguments[i];
       for (var p in s)
         if (Object.prototype.hasOwnProperty.call(s, p))
           t2[p] = s[p];
@@ -17395,9 +17395,9 @@ var __rest$y = globalThis && globalThis.__rest || function(s, e) {
     if (Object.prototype.hasOwnProperty.call(s, p) && e.indexOf(p) < 0)
       t2[p] = s[p];
   if (s != null && typeof Object.getOwnPropertySymbols === "function")
-    for (var i2 = 0, p = Object.getOwnPropertySymbols(s); i2 < p.length; i2++) {
-      if (e.indexOf(p[i2]) < 0 && Object.prototype.propertyIsEnumerable.call(s, p[i2]))
-        t2[p[i2]] = s[p[i2]];
+    for (var i = 0, p = Object.getOwnPropertySymbols(s); i < p.length; i++) {
+      if (e.indexOf(p[i]) < 0 && Object.prototype.propertyIsEnumerable.call(s, p[i]))
+        t2[p[i]] = s[p[i]];
     }
   return t2;
 };
@@ -17413,8 +17413,8 @@ HeaderComponent.displayName = "LayoutHeader";
 var Header$2 = HeaderComponent;
 var __assign$16 = globalThis && globalThis.__assign || function() {
   __assign$16 = Object.assign || function(t2) {
-    for (var s, i2 = 1, n = arguments.length; i2 < n; i2++) {
-      s = arguments[i2];
+    for (var s, i = 1, n = arguments.length; i < n; i++) {
+      s = arguments[i];
       for (var p in s)
         if (Object.prototype.hasOwnProperty.call(s, p))
           t2[p] = s[p];
@@ -17429,9 +17429,9 @@ var __rest$x = globalThis && globalThis.__rest || function(s, e) {
     if (Object.prototype.hasOwnProperty.call(s, p) && e.indexOf(p) < 0)
       t2[p] = s[p];
   if (s != null && typeof Object.getOwnPropertySymbols === "function")
-    for (var i2 = 0, p = Object.getOwnPropertySymbols(s); i2 < p.length; i2++) {
-      if (e.indexOf(p[i2]) < 0 && Object.prototype.propertyIsEnumerable.call(s, p[i2]))
-        t2[p[i2]] = s[p[i2]];
+    for (var i = 0, p = Object.getOwnPropertySymbols(s); i < p.length; i++) {
+      if (e.indexOf(p[i]) < 0 && Object.prototype.propertyIsEnumerable.call(s, p[i]))
+        t2[p[i]] = s[p[i]];
     }
   return t2;
 };
@@ -17447,8 +17447,8 @@ FooterComponent.displayName = "LayoutFooter";
 var Footer$2 = FooterComponent;
 var __assign$15 = globalThis && globalThis.__assign || function() {
   __assign$15 = Object.assign || function(t2) {
-    for (var s, i2 = 1, n = arguments.length; i2 < n; i2++) {
-      s = arguments[i2];
+    for (var s, i = 1, n = arguments.length; i < n; i++) {
+      s = arguments[i];
       for (var p in s)
         if (Object.prototype.hasOwnProperty.call(s, p))
           t2[p] = s[p];
@@ -17463,9 +17463,9 @@ var __rest$w = globalThis && globalThis.__rest || function(s, e) {
     if (Object.prototype.hasOwnProperty.call(s, p) && e.indexOf(p) < 0)
       t2[p] = s[p];
   if (s != null && typeof Object.getOwnPropertySymbols === "function")
-    for (var i2 = 0, p = Object.getOwnPropertySymbols(s); i2 < p.length; i2++) {
-      if (e.indexOf(p[i2]) < 0 && Object.prototype.propertyIsEnumerable.call(s, p[i2]))
-        t2[p[i2]] = s[p[i2]];
+    for (var i = 0, p = Object.getOwnPropertySymbols(s); i < p.length; i++) {
+      if (e.indexOf(p[i]) < 0 && Object.prototype.propertyIsEnumerable.call(s, p[i]))
+        t2[p[i]] = s[p[i]];
     }
   return t2;
 };
@@ -17481,8 +17481,8 @@ contentComponent.displayName = "LayoutContent";
 var Content$1 = contentComponent;
 var __assign$14 = globalThis && globalThis.__assign || function() {
   __assign$14 = Object.assign || function(t2) {
-    for (var s, i2 = 1, n = arguments.length; i2 < n; i2++) {
-      s = arguments[i2];
+    for (var s, i = 1, n = arguments.length; i < n; i++) {
+      s = arguments[i];
       for (var p in s)
         if (Object.prototype.hasOwnProperty.call(s, p))
           t2[p] = s[p];
@@ -17497,9 +17497,9 @@ var __rest$v = globalThis && globalThis.__rest || function(s, e) {
     if (Object.prototype.hasOwnProperty.call(s, p) && e.indexOf(p) < 0)
       t2[p] = s[p];
   if (s != null && typeof Object.getOwnPropertySymbols === "function")
-    for (var i2 = 0, p = Object.getOwnPropertySymbols(s); i2 < p.length; i2++) {
-      if (e.indexOf(p[i2]) < 0 && Object.prototype.propertyIsEnumerable.call(s, p[i2]))
-        t2[p[i2]] = s[p[i2]];
+    for (var i = 0, p = Object.getOwnPropertySymbols(s); i < p.length; i++) {
+      if (e.indexOf(p[i]) < 0 && Object.prototype.propertyIsEnumerable.call(s, p[i]))
+        t2[p[i]] = s[p[i]];
     }
   return t2;
 };
@@ -17507,16 +17507,16 @@ var __read$O = globalThis && globalThis.__read || function(o, n) {
   var m = typeof Symbol === "function" && o[Symbol.iterator];
   if (!m)
     return o;
-  var i2 = m.call(o), r, ar = [], e;
+  var i = m.call(o), r, ar = [], e;
   try {
-    while ((n === void 0 || n-- > 0) && !(r = i2.next()).done)
+    while ((n === void 0 || n-- > 0) && !(r = i.next()).done)
       ar.push(r.value);
   } catch (error2) {
     e = { error: error2 };
   } finally {
     try {
-      if (r && !r.done && (m = i2["return"]))
-        m.call(i2);
+      if (r && !r.done && (m = i["return"]))
+        m.call(i);
     } finally {
       if (e)
         throw e.error;
@@ -17526,11 +17526,11 @@ var __read$O = globalThis && globalThis.__read || function(o, n) {
 };
 var __spreadArray$m = globalThis && globalThis.__spreadArray || function(to, from, pack) {
   if (pack || arguments.length === 2)
-    for (var i2 = 0, l = from.length, ar; i2 < l; i2++) {
-      if (ar || !(i2 in from)) {
+    for (var i = 0, l = from.length, ar; i < l; i++) {
+      if (ar || !(i in from)) {
         if (!ar)
-          ar = Array.prototype.slice.call(from, 0, i2);
-        ar[i2] = from[i2];
+          ar = Array.prototype.slice.call(from, 0, i);
+        ar[i] = from[i];
       }
     }
   return to.concat(ar || Array.prototype.slice.call(from));
@@ -17581,9 +17581,9 @@ function ownKeys$g(object, enumerableOnly) {
   return keys2;
 }
 function _objectSpread$g(target2) {
-  for (var i2 = 1; i2 < arguments.length; i2++) {
-    var source = arguments[i2] != null ? arguments[i2] : {};
-    if (i2 % 2) {
+  for (var i = 1; i < arguments.length; i++) {
+    var source = arguments[i] != null ? arguments[i] : {};
+    if (i % 2) {
       ownKeys$g(Object(source), true).forEach(function(key) {
         _defineProperty$1(target2, key, source[key]);
       });
@@ -17641,9 +17641,9 @@ function ownKeys$f(object, enumerableOnly) {
   return keys2;
 }
 function _objectSpread$f(target2) {
-  for (var i2 = 1; i2 < arguments.length; i2++) {
-    var source = arguments[i2] != null ? arguments[i2] : {};
-    if (i2 % 2) {
+  for (var i = 1; i < arguments.length; i++) {
+    var source = arguments[i] != null ? arguments[i] : {};
+    if (i % 2) {
       ownKeys$f(Object(source), true).forEach(function(key) {
         _defineProperty$1(target2, key, source[key]);
       });
@@ -17689,8 +17689,8 @@ IconMenuUnfold.displayName = "IconMenuUnfold";
 var IconMenuUnfold$1 = IconMenuUnfold;
 var __assign$13 = globalThis && globalThis.__assign || function() {
   __assign$13 = Object.assign || function(t2) {
-    for (var s, i2 = 1, n = arguments.length; i2 < n; i2++) {
-      s = arguments[i2];
+    for (var s, i = 1, n = arguments.length; i < n; i++) {
+      s = arguments[i];
       for (var p in s)
         if (Object.prototype.hasOwnProperty.call(s, p))
           t2[p] = s[p];
@@ -17705,9 +17705,9 @@ var __rest$u = globalThis && globalThis.__rest || function(s, e) {
     if (Object.prototype.hasOwnProperty.call(s, p) && e.indexOf(p) < 0)
       t2[p] = s[p];
   if (s != null && typeof Object.getOwnPropertySymbols === "function")
-    for (var i2 = 0, p = Object.getOwnPropertySymbols(s); i2 < p.length; i2++) {
-      if (e.indexOf(p[i2]) < 0 && Object.prototype.propertyIsEnumerable.call(s, p[i2]))
-        t2[p[i2]] = s[p[i2]];
+    for (var i = 0, p = Object.getOwnPropertySymbols(s); i < p.length; i++) {
+      if (e.indexOf(p[i]) < 0 && Object.prototype.propertyIsEnumerable.call(s, p[i]))
+        t2[p[i]] = s[p[i]];
     }
   return t2;
 };
@@ -17715,16 +17715,16 @@ var __read$N = globalThis && globalThis.__read || function(o, n) {
   var m = typeof Symbol === "function" && o[Symbol.iterator];
   if (!m)
     return o;
-  var i2 = m.call(o), r, ar = [], e;
+  var i = m.call(o), r, ar = [], e;
   try {
-    while ((n === void 0 || n-- > 0) && !(r = i2.next()).done)
+    while ((n === void 0 || n-- > 0) && !(r = i.next()).done)
       ar.push(r.value);
   } catch (error2) {
     e = { error: error2 };
   } finally {
     try {
-      if (r && !r.done && (m = i2["return"]))
-        m.call(i2);
+      if (r && !r.done && (m = i["return"]))
+        m.call(i);
     } finally {
       if (e)
         throw e.error;
@@ -17734,11 +17734,11 @@ var __read$N = globalThis && globalThis.__read || function(o, n) {
 };
 var __spreadArray$l = globalThis && globalThis.__spreadArray || function(to, from, pack) {
   if (pack || arguments.length === 2)
-    for (var i2 = 0, l = from.length, ar; i2 < l; i2++) {
-      if (ar || !(i2 in from)) {
+    for (var i = 0, l = from.length, ar; i < l; i++) {
+      if (ar || !(i in from)) {
         if (!ar)
-          ar = Array.prototype.slice.call(from, 0, i2);
-        ar[i2] = from[i2];
+          ar = Array.prototype.slice.call(from, 0, i);
+        ar[i] = from[i];
       }
     }
   return to.concat(ar || Array.prototype.slice.call(from));
@@ -17837,10 +17837,10 @@ function Menu(baseProps, ref) {
       }
       forceUpdate();
     },
-    onClickMenuItem: function(key, event2) {
+    onClickMenuItem: function(key, event) {
       var _a2;
       selectable && setSelectedKeys([key]);
-      onClickMenuItem && onClickMenuItem(key, event2, (_a2 = menuInfoMap[key]) === null || _a2 === void 0 ? void 0 : _a2.keyPath);
+      onClickMenuItem && onClickMenuItem(key, event, (_a2 = menuInfoMap[key]) === null || _a2 === void 0 ? void 0 : _a2.keyPath);
     },
     onClickSubMenu: function(key, level, type) {
       var _a2;
@@ -18445,7 +18445,7 @@ var customParseFormat$1 = { exports: {} };
   !function(t2, e) {
     module.exports = e();
   }(commonjsGlobal, function() {
-    var t2 = { LTS: "h:mm:ss A", LT: "h:mm A", L: "MM/DD/YYYY", LL: "MMMM D, YYYY", LLL: "MMMM D, YYYY h:mm A", LLLL: "dddd, MMMM D, YYYY h:mm A" }, e = /(\[[^[]*\])|([-:/.()\s]+)|(A|a|YYYY|YY?|MM?M?M?|Do|DD?|hh?|HH?|mm?|ss?|S{1,3}|z|ZZ?)/g, n = /\d\d/, r = /\d\d?/, i2 = /\d*[^\s\d-_:/()]+/, o = {}, s = function(t3) {
+    var t2 = { LTS: "h:mm:ss A", LT: "h:mm A", L: "MM/DD/YYYY", LL: "MMMM D, YYYY", LLL: "MMMM D, YYYY h:mm A", LLLL: "dddd, MMMM D, YYYY h:mm A" }, e = /(\[[^[]*\])|([-:/.()\s]+)|(A|a|YYYY|YY?|MM?M?M?|Do|DD?|hh?|HH?|mm?|ss?|S{1,3}|z|ZZ?)/g, n = /\d\d/, r = /\d\d?/, i = /\d*[^\s\d-_:/()]+/, o = {}, s = function(t3) {
       return (t3 = +t3) + (t3 > 68 ? 1900 : 2e3);
     };
     var a = function(t3) {
@@ -18467,17 +18467,17 @@ var customParseFormat$1 = { exports: {} };
     }, h = function(t3, e2) {
       var n2, r2 = o.meridiem;
       if (r2) {
-        for (var i3 = 1; i3 <= 24; i3 += 1)
-          if (t3.indexOf(r2(i3, 0, e2)) > -1) {
-            n2 = i3 > 12;
+        for (var i2 = 1; i2 <= 24; i2 += 1)
+          if (t3.indexOf(r2(i2, 0, e2)) > -1) {
+            n2 = i2 > 12;
             break;
           }
       } else
         n2 = t3 === (e2 ? "pm" : "PM");
       return n2;
-    }, d = { A: [i2, function(t3) {
+    }, d = { A: [i, function(t3) {
       this.afternoon = h(t3, false);
-    }], a: [i2, function(t3) {
+    }], a: [i, function(t3) {
       this.afternoon = h(t3, true);
     }], S: [/\d/, function(t3) {
       this.milliseconds = 100 * +t3;
@@ -18485,19 +18485,19 @@ var customParseFormat$1 = { exports: {} };
       this.milliseconds = 10 * +t3;
     }], SSS: [/\d{3}/, function(t3) {
       this.milliseconds = +t3;
-    }], s: [r, a("seconds")], ss: [r, a("seconds")], m: [r, a("minutes")], mm: [r, a("minutes")], H: [r, a("hours")], h: [r, a("hours")], HH: [r, a("hours")], hh: [r, a("hours")], D: [r, a("day")], DD: [n, a("day")], Do: [i2, function(t3) {
+    }], s: [r, a("seconds")], ss: [r, a("seconds")], m: [r, a("minutes")], mm: [r, a("minutes")], H: [r, a("hours")], h: [r, a("hours")], HH: [r, a("hours")], hh: [r, a("hours")], D: [r, a("day")], DD: [n, a("day")], Do: [i, function(t3) {
       var e2 = o.ordinal, n2 = t3.match(/\d+/);
       if (this.day = n2[0], e2)
         for (var r2 = 1; r2 <= 31; r2 += 1)
           e2(r2).replace(/\[|\]/g, "") === t3 && (this.day = r2);
-    }], M: [r, a("month")], MM: [n, a("month")], MMM: [i2, function(t3) {
+    }], M: [r, a("month")], MM: [n, a("month")], MMM: [i, function(t3) {
       var e2 = u("months"), n2 = (u("monthsShort") || e2.map(function(t4) {
         return t4.substr(0, 3);
       })).indexOf(t3) + 1;
       if (n2 < 1)
         throw new Error();
       this.month = n2 % 12 || n2;
-    }], MMMM: [i2, function(t3) {
+    }], MMMM: [i, function(t3) {
       var e2 = u("months").indexOf(t3) + 1;
       if (e2 < 1)
         throw new Error();
@@ -18506,11 +18506,11 @@ var customParseFormat$1 = { exports: {} };
       this.year = s(t3);
     }], YYYY: [/\d{4}/, a("year")], Z: f, ZZ: f };
     function c(n2) {
-      var r2, i3;
-      r2 = n2, i3 = o && o.formats;
+      var r2, i2;
+      r2 = n2, i2 = o && o.formats;
       for (var s2 = (n2 = r2.replace(/(\[[^\]]+])|(LTS?|l{1,4}|L{1,4})/g, function(e2, n3, r3) {
         var o2 = r3 && r3.toUpperCase();
-        return n3 || i3[r3] || t2[r3] || i3[o2].replace(/(\[[^\]]+])|(MMMM|MM|DD|dddd)/g, function(t3, e3, n4) {
+        return n3 || i2[r3] || t2[r3] || i2[o2].replace(/(\[[^\]]+])|(MMMM|MM|DD|dddd)/g, function(t3, e3, n4) {
           return e3 || n4.slice(1);
         });
       })).match(e), a2 = s2.length, f2 = 0; f2 < a2; f2 += 1) {
@@ -18519,11 +18519,11 @@ var customParseFormat$1 = { exports: {} };
       }
       return function(t3) {
         for (var e2 = {}, n3 = 0, r3 = 0; n3 < a2; n3 += 1) {
-          var i4 = s2[n3];
-          if (typeof i4 == "string")
-            r3 += i4.length;
+          var i3 = s2[n3];
+          if (typeof i3 == "string")
+            r3 += i3.length;
           else {
-            var o2 = i4.regex, f3 = i4.parser, u3 = t3.substr(r3), h3 = o2.exec(u3)[0];
+            var o2 = i3.regex, f3 = i3.parser, u3 = t3.substr(r3), h3 = o2.exec(u3)[0];
             f3.call(e2, h3), t3 = t3.replace(h3, "");
           }
         }
@@ -18538,7 +18538,7 @@ var customParseFormat$1 = { exports: {} };
     }
     return function(t3, e2, n2) {
       n2.p.customParseFormat = true, t3 && t3.parseTwoDigitYear && (s = t3.parseTwoDigitYear);
-      var r2 = e2.prototype, i3 = r2.parse;
+      var r2 = e2.prototype, i2 = r2.parse;
       r2.parse = function(t4) {
         var e3 = t4.date, r3 = t4.utc, s2 = t4.args;
         this.$u = r3;
@@ -18549,8 +18549,8 @@ var customParseFormat$1 = { exports: {} };
             try {
               if (["x", "X"].indexOf(e4) > -1)
                 return new Date((e4 === "X" ? 1e3 : 1) * t5);
-              var r4 = c(e4)(t5), i4 = r4.year, o2 = r4.month, s3 = r4.day, a3 = r4.hours, f3 = r4.minutes, u3 = r4.seconds, h3 = r4.milliseconds, d3 = r4.zone, l2 = new Date(), m2 = s3 || (i4 || o2 ? 1 : l2.getDate()), M2 = i4 || l2.getFullYear(), Y = 0;
-              i4 && !o2 || (Y = o2 > 0 ? o2 - 1 : l2.getMonth());
+              var r4 = c(e4)(t5), i3 = r4.year, o2 = r4.month, s3 = r4.day, a3 = r4.hours, f3 = r4.minutes, u3 = r4.seconds, h3 = r4.milliseconds, d3 = r4.zone, l2 = new Date(), m2 = s3 || (i3 || o2 ? 1 : l2.getDate()), M2 = i3 || l2.getFullYear(), Y = 0;
+              i3 && !o2 || (Y = o2 > 0 ? o2 - 1 : l2.getMonth());
               var p = a3 || 0, v = f3 || 0, D = u3 || 0, g = h3 || 0;
               return d3 ? new Date(Date.UTC(M2, Y, m2, p, v, D, g + 60 * d3.offset * 1e3)) : n3 ? new Date(Date.UTC(M2, Y, m2, p, v, D, g)) : new Date(M2, Y, m2, p, v, D, g);
             } catch (t6) {
@@ -18568,7 +18568,7 @@ var customParseFormat$1 = { exports: {} };
             m === l && (this.$d = new Date(""));
           }
         else
-          i3.call(this, t4);
+          i2.call(this, t4);
       };
     };
   });
@@ -18576,12 +18576,12 @@ var customParseFormat$1 = { exports: {} };
 var customParseFormat = customParseFormat$1.exports;
 var isBetween$1 = { exports: {} };
 (function(module, exports) {
-  !function(e, i2) {
-    module.exports = i2();
+  !function(e, i) {
+    module.exports = i();
   }(commonjsGlobal, function() {
-    return function(e, i2, t2) {
-      i2.prototype.isBetween = function(e2, i3, s, f) {
-        var n = t2(e2), o = t2(i3), r = (f = f || "()")[0] === "(", u = f[1] === ")";
+    return function(e, i, t2) {
+      i.prototype.isBetween = function(e2, i2, s, f) {
+        var n = t2(e2), o = t2(i2), r = (f = f || "()")[0] === "(", u = f[1] === ")";
         return (r ? this.isAfter(n, s) : !this.isBefore(n, s)) && (u ? this.isBefore(o, s) : !this.isAfter(o, s)) || (r ? this.isBefore(n, s) : !this.isAfter(n, s)) && (u ? this.isAfter(o, s) : !this.isBefore(o, s));
       };
     };
@@ -18594,11 +18594,11 @@ var weekOfYear$1 = { exports: {} };
     module.exports = t2();
   }(commonjsGlobal, function() {
     var e = "week", t2 = "year";
-    return function(i2, n, r) {
+    return function(i, n, r) {
       var f = n.prototype;
-      f.week = function(i3) {
-        if (i3 === void 0 && (i3 = null), i3 !== null)
-          return this.add(7 * (i3 - this.week()), "day");
+      f.week = function(i2) {
+        if (i2 === void 0 && (i2 = null), i2 !== null)
+          return this.add(7 * (i2 - this.week()), "day");
         var n2 = this.$locale().yearStart || 1;
         if (this.month() === 11 && this.date() > 25) {
           var f2 = r(this).startOf(t2).add(1, t2).date(n2), s = r(this).endOf(e);
@@ -18687,23 +18687,23 @@ var quarterOfYear = { exports: {} };
     module.exports = n();
   }(commonjsGlobal, function() {
     var t2 = "month", n = "quarter";
-    return function(e, i2) {
-      var r = i2.prototype;
+    return function(e, i) {
+      var r = i.prototype;
       r.quarter = function(t3) {
         return this.$utils().u(t3) ? Math.ceil((this.month() + 1) / 3) : this.month(this.month() % 3 + 3 * (t3 - 1));
       };
       var s = r.add;
-      r.add = function(e2, i3) {
-        return e2 = Number(e2), this.$utils().p(i3) === n ? this.add(3 * e2, t2) : s.bind(this)(e2, i3);
+      r.add = function(e2, i2) {
+        return e2 = Number(e2), this.$utils().p(i2) === n ? this.add(3 * e2, t2) : s.bind(this)(e2, i2);
       };
       var u = r.startOf;
-      r.startOf = function(e2, i3) {
-        var r2 = this.$utils(), s2 = !!r2.u(i3) || i3;
+      r.startOf = function(e2, i2) {
+        var r2 = this.$utils(), s2 = !!r2.u(i2) || i2;
         if (r2.p(e2) === n) {
           var o = this.quarter() - 1;
           return s2 ? this.month(3 * o).startOf(t2).startOf("day") : this.month(3 * o + 2).endOf(t2).endOf("day");
         }
-        return u.bind(this)(e2, i3);
+        return u.bind(this)(e2, i2);
       };
     };
   });
@@ -18711,8 +18711,8 @@ var quarterOfYear = { exports: {} };
 var QuarterOfYear = quarterOfYear.exports;
 var __assign$12 = globalThis && globalThis.__assign || function() {
   __assign$12 = Object.assign || function(t2) {
-    for (var s, i2 = 1, n = arguments.length; i2 < n; i2++) {
-      s = arguments[i2];
+    for (var s, i = 1, n = arguments.length; i < n; i++) {
+      s = arguments[i];
       for (var p in s)
         if (Object.prototype.hasOwnProperty.call(s, p))
           t2[p] = s[p];
@@ -18725,16 +18725,16 @@ var __read$M = globalThis && globalThis.__read || function(o, n) {
   var m = typeof Symbol === "function" && o[Symbol.iterator];
   if (!m)
     return o;
-  var i2 = m.call(o), r, ar = [], e;
+  var i = m.call(o), r, ar = [], e;
   try {
-    while ((n === void 0 || n-- > 0) && !(r = i2.next()).done)
+    while ((n === void 0 || n-- > 0) && !(r = i.next()).done)
       ar.push(r.value);
   } catch (error2) {
     e = { error: error2 };
   } finally {
     try {
-      if (r && !r.done && (m = i2["return"]))
-        m.call(i2);
+      if (r && !r.done && (m = i["return"]))
+        m.call(i);
     } finally {
       if (e)
         throw e.error;
@@ -18744,11 +18744,11 @@ var __read$M = globalThis && globalThis.__read || function(o, n) {
 };
 var __spreadArray$k = globalThis && globalThis.__spreadArray || function(to, from, pack) {
   if (pack || arguments.length === 2)
-    for (var i2 = 0, l = from.length, ar; i2 < l; i2++) {
-      if (ar || !(i2 in from)) {
+    for (var i = 0, l = from.length, ar; i < l; i++) {
+      if (ar || !(i in from)) {
         if (!ar)
-          ar = Array.prototype.slice.call(from, 0, i2);
-        ar[i2] = from[i2];
+          ar = Array.prototype.slice.call(from, 0, i);
+        ar[i] = from[i];
       }
     }
   return to.concat(ar || Array.prototype.slice.call(from));
@@ -18840,8 +18840,8 @@ var makeFormatParts = function(timestamp, timezone) {
 var tzOffset = function(timestamp, timezone) {
   var formatResult = makeFormatParts(timestamp, timezone);
   var filled = [];
-  for (var i2 = 0; i2 < formatResult.length; i2 += 1) {
-    var _a = formatResult[i2], type = _a.type, value = _a.value;
+  for (var i = 0; i < formatResult.length; i += 1) {
+    var _a = formatResult[i], type = _a.type, value = _a.value;
     var pos = typeToPos[type];
     if (pos >= 0) {
       filled[pos] = parseInt(value, 10);
@@ -18976,16 +18976,16 @@ var __read$L = globalThis && globalThis.__read || function(o, n) {
   var m = typeof Symbol === "function" && o[Symbol.iterator];
   if (!m)
     return o;
-  var i2 = m.call(o), r, ar = [], e;
+  var i = m.call(o), r, ar = [], e;
   try {
-    while ((n === void 0 || n-- > 0) && !(r = i2.next()).done)
+    while ((n === void 0 || n-- > 0) && !(r = i.next()).done)
       ar.push(r.value);
   } catch (error2) {
     e = { error: error2 };
   } finally {
     try {
-      if (r && !r.done && (m = i2["return"]))
-        m.call(i2);
+      if (r && !r.done && (m = i["return"]))
+        m.call(i);
     } finally {
       if (e)
         throw e.error;
@@ -19005,7 +19005,7 @@ function Group$1(baseProps) {
   var _a;
   var _b = useContext(ConfigContext), getPrefixCls = _b.getPrefixCls, ctxSize = _b.size, componentConfig2 = _b.componentConfig;
   var props = useMergeProps(baseProps, defaultProps$k, componentConfig2 === null || componentConfig2 === void 0 ? void 0 : componentConfig2["Radio.Group"]);
-  var style = props.style, className = props.className, name2 = props.name, children = props.children, direction = props.direction, type = props.type, mode = props.mode, options2 = props.options, disabled = props.disabled;
+  var style = props.style, className = props.className, name = props.name, children = props.children, direction = props.direction, type = props.type, mode = props.mode, options2 = props.options, disabled = props.disabled;
   var _c = __read$L(useMergeValue(void 0, {
     defaultValue: props.defaultValue,
     value: props.value
@@ -19013,13 +19013,13 @@ function Group$1(baseProps) {
   var size = props.size || ctxSize;
   var prefixCls2 = getPrefixCls("radio");
   var classNames = cs$1(prefixCls2 + "-group", (_a = {}, _a[prefixCls2 + "-group-type-button"] = type !== "radio", _a[prefixCls2 + "-size-" + size] = !!size, _a[prefixCls2 + "-mode-" + mode] = !!mode, _a[prefixCls2 + "-group-disabled"] = disabled, _a[prefixCls2 + "-group-direction-vertical"] = direction === "vertical", _a), className);
-  var onChangeValue = function(v, event2) {
+  var onChangeValue = function(v, event) {
     var onChange = props.onChange;
     if (v !== value) {
       if (!("value" in props)) {
         setValue(v);
       }
-      onChange && onChange(v, event2);
+      onChange && onChange(v, event);
     }
   };
   var contextProp = {
@@ -19028,7 +19028,7 @@ function Group$1(baseProps) {
     value,
     disabled,
     group: true,
-    name: name2
+    name
   };
   return React__default.createElement(RadioGroupContext.Provider, { value: contextProp }, React__default.createElement("div", { className: classNames, style }, options2 && isArray$c(options2) ? options2.map(function(option, index2) {
     if (isObject$e(option)) {
@@ -19040,8 +19040,8 @@ function Group$1(baseProps) {
 Group$1.displayName = "RadioGroup";
 var __assign$11 = globalThis && globalThis.__assign || function() {
   __assign$11 = Object.assign || function(t2) {
-    for (var s, i2 = 1, n = arguments.length; i2 < n; i2++) {
-      s = arguments[i2];
+    for (var s, i = 1, n = arguments.length; i < n; i++) {
+      s = arguments[i];
       for (var p in s)
         if (Object.prototype.hasOwnProperty.call(s, p))
           t2[p] = s[p];
@@ -19056,9 +19056,9 @@ var __rest$t = globalThis && globalThis.__rest || function(s, e) {
     if (Object.prototype.hasOwnProperty.call(s, p) && e.indexOf(p) < 0)
       t2[p] = s[p];
   if (s != null && typeof Object.getOwnPropertySymbols === "function")
-    for (var i2 = 0, p = Object.getOwnPropertySymbols(s); i2 < p.length; i2++) {
-      if (e.indexOf(p[i2]) < 0 && Object.prototype.propertyIsEnumerable.call(s, p[i2]))
-        t2[p[i2]] = s[p[i2]];
+    for (var i = 0, p = Object.getOwnPropertySymbols(s); i < p.length; i++) {
+      if (e.indexOf(p[i]) < 0 && Object.prototype.propertyIsEnumerable.call(s, p[i]))
+        t2[p[i]] = s[p[i]];
     }
   return t2;
 };
@@ -19066,16 +19066,16 @@ var __read$K = globalThis && globalThis.__read || function(o, n) {
   var m = typeof Symbol === "function" && o[Symbol.iterator];
   if (!m)
     return o;
-  var i2 = m.call(o), r, ar = [], e;
+  var i = m.call(o), r, ar = [], e;
   try {
-    while ((n === void 0 || n-- > 0) && !(r = i2.next()).done)
+    while ((n === void 0 || n-- > 0) && !(r = i.next()).done)
       ar.push(r.value);
   } catch (error2) {
     e = { error: error2 };
   } finally {
     try {
-      if (r && !r.done && (m = i2["return"]))
-        m.call(i2);
+      if (r && !r.done && (m = i["return"]))
+        m.call(i);
     } finally {
       if (e)
         throw e.error;
@@ -19101,17 +19101,17 @@ function Radio(baseProps) {
     defaultValue: mergeProps2.defaultChecked
   }), 2), checked = _c[0], setChecked = _c[1];
   var classNames = cs$1("" + prefixCls2 + (context.type === "button" ? "-button" : ""), (_a = {}, _a[prefixCls2 + "-checked"] = checked, _a[prefixCls2 + "-disabled"] = disabled, _a), className);
-  var onChange = function(event2) {
+  var onChange = function(event) {
     var onChange2 = mergeProps2.onChange, value2 = mergeProps2.value;
     if (disabled) {
       return;
     }
     if (context.group) {
-      context.onChangeValue && context.onChangeValue(value2, event2);
+      context.onChangeValue && context.onChangeValue(value2, event);
     } else if (!("checked" in props) && !checked) {
       setChecked(true);
     }
-    !checked && onChange2 && onChange2(true, event2);
+    !checked && onChange2 && onChange2(true, event);
   };
   var onLabelClick = React__default.useCallback(function(e) {
     if (isFunction$5(props.children)) {
@@ -19120,9 +19120,9 @@ function Radio(baseProps) {
     }
     rest.onClick && rest.onClick(e);
   }, [props.children, rest.onClick]);
-  return React__default.createElement("label", __assign$11({}, omit$1(rest, ["checked", "onChange"]), { onClick: onLabelClick, style, className: classNames }), React__default.createElement("input", __assign$11({ ref: inputRef, disabled, value: value || "", type: "radio" }, context.name ? { name: context.name } : {}, { checked, onChange: function(event2) {
-    event2.persist();
-    onChange(event2);
+  return React__default.createElement("label", __assign$11({}, omit$1(rest, ["checked", "onChange"]), { onClick: onLabelClick, style, className: classNames }), React__default.createElement("input", __assign$11({ ref: inputRef, disabled, value: value || "", type: "radio" }, context.name ? { name: context.name } : {}, { checked, onChange: function(event) {
+    event.persist();
+    onChange(event);
   }, onClick: function(e) {
     e.stopPropagation();
   } })), isFunction$5(children) ? children({ checked }) : context.type === "radio" ? React__default.createElement(React__default.Fragment, null, React__default.createElement(IconHover, { prefix: prefixCls2, className: prefixCls2 + "-mask-wrapper", disabled: checked || disabled }, React__default.createElement("div", { className: prefixCls2 + "-mask" })), children && React__default.createElement("span", { className: prefixCls2 + "-text" }, children)) : context.type === "button" && React__default.createElement("span", { className: prefixCls2 + "-button-inner" }, children));
@@ -19145,9 +19145,9 @@ function ownKeys$e(object, enumerableOnly) {
   return keys2;
 }
 function _objectSpread$e(target2) {
-  for (var i2 = 1; i2 < arguments.length; i2++) {
-    var source = arguments[i2] != null ? arguments[i2] : {};
-    if (i2 % 2) {
+  for (var i = 1; i < arguments.length; i++) {
+    var source = arguments[i] != null ? arguments[i] : {};
+    if (i % 2) {
       ownKeys$e(Object(source), true).forEach(function(key) {
         _defineProperty$1(target2, key, source[key]);
       });
@@ -19205,9 +19205,9 @@ function ownKeys$d(object, enumerableOnly) {
   return keys2;
 }
 function _objectSpread$d(target2) {
-  for (var i2 = 1; i2 < arguments.length; i2++) {
-    var source = arguments[i2] != null ? arguments[i2] : {};
-    if (i2 % 2) {
+  for (var i = 1; i < arguments.length; i++) {
+    var source = arguments[i] != null ? arguments[i] : {};
+    if (i % 2) {
       ownKeys$d(Object(source), true).forEach(function(key) {
         _defineProperty$1(target2, key, source[key]);
       });
@@ -19253,8 +19253,8 @@ IconDoubleRight.displayName = "IconDoubleRight";
 var IconDoubleRight$1 = IconDoubleRight;
 var __assign$10 = globalThis && globalThis.__assign || function() {
   __assign$10 = Object.assign || function(t2) {
-    for (var s, i2 = 1, n = arguments.length; i2 < n; i2++) {
-      s = arguments[i2];
+    for (var s, i = 1, n = arguments.length; i < n; i++) {
+      s = arguments[i];
       for (var p in s)
         if (Object.prototype.hasOwnProperty.call(s, p))
           t2[p] = s[p];
@@ -19269,9 +19269,9 @@ var __rest$s = globalThis && globalThis.__rest || function(s, e) {
     if (Object.prototype.hasOwnProperty.call(s, p) && e.indexOf(p) < 0)
       t2[p] = s[p];
   if (s != null && typeof Object.getOwnPropertySymbols === "function")
-    for (var i2 = 0, p = Object.getOwnPropertySymbols(s); i2 < p.length; i2++) {
-      if (e.indexOf(p[i2]) < 0 && Object.prototype.propertyIsEnumerable.call(s, p[i2]))
-        t2[p[i2]] = s[p[i2]];
+    for (var i = 0, p = Object.getOwnPropertySymbols(s); i < p.length; i++) {
+      if (e.indexOf(p[i]) < 0 && Object.prototype.propertyIsEnumerable.call(s, p[i]))
+        t2[p[i]] = s[p[i]];
     }
   return t2;
 };
@@ -19300,16 +19300,16 @@ var __read$J = globalThis && globalThis.__read || function(o, n) {
   var m = typeof Symbol === "function" && o[Symbol.iterator];
   if (!m)
     return o;
-  var i2 = m.call(o), r, ar = [], e;
+  var i = m.call(o), r, ar = [], e;
   try {
-    while ((n === void 0 || n-- > 0) && !(r = i2.next()).done)
+    while ((n === void 0 || n-- > 0) && !(r = i.next()).done)
       ar.push(r.value);
   } catch (error2) {
     e = { error: error2 };
   } finally {
     try {
-      if (r && !r.done && (m = i2["return"]))
-        m.call(i2);
+      if (r && !r.done && (m = i["return"]))
+        m.call(i);
     } finally {
       if (e)
         throw e.error;
@@ -19319,11 +19319,11 @@ var __read$J = globalThis && globalThis.__read || function(o, n) {
 };
 var __spreadArray$j = globalThis && globalThis.__spreadArray || function(to, from, pack) {
   if (pack || arguments.length === 2)
-    for (var i2 = 0, l = from.length, ar; i2 < l; i2++) {
-      if (ar || !(i2 in from)) {
+    for (var i = 0, l = from.length, ar; i < l; i++) {
+      if (ar || !(i in from)) {
         if (!ar)
-          ar = Array.prototype.slice.call(from, 0, i2);
-        ar[i2] = from[i2];
+          ar = Array.prototype.slice.call(from, 0, i);
+        ar[i] = from[i];
       }
     }
   return to.concat(ar || Array.prototype.slice.call(from));
@@ -19347,16 +19347,16 @@ var __read$I = globalThis && globalThis.__read || function(o, n) {
   var m = typeof Symbol === "function" && o[Symbol.iterator];
   if (!m)
     return o;
-  var i2 = m.call(o), r, ar = [], e;
+  var i = m.call(o), r, ar = [], e;
   try {
-    while ((n === void 0 || n-- > 0) && !(r = i2.next()).done)
+    while ((n === void 0 || n-- > 0) && !(r = i.next()).done)
       ar.push(r.value);
   } catch (error2) {
     e = { error: error2 };
   } finally {
     try {
-      if (r && !r.done && (m = i2["return"]))
-        m.call(i2);
+      if (r && !r.done && (m = i["return"]))
+        m.call(i);
     } finally {
       if (e)
         throw e.error;
@@ -19368,7 +19368,7 @@ function Spin(baseProps, ref) {
   var _a;
   var _b = useContext(ConfigContext), getPrefixCls = _b.getPrefixCls, componentConfig2 = _b.componentConfig;
   var props = useMergeProps(baseProps, {}, componentConfig2 === null || componentConfig2 === void 0 ? void 0 : componentConfig2.Spin);
-  var style = props.style, className = props.className, children = props.children, propLoading = props.loading, size = props.size, icon = props.icon, element = props.element, tip = props.tip, dot = props.dot, delay = props.delay, _c = props.block, block2 = _c === void 0 ? false : _c;
+  var style = props.style, className = props.className, children = props.children, propLoading = props.loading, size = props.size, icon = props.icon, element = props.element, tip = props.tip, dot = props.dot, delay = props.delay, _c = props.block, block = _c === void 0 ? false : _c;
   var _d = __read$I(useState(delay ? false : propLoading), 2), loading = _d[0], setLoading = _d[1];
   var debouncedSetLoading = useCallback(debounce_1(setLoading, delay), [delay]);
   var _usedLoading = delay ? loading : propLoading;
@@ -19385,15 +19385,15 @@ function Spin(baseProps, ref) {
       fontSize: size
     }
   }) : element || (dot ? React__default.createElement(DotLoading, { size }) : React__default.createElement(IconLoading$1, { style: { fontSize: size } })));
-  return React__default.createElement("div", { ref, className: cs$1(prefixCls2, (_a = {}, _a[prefixCls2 + "-block"] = block2, _a[prefixCls2 + "-loading"] = _usedLoading, _a[prefixCls2 + "-with-tip"] = tip && !children, _a), className), style }, children ? React__default.createElement(React__default.Fragment, null, React__default.createElement("div", { className: prefixCls2 + "-children" }, children), _usedLoading && React__default.createElement("div", { className: prefixCls2 + "-loading-layer", style: { fontSize: size } }, React__default.createElement("span", { className: prefixCls2 + "-loading-layer-inner" }, loadingIcon, tip ? React__default.createElement("div", { className: prefixCls2 + "-tip" }, tip) : null))) : React__default.createElement(React__default.Fragment, null, loadingIcon, tip ? React__default.createElement("div", { className: prefixCls2 + "-tip" }, tip) : null));
+  return React__default.createElement("div", { ref, className: cs$1(prefixCls2, (_a = {}, _a[prefixCls2 + "-block"] = block, _a[prefixCls2 + "-loading"] = _usedLoading, _a[prefixCls2 + "-with-tip"] = tip && !children, _a), className), style }, children ? React__default.createElement(React__default.Fragment, null, React__default.createElement("div", { className: prefixCls2 + "-children" }, children), _usedLoading && React__default.createElement("div", { className: prefixCls2 + "-loading-layer", style: { fontSize: size } }, React__default.createElement("span", { className: prefixCls2 + "-loading-layer-inner" }, loadingIcon, tip ? React__default.createElement("div", { className: prefixCls2 + "-tip" }, tip) : null))) : React__default.createElement(React__default.Fragment, null, loadingIcon, tip ? React__default.createElement("div", { className: prefixCls2 + "-tip" }, tip) : null));
 }
 var SpinComponent = React__default.forwardRef(Spin);
 SpinComponent.displayName = "Spin";
 var Spin$1 = SpinComponent;
 var __assign$$ = globalThis && globalThis.__assign || function() {
   __assign$$ = Object.assign || function(t2) {
-    for (var s, i2 = 1, n = arguments.length; i2 < n; i2++) {
-      s = arguments[i2];
+    for (var s, i = 1, n = arguments.length; i < n; i++) {
+      s = arguments[i];
       for (var p in s)
         if (Object.prototype.hasOwnProperty.call(s, p))
           t2[p] = s[p];
@@ -19408,9 +19408,9 @@ var __rest$r = globalThis && globalThis.__rest || function(s, e) {
     if (Object.prototype.hasOwnProperty.call(s, p) && e.indexOf(p) < 0)
       t2[p] = s[p];
   if (s != null && typeof Object.getOwnPropertySymbols === "function")
-    for (var i2 = 0, p = Object.getOwnPropertySymbols(s); i2 < p.length; i2++) {
-      if (e.indexOf(p[i2]) < 0 && Object.prototype.propertyIsEnumerable.call(s, p[i2]))
-        t2[p[i2]] = s[p[i2]];
+    for (var i = 0, p = Object.getOwnPropertySymbols(s); i < p.length; i++) {
+      if (e.indexOf(p[i]) < 0 && Object.prototype.propertyIsEnumerable.call(s, p[i]))
+        t2[p[i]] = s[p[i]];
     }
   return t2;
 };
@@ -19462,9 +19462,9 @@ function ownKeys$c(object, enumerableOnly) {
   return keys2;
 }
 function _objectSpread$c(target2) {
-  for (var i2 = 1; i2 < arguments.length; i2++) {
-    var source = arguments[i2] != null ? arguments[i2] : {};
-    if (i2 % 2) {
+  for (var i = 1; i < arguments.length; i++) {
+    var source = arguments[i] != null ? arguments[i] : {};
+    if (i % 2) {
       ownKeys$c(Object(source), true).forEach(function(key) {
         _defineProperty$1(target2, key, source[key]);
       });
@@ -19873,16 +19873,16 @@ var __read$H = globalThis && globalThis.__read || function(o, n) {
   var m = typeof Symbol === "function" && o[Symbol.iterator];
   if (!m)
     return o;
-  var i2 = m.call(o), r, ar = [], e;
+  var i = m.call(o), r, ar = [], e;
   try {
-    while ((n === void 0 || n-- > 0) && !(r = i2.next()).done)
+    while ((n === void 0 || n-- > 0) && !(r = i.next()).done)
       ar.push(r.value);
   } catch (error2) {
     e = { error: error2 };
   } finally {
     try {
-      if (r && !r.done && (m = i2["return"]))
-        m.call(i2);
+      if (r && !r.done && (m = i["return"]))
+        m.call(i);
     } finally {
       if (e)
         throw e.error;
@@ -19892,11 +19892,11 @@ var __read$H = globalThis && globalThis.__read || function(o, n) {
 };
 var __spreadArray$i = globalThis && globalThis.__spreadArray || function(to, from, pack) {
   if (pack || arguments.length === 2)
-    for (var i2 = 0, l = from.length, ar; i2 < l; i2++) {
-      if (ar || !(i2 in from)) {
+    for (var i = 0, l = from.length, ar; i < l; i++) {
+      if (ar || !(i in from)) {
         if (!ar)
-          ar = Array.prototype.slice.call(from, 0, i2);
-        ar[i2] = from[i2];
+          ar = Array.prototype.slice.call(from, 0, i);
+        ar[i] = from[i];
       }
     }
   return to.concat(ar || Array.prototype.slice.call(from));
@@ -19916,8 +19916,8 @@ function useUpdate(fn, deps) {
 }
 var __assign$_ = globalThis && globalThis.__assign || function() {
   __assign$_ = Object.assign || function(t2) {
-    for (var s, i2 = 1, n = arguments.length; i2 < n; i2++) {
-      s = arguments[i2];
+    for (var s, i = 1, n = arguments.length; i < n; i++) {
+      s = arguments[i];
       for (var p in s)
         if (Object.prototype.hasOwnProperty.call(s, p))
           t2[p] = s[p];
@@ -19932,9 +19932,9 @@ var __rest$q = globalThis && globalThis.__rest || function(s, e) {
     if (Object.prototype.hasOwnProperty.call(s, p) && e.indexOf(p) < 0)
       t2[p] = s[p];
   if (s != null && typeof Object.getOwnPropertySymbols === "function")
-    for (var i2 = 0, p = Object.getOwnPropertySymbols(s); i2 < p.length; i2++) {
-      if (e.indexOf(p[i2]) < 0 && Object.prototype.propertyIsEnumerable.call(s, p[i2]))
-        t2[p[i2]] = s[p[i2]];
+    for (var i = 0, p = Object.getOwnPropertySymbols(s); i < p.length; i++) {
+      if (e.indexOf(p[i]) < 0 && Object.prototype.propertyIsEnumerable.call(s, p[i]))
+        t2[p[i]] = s[p[i]];
     }
   return t2;
 };
@@ -19943,12 +19943,12 @@ function Item$3(props, ref) {
   var _f;
   var getPrefixCls = useContext(ConfigContext).getPrefixCls;
   var ctx = useContext(CollapseContext);
-  var children = props.children, name2 = props.name, header = props.header, className = props.className, style = props.style, contentStyle = props.contentStyle, extra = props.extra, disabled = props.disabled, destroyOnHide = props.destroyOnHide, expandIcon = props.expandIcon, _g = props.showExpandIcon, showExpandIcon = _g === void 0 ? true : _g, rest = __rest$q(props, ["children", "name", "header", "className", "style", "contentStyle", "extra", "disabled", "destroyOnHide", "expandIcon", "showExpandIcon"]);
+  var children = props.children, name = props.name, header = props.header, className = props.className, style = props.style, contentStyle = props.contentStyle, extra = props.extra, disabled = props.disabled, destroyOnHide = props.destroyOnHide, expandIcon = props.expandIcon, _g = props.showExpandIcon, showExpandIcon = _g === void 0 ? true : _g, rest = __rest$q(props, ["children", "name", "header", "className", "style", "contentStyle", "extra", "disabled", "destroyOnHide", "expandIcon", "showExpandIcon"]);
   var prefixCls2 = getPrefixCls("collapse-item");
-  var isExpanded = ((_f = ctx.activeKeys) === null || _f === void 0 ? void 0 : _f.indexOf(name2)) > -1;
+  var isExpanded = ((_f = ctx.activeKeys) === null || _f === void 0 ? void 0 : _f.indexOf(name)) > -1;
   var icon = showExpandIcon ? "expandIcon" in props ? expandIcon : ctx.expandIcon : null;
   return React__default.createElement("div", __assign$_({ ref }, rest, { className: cs$1(prefixCls2, (_a = {}, _a[prefixCls2 + "-active"] = isExpanded, _a[prefixCls2 + "-no-icon"] = !icon, _a[prefixCls2 + "-disabled"] = disabled, _a), className), style }), React__default.createElement("div", { role: "button", "aria-disabled": disabled, "aria-expanded": isExpanded, tabIndex: 0, className: cs$1(prefixCls2 + "-header", prefixCls2 + "-header-" + ctx.expandIconPosition, (_b = {}, _b[prefixCls2 + "-header-disabled"] = disabled, _b)), onClick: function(e) {
-    !disabled && ctx.onToggle(name2, e);
+    !disabled && ctx.onToggle(name, e);
   } }, icon && React__default.createElement(IconHover, { prefix: prefixCls2, disabled, className: cs$1((_c = {}, _c[prefixCls2 + "-icon-hover-right"] = ctx.expandIconPosition === "right", _c[prefixCls2 + "-header-icon-right"] = ctx.expandIconPosition === "right", _c)) }, React__default.createElement("span", { className: cs$1(prefixCls2 + "-header-icon", (_d = {}, _d[prefixCls2 + "-header-icon-down"] = isExpanded, _d)) }, icon)), React__default.createElement("div", { className: prefixCls2 + "-header-title" }, header), extra && React__default.createElement("div", { className: prefixCls2 + "-header-extra", onClick: function(e) {
     e.stopPropagation();
   } }, extra)), React__default.createElement(Transition$1, { in: isExpanded, addEndListener: function(node, done) {
@@ -19976,8 +19976,8 @@ ItemRef.displayName = "CollapseItem";
 var CollapseItem = ItemRef;
 var __assign$Z = globalThis && globalThis.__assign || function() {
   __assign$Z = Object.assign || function(t2) {
-    for (var s, i2 = 1, n = arguments.length; i2 < n; i2++) {
-      s = arguments[i2];
+    for (var s, i = 1, n = arguments.length; i < n; i++) {
+      s = arguments[i];
       for (var p in s)
         if (Object.prototype.hasOwnProperty.call(s, p))
           t2[p] = s[p];
@@ -19992,9 +19992,9 @@ var __rest$p = globalThis && globalThis.__rest || function(s, e) {
     if (Object.prototype.hasOwnProperty.call(s, p) && e.indexOf(p) < 0)
       t2[p] = s[p];
   if (s != null && typeof Object.getOwnPropertySymbols === "function")
-    for (var i2 = 0, p = Object.getOwnPropertySymbols(s); i2 < p.length; i2++) {
-      if (e.indexOf(p[i2]) < 0 && Object.prototype.propertyIsEnumerable.call(s, p[i2]))
-        t2[p[i2]] = s[p[i2]];
+    for (var i = 0, p = Object.getOwnPropertySymbols(s); i < p.length; i++) {
+      if (e.indexOf(p[i]) < 0 && Object.prototype.propertyIsEnumerable.call(s, p[i]))
+        t2[p[i]] = s[p[i]];
     }
   return t2;
 };
@@ -20002,16 +20002,16 @@ var __read$G = globalThis && globalThis.__read || function(o, n) {
   var m = typeof Symbol === "function" && o[Symbol.iterator];
   if (!m)
     return o;
-  var i2 = m.call(o), r, ar = [], e;
+  var i = m.call(o), r, ar = [], e;
   try {
-    while ((n === void 0 || n-- > 0) && !(r = i2.next()).done)
+    while ((n === void 0 || n-- > 0) && !(r = i.next()).done)
       ar.push(r.value);
   } catch (error2) {
     e = { error: error2 };
   } finally {
     try {
-      if (r && !r.done && (m = i2["return"]))
-        m.call(i2);
+      if (r && !r.done && (m = i["return"]))
+        m.call(i);
     } finally {
       if (e)
         throw e.error;
@@ -20021,11 +20021,11 @@ var __read$G = globalThis && globalThis.__read || function(o, n) {
 };
 var __spreadArray$h = globalThis && globalThis.__spreadArray || function(to, from, pack) {
   if (pack || arguments.length === 2)
-    for (var i2 = 0, l = from.length, ar; i2 < l; i2++) {
-      if (ar || !(i2 in from)) {
+    for (var i = 0, l = from.length, ar; i < l; i++) {
+      if (ar || !(i in from)) {
         if (!ar)
-          ar = Array.prototype.slice.call(from, 0, i2);
-        ar[i2] = from[i2];
+          ar = Array.prototype.slice.call(from, 0, i);
+        ar[i] = from[i];
       }
     }
   return to.concat(ar || Array.prototype.slice.call(from));
@@ -20089,8 +20089,8 @@ CollapseComponent.Item = CollapseItem;
 var Collapse$1 = CollapseComponent;
 var __assign$Y = globalThis && globalThis.__assign || function() {
   __assign$Y = Object.assign || function(t2) {
-    for (var s, i2 = 1, n = arguments.length; i2 < n; i2++) {
-      s = arguments[i2];
+    for (var s, i = 1, n = arguments.length; i < n; i++) {
+      s = arguments[i];
       for (var p in s)
         if (Object.prototype.hasOwnProperty.call(s, p))
           t2[p] = s[p];
@@ -20105,9 +20105,9 @@ var __rest$o = globalThis && globalThis.__rest || function(s, e) {
     if (Object.prototype.hasOwnProperty.call(s, p) && e.indexOf(p) < 0)
       t2[p] = s[p];
   if (s != null && typeof Object.getOwnPropertySymbols === "function")
-    for (var i2 = 0, p = Object.getOwnPropertySymbols(s); i2 < p.length; i2++) {
-      if (e.indexOf(p[i2]) < 0 && Object.prototype.propertyIsEnumerable.call(s, p[i2]))
-        t2[p[i2]] = s[p[i2]];
+    for (var i = 0, p = Object.getOwnPropertySymbols(s); i < p.length; i++) {
+      if (e.indexOf(p[i]) < 0 && Object.prototype.propertyIsEnumerable.call(s, p[i]))
+        t2[p[i]] = s[p[i]];
     }
   return t2;
 };
@@ -20159,9 +20159,9 @@ function ownKeys$b(object, enumerableOnly) {
   return keys2;
 }
 function _objectSpread$b(target2) {
-  for (var i2 = 1; i2 < arguments.length; i2++) {
-    var source = arguments[i2] != null ? arguments[i2] : {};
-    if (i2 % 2) {
+  for (var i = 1; i < arguments.length; i++) {
+    var source = arguments[i] != null ? arguments[i] : {};
+    if (i % 2) {
       ownKeys$b(Object(source), true).forEach(function(key) {
         _defineProperty$1(target2, key, source[key]);
       });
@@ -20219,9 +20219,9 @@ function ownKeys$a(object, enumerableOnly) {
   return keys2;
 }
 function _objectSpread$a(target2) {
-  for (var i2 = 1; i2 < arguments.length; i2++) {
-    var source = arguments[i2] != null ? arguments[i2] : {};
-    if (i2 % 2) {
+  for (var i = 1; i < arguments.length; i++) {
+    var source = arguments[i] != null ? arguments[i] : {};
+    if (i % 2) {
       ownKeys$a(Object(source), true).forEach(function(key) {
         _defineProperty$1(target2, key, source[key]);
       });
@@ -20310,9 +20310,9 @@ function ownKeys$9(object, enumerableOnly) {
   return keys2;
 }
 function _objectSpread$9(target2) {
-  for (var i2 = 1; i2 < arguments.length; i2++) {
-    var source = arguments[i2] != null ? arguments[i2] : {};
-    if (i2 % 2) {
+  for (var i = 1; i < arguments.length; i++) {
+    var source = arguments[i] != null ? arguments[i] : {};
+    if (i % 2) {
       ownKeys$9(Object(source), true).forEach(function(key) {
         _defineProperty$1(target2, key, source[key]);
       });
@@ -20358,8 +20358,8 @@ IconLink.displayName = "IconLink";
 var IconLink$1 = IconLink;
 var __assign$X = globalThis && globalThis.__assign || function() {
   __assign$X = Object.assign || function(t2) {
-    for (var s, i2 = 1, n = arguments.length; i2 < n; i2++) {
-      s = arguments[i2];
+    for (var s, i = 1, n = arguments.length; i < n; i++) {
+      s = arguments[i];
       for (var p in s)
         if (Object.prototype.hasOwnProperty.call(s, p))
           t2[p] = s[p];
@@ -20374,9 +20374,9 @@ var __rest$n = globalThis && globalThis.__rest || function(s, e) {
     if (Object.prototype.hasOwnProperty.call(s, p) && e.indexOf(p) < 0)
       t2[p] = s[p];
   if (s != null && typeof Object.getOwnPropertySymbols === "function")
-    for (var i2 = 0, p = Object.getOwnPropertySymbols(s); i2 < p.length; i2++) {
-      if (e.indexOf(p[i2]) < 0 && Object.prototype.propertyIsEnumerable.call(s, p[i2]))
-        t2[p[i2]] = s[p[i2]];
+    for (var i = 0, p = Object.getOwnPropertySymbols(s); i < p.length; i++) {
+      if (e.indexOf(p[i]) < 0 && Object.prototype.propertyIsEnumerable.call(s, p[i]))
+        t2[p[i]] = s[p[i]];
     }
   return t2;
 };
@@ -20440,8 +20440,8 @@ function getDefaultWeekStart(dayjsLocale) {
 }
 var __assign$W = globalThis && globalThis.__assign || function() {
   __assign$W = Object.assign || function(t2) {
-    for (var s, i2 = 1, n = arguments.length; i2 < n; i2++) {
-      s = arguments[i2];
+    for (var s, i = 1, n = arguments.length; i < n; i++) {
+      s = arguments[i];
       for (var p in s)
         if (Object.prototype.hasOwnProperty.call(s, p))
           t2[p] = s[p];
@@ -20454,16 +20454,16 @@ var __read$F = globalThis && globalThis.__read || function(o, n) {
   var m = typeof Symbol === "function" && o[Symbol.iterator];
   if (!m)
     return o;
-  var i2 = m.call(o), r, ar = [], e;
+  var i = m.call(o), r, ar = [], e;
   try {
-    while ((n === void 0 || n-- > 0) && !(r = i2.next()).done)
+    while ((n === void 0 || n-- > 0) && !(r = i.next()).done)
       ar.push(r.value);
   } catch (error2) {
     e = { error: error2 };
   } finally {
     try {
-      if (r && !r.done && (m = i2["return"]))
-        m.call(i2);
+      if (r && !r.done && (m = i["return"]))
+        m.call(i);
     } finally {
       if (e)
         throw e.error;
@@ -20805,8 +20805,8 @@ var Picker$1 = function(baseProps) {
 var Picker$2 = Picker$1;
 var __assign$V = globalThis && globalThis.__assign || function() {
   __assign$V = Object.assign || function(t2) {
-    for (var s, i2 = 1, n = arguments.length; i2 < n; i2++) {
-      s = arguments[i2];
+    for (var s, i = 1, n = arguments.length; i < n; i++) {
+      s = arguments[i];
       for (var p in s)
         if (Object.prototype.hasOwnProperty.call(s, p))
           t2[p] = s[p];
@@ -20821,9 +20821,9 @@ var __rest$m = globalThis && globalThis.__rest || function(s, e) {
     if (Object.prototype.hasOwnProperty.call(s, p) && e.indexOf(p) < 0)
       t2[p] = s[p];
   if (s != null && typeof Object.getOwnPropertySymbols === "function")
-    for (var i2 = 0, p = Object.getOwnPropertySymbols(s); i2 < p.length; i2++) {
-      if (e.indexOf(p[i2]) < 0 && Object.prototype.propertyIsEnumerable.call(s, p[i2]))
-        t2[p[i2]] = s[p[i2]];
+    for (var i = 0, p = Object.getOwnPropertySymbols(s); i < p.length; i++) {
+      if (e.indexOf(p[i]) < 0 && Object.prototype.propertyIsEnumerable.call(s, p[i]))
+        t2[p[i]] = s[p[i]];
     }
   return t2;
 };
@@ -20981,8 +20981,8 @@ function TimeColumn(props) {
 var PickerContext = createContext({});
 var __assign$U = globalThis && globalThis.__assign || function() {
   __assign$U = Object.assign || function(t2) {
-    for (var s, i2 = 1, n = arguments.length; i2 < n; i2++) {
-      s = arguments[i2];
+    for (var s, i = 1, n = arguments.length; i < n; i++) {
+      s = arguments[i];
       for (var p in s)
         if (Object.prototype.hasOwnProperty.call(s, p))
           t2[p] = s[p];
@@ -21009,21 +21009,21 @@ function TimePicker(props) {
     var stepSecond = step.second || 1;
     var list3 = [];
     if (type === "hour") {
-      for (var i2 = 0; i2 < (use12Hours ? 12 : 24); i2 += stepHour) {
-        list3.push(i2);
+      for (var i = 0; i < (use12Hours ? 12 : 24); i += stepHour) {
+        list3.push(i);
       }
       if (use12Hours) {
         list3[0] = 12;
       }
     }
     if (type === "minute") {
-      for (var i2 = 0; i2 < 60; i2 += stepMinute) {
-        list3.push(i2);
+      for (var i = 0; i < 60; i += stepMinute) {
+        list3.push(i);
       }
     }
     if (type === "second") {
-      for (var i2 = 0; i2 < 60; i2 += stepSecond) {
-        list3.push(i2);
+      for (var i = 0; i < 60; i += stepSecond) {
+        list3.push(i);
       }
     }
     return list3;
@@ -21290,8 +21290,8 @@ function useClassName(props) {
 }
 var __assign$T = globalThis && globalThis.__assign || function() {
   __assign$T = Object.assign || function(t2) {
-    for (var s, i2 = 1, n = arguments.length; i2 < n; i2++) {
-      s = arguments[i2];
+    for (var s, i = 1, n = arguments.length; i < n; i++) {
+      s = arguments[i];
       for (var p in s)
         if (Object.prototype.hasOwnProperty.call(s, p))
           t2[p] = s[p];
@@ -21329,8 +21329,8 @@ function Body(props) {
 }
 var __assign$S = globalThis && globalThis.__assign || function() {
   __assign$S = Object.assign || function(t2) {
-    for (var s, i2 = 1, n = arguments.length; i2 < n; i2++) {
-      s = arguments[i2];
+    for (var s, i = 1, n = arguments.length; i < n; i++) {
+      s = arguments[i];
       for (var p in s)
         if (Object.prototype.hasOwnProperty.call(s, p))
           t2[p] = s[p];
@@ -21345,9 +21345,9 @@ var __rest$l = globalThis && globalThis.__rest || function(s, e) {
     if (Object.prototype.hasOwnProperty.call(s, p) && e.indexOf(p) < 0)
       t2[p] = s[p];
   if (s != null && typeof Object.getOwnPropertySymbols === "function")
-    for (var i2 = 0, p = Object.getOwnPropertySymbols(s); i2 < p.length; i2++) {
-      if (e.indexOf(p[i2]) < 0 && Object.prototype.propertyIsEnumerable.call(s, p[i2]))
-        t2[p[i2]] = s[p[i2]];
+    for (var i = 0, p = Object.getOwnPropertySymbols(s); i < p.length; i++) {
+      if (e.indexOf(p[i]) < 0 && Object.prototype.propertyIsEnumerable.call(s, p[i]))
+        t2[p[i]] = s[p[i]];
     }
   return t2;
 };
@@ -21367,13 +21367,13 @@ function YearPicker$1(props) {
   });
   var rows = newArray(4).map(function(_) {
     return groupRow;
-  }).map(function(arr, i2) {
+  }).map(function(arr, i) {
     return arr.map(function(_, j) {
       return {
-        name: startYear + i2 * 3 + j,
-        time: dayjs("" + (startYear + i2 * 3 + j), "YYYY").endOf("year"),
-        isPrev: i2 === 0 && j === 0,
-        isNext: i2 === 3 && j === 2
+        name: startYear + i * 3 + j,
+        time: dayjs("" + (startYear + i * 3 + j), "YYYY").endOf("year"),
+        isPrev: i === 0 && j === 0,
+        isNext: i === 3 && j === 2
       };
     });
   });
@@ -21390,8 +21390,8 @@ YearPicker$1.defaultProps = {
 };
 var __assign$R = globalThis && globalThis.__assign || function() {
   __assign$R = Object.assign || function(t2) {
-    for (var s, i2 = 1, n = arguments.length; i2 < n; i2++) {
-      s = arguments[i2];
+    for (var s, i = 1, n = arguments.length; i < n; i++) {
+      s = arguments[i];
       for (var p in s)
         if (Object.prototype.hasOwnProperty.call(s, p))
           t2[p] = s[p];
@@ -21406,9 +21406,9 @@ var __rest$k = globalThis && globalThis.__rest || function(s, e) {
     if (Object.prototype.hasOwnProperty.call(s, p) && e.indexOf(p) < 0)
       t2[p] = s[p];
   if (s != null && typeof Object.getOwnPropertySymbols === "function")
-    for (var i2 = 0, p = Object.getOwnPropertySymbols(s); i2 < p.length; i2++) {
-      if (e.indexOf(p[i2]) < 0 && Object.prototype.propertyIsEnumerable.call(s, p[i2]))
-        t2[p[i2]] = s[p[i2]];
+    for (var i = 0, p = Object.getOwnPropertySymbols(s); i < p.length; i++) {
+      if (e.indexOf(p[i]) < 0 && Object.prototype.propertyIsEnumerable.call(s, p[i]))
+        t2[p[i]] = s[p[i]];
     }
   return t2;
 };
@@ -21442,8 +21442,8 @@ function MonthPicker$1(props) {
       };
     });
     var monthGroup = Array(4);
-    for (var i2 = 0; i2 < 4; i2++) {
-      monthGroup[i2] = MONTHS.slice(i2 * 3, 3 * (i2 + 1));
+    for (var i = 0; i < 4; i++) {
+      monthGroup[i] = MONTHS.slice(i * 3, 3 * (i + 1));
     }
     return monthGroup;
   }, [showYear, CALENDAR_LOCALE]);
@@ -21469,8 +21469,8 @@ MonthPicker$1.defaultProps = {
 };
 var __assign$Q = globalThis && globalThis.__assign || function() {
   __assign$Q = Object.assign || function(t2) {
-    for (var s, i2 = 1, n = arguments.length; i2 < n; i2++) {
-      s = arguments[i2];
+    for (var s, i = 1, n = arguments.length; i < n; i++) {
+      s = arguments[i];
       for (var p in s)
         if (Object.prototype.hasOwnProperty.call(s, p))
           t2[p] = s[p];
@@ -21485,9 +21485,9 @@ var __rest$j = globalThis && globalThis.__rest || function(s, e) {
     if (Object.prototype.hasOwnProperty.call(s, p) && e.indexOf(p) < 0)
       t2[p] = s[p];
   if (s != null && typeof Object.getOwnPropertySymbols === "function")
-    for (var i2 = 0, p = Object.getOwnPropertySymbols(s); i2 < p.length; i2++) {
-      if (e.indexOf(p[i2]) < 0 && Object.prototype.propertyIsEnumerable.call(s, p[i2]))
-        t2[p[i2]] = s[p[i2]];
+    for (var i = 0, p = Object.getOwnPropertySymbols(s); i < p.length; i++) {
+      if (e.indexOf(p[i]) < 0 && Object.prototype.propertyIsEnumerable.call(s, p[i]))
+        t2[p[i]] = s[p[i]];
     }
   return t2;
 };
@@ -21495,16 +21495,16 @@ var __read$E = globalThis && globalThis.__read || function(o, n) {
   var m = typeof Symbol === "function" && o[Symbol.iterator];
   if (!m)
     return o;
-  var i2 = m.call(o), r, ar = [], e;
+  var i = m.call(o), r, ar = [], e;
   try {
-    while ((n === void 0 || n-- > 0) && !(r = i2.next()).done)
+    while ((n === void 0 || n-- > 0) && !(r = i.next()).done)
       ar.push(r.value);
   } catch (error2) {
     e = { error: error2 };
   } finally {
     try {
-      if (r && !r.done && (m = i2["return"]))
-        m.call(i2);
+      if (r && !r.done && (m = i["return"]))
+        m.call(i);
     } finally {
       if (e)
         throw e.error;
@@ -21514,11 +21514,11 @@ var __read$E = globalThis && globalThis.__read || function(o, n) {
 };
 var __spreadArray$g = globalThis && globalThis.__spreadArray || function(to, from, pack) {
   if (pack || arguments.length === 2)
-    for (var i2 = 0, l = from.length, ar; i2 < l; i2++) {
-      if (ar || !(i2 in from)) {
+    for (var i = 0, l = from.length, ar; i < l; i++) {
+      if (ar || !(i in from)) {
         if (!ar)
-          ar = Array.prototype.slice.call(from, 0, i2);
-        ar[i2] = from[i2];
+          ar = Array.prototype.slice.call(from, 0, i);
+        ar[i] = from[i];
       }
     }
   return to.concat(ar || Array.prototype.slice.call(from));
@@ -21544,21 +21544,21 @@ function getAllDaysByTime(props, time) {
   });
   var startIndex = current.day - dayStartOfWeek < 0 ? 7 + (current.day - dayStartOfWeek) : current.day - dayStartOfWeek;
   flatRows[startIndex] = __assign$Q({}, current);
-  for (var i2 = 0; i2 < startIndex; i2++) {
-    flatRows[startIndex - i2 - 1] = __assign$Q(__assign$Q({}, getReturn(methods.subtract(current.time, i2 + 1, "day"))), { isPrev: true });
+  for (var i = 0; i < startIndex; i++) {
+    flatRows[startIndex - i - 1] = __assign$Q(__assign$Q({}, getReturn(methods.subtract(current.time, i + 1, "day"))), { isPrev: true });
   }
-  for (var i2 = 0; i2 < allDaysInOnePage - startIndex - 1; i2++) {
-    flatRows[startIndex + i2 + 1] = __assign$Q(__assign$Q({}, getReturn(methods.add(current.time, i2 + 1, "day"))), { isNext: i2 >= current.days - 1 });
+  for (var i = 0; i < allDaysInOnePage - startIndex - 1; i++) {
+    flatRows[startIndex + i + 1] = __assign$Q(__assign$Q({}, getReturn(methods.add(current.time, i + 1, "day"))), { isNext: i >= current.days - 1 });
   }
   var rows = newArray(6).map(function() {
     return [];
   });
-  for (var i2 = 0; i2 < 6; i2++) {
-    rows[i2] = flatRows.slice(i2 * 7, 7 * (i2 + 1));
+  for (var i = 0; i < 6; i++) {
+    rows[i] = flatRows.slice(i * 7, 7 * (i + 1));
     if (isWeek) {
-      var weekTime = rows[i2][0].time;
-      var weekRows = __spreadArray$g([], __read$E(rows[i2]), false);
-      rows[i2].unshift({
+      var weekTime = rows[i][0].time;
+      var weekRows = __spreadArray$g([], __read$E(rows[i]), false);
+      rows[i].unshift({
         weekRows,
         weekOfYear: weekTime.week()
       });
@@ -21616,8 +21616,8 @@ DatePicker$2.defaultProps = {
 };
 var __assign$P = globalThis && globalThis.__assign || function() {
   __assign$P = Object.assign || function(t2) {
-    for (var s, i2 = 1, n = arguments.length; i2 < n; i2++) {
-      s = arguments[i2];
+    for (var s, i = 1, n = arguments.length; i < n; i++) {
+      s = arguments[i];
       for (var p in s)
         if (Object.prototype.hasOwnProperty.call(s, p))
           t2[p] = s[p];
@@ -21632,9 +21632,9 @@ var __rest$i = globalThis && globalThis.__rest || function(s, e) {
     if (Object.prototype.hasOwnProperty.call(s, p) && e.indexOf(p) < 0)
       t2[p] = s[p];
   if (s != null && typeof Object.getOwnPropertySymbols === "function")
-    for (var i2 = 0, p = Object.getOwnPropertySymbols(s); i2 < p.length; i2++) {
-      if (e.indexOf(p[i2]) < 0 && Object.prototype.propertyIsEnumerable.call(s, p[i2]))
-        t2[p[i2]] = s[p[i2]];
+    for (var i = 0, p = Object.getOwnPropertySymbols(s); i < p.length; i++) {
+      if (e.indexOf(p[i]) < 0 && Object.prototype.propertyIsEnumerable.call(s, p[i]))
+        t2[p[i]] = s[p[i]];
     }
   return t2;
 };
@@ -21653,8 +21653,8 @@ WeekPicker$1.defaultProps = {
 };
 var __assign$O = globalThis && globalThis.__assign || function() {
   __assign$O = Object.assign || function(t2) {
-    for (var s, i2 = 1, n = arguments.length; i2 < n; i2++) {
-      s = arguments[i2];
+    for (var s, i = 1, n = arguments.length; i < n; i++) {
+      s = arguments[i];
       for (var p in s)
         if (Object.prototype.hasOwnProperty.call(s, p))
           t2[p] = s[p];
@@ -21669,9 +21669,9 @@ var __rest$h = globalThis && globalThis.__rest || function(s, e) {
     if (Object.prototype.hasOwnProperty.call(s, p) && e.indexOf(p) < 0)
       t2[p] = s[p];
   if (s != null && typeof Object.getOwnPropertySymbols === "function")
-    for (var i2 = 0, p = Object.getOwnPropertySymbols(s); i2 < p.length; i2++) {
-      if (e.indexOf(p[i2]) < 0 && Object.prototype.propertyIsEnumerable.call(s, p[i2]))
-        t2[p[i2]] = s[p[i2]];
+    for (var i = 0, p = Object.getOwnPropertySymbols(s); i < p.length; i++) {
+      if (e.indexOf(p[i]) < 0 && Object.prototype.propertyIsEnumerable.call(s, p[i]))
+        t2[p[i]] = s[p[i]];
     }
   return t2;
 };
@@ -21714,8 +21714,8 @@ QuarterPicker$1.defaultProps = {
 };
 var __assign$N = globalThis && globalThis.__assign || function() {
   __assign$N = Object.assign || function(t2) {
-    for (var s, i2 = 1, n = arguments.length; i2 < n; i2++) {
-      s = arguments[i2];
+    for (var s, i = 1, n = arguments.length; i < n; i++) {
+      s = arguments[i];
       for (var p in s)
         if (Object.prototype.hasOwnProperty.call(s, p))
           t2[p] = s[p];
@@ -21726,8 +21726,8 @@ var __assign$N = globalThis && globalThis.__assign || function() {
 };
 function range(start2, end) {
   var result = [];
-  for (var i2 = start2; i2 < end; i2++) {
-    result.push(i2);
+  for (var i = start2; i < end; i++) {
+    result.push(i);
   }
   return result;
 }
@@ -21863,8 +21863,8 @@ RangePicker$1.defaultProps = {
 };
 var __assign$M = globalThis && globalThis.__assign || function() {
   __assign$M = Object.assign || function(t2) {
-    for (var s, i2 = 1, n = arguments.length; i2 < n; i2++) {
-      s = arguments[i2];
+    for (var s, i = 1, n = arguments.length; i < n; i++) {
+      s = arguments[i];
       for (var p in s)
         if (Object.prototype.hasOwnProperty.call(s, p))
           t2[p] = s[p];
@@ -21877,16 +21877,16 @@ var __read$D = globalThis && globalThis.__read || function(o, n) {
   var m = typeof Symbol === "function" && o[Symbol.iterator];
   if (!m)
     return o;
-  var i2 = m.call(o), r, ar = [], e;
+  var i = m.call(o), r, ar = [], e;
   try {
-    while ((n === void 0 || n-- > 0) && !(r = i2.next()).done)
+    while ((n === void 0 || n-- > 0) && !(r = i.next()).done)
       ar.push(r.value);
   } catch (error2) {
     e = { error: error2 };
   } finally {
     try {
-      if (r && !r.done && (m = i2["return"]))
-        m.call(i2);
+      if (r && !r.done && (m = i["return"]))
+        m.call(i);
     } finally {
       if (e)
         throw e.error;
@@ -21896,11 +21896,11 @@ var __read$D = globalThis && globalThis.__read || function(o, n) {
 };
 var __spreadArray$f = globalThis && globalThis.__spreadArray || function(to, from, pack) {
   if (pack || arguments.length === 2)
-    for (var i2 = 0, l = from.length, ar; i2 < l; i2++) {
-      if (ar || !(i2 in from)) {
+    for (var i = 0, l = from.length, ar; i < l; i++) {
+      if (ar || !(i in from)) {
         if (!ar)
-          ar = Array.prototype.slice.call(from, 0, i2);
-        ar[i2] = from[i2];
+          ar = Array.prototype.slice.call(from, 0, i);
+        ar[i] = from[i];
       }
     }
   return to.concat(ar || Array.prototype.slice.call(from));
@@ -22482,8 +22482,8 @@ var __extends$5 = globalThis && globalThis.__extends || function() {
 }();
 var __assign$L = globalThis && globalThis.__assign || function() {
   __assign$L = Object.assign || function(t2) {
-    for (var s, i2 = 1, n = arguments.length; i2 < n; i2++) {
-      s = arguments[i2];
+    for (var s, i = 1, n = arguments.length; i < n; i++) {
+      s = arguments[i];
       for (var p in s)
         if (Object.prototype.hasOwnProperty.call(s, p))
           t2[p] = s[p];
@@ -22579,8 +22579,8 @@ PERFORMANCE OF THIS SOFTWARE.
 ***************************************************************************** */
 var __assign$K = function() {
   __assign$K = Object.assign || function __assign2(t2) {
-    for (var s, i2 = 1, n = arguments.length; i2 < n; i2++) {
-      s = arguments[i2];
+    for (var s, i = 1, n = arguments.length; i < n; i++) {
+      s = arguments[i];
       for (var p in s)
         if (Object.prototype.hasOwnProperty.call(s, p))
           t2[p] = s[p];
@@ -22692,7 +22692,7 @@ var mediumSidecar = createSidecarMedium({
   async: true
 });
 var emptyArray = [];
-var FocusLock$1 = /* @__PURE__ */ React.forwardRef(function FocusLockUI2(props, parentRef) {
+var FocusLock$1 = /* @__PURE__ */ React.forwardRef(function FocusLockUI(props, parentRef) {
   var _extends2;
   var _React$useState = React.useState(), realObserved = _React$useState[0], setObserved = _React$useState[1];
   var observed = React.useRef();
@@ -22737,9 +22737,9 @@ var FocusLock$1 = /* @__PURE__ */ React.forwardRef(function FocusLockUI2(props, 
       }
     }
   }, [shouldReturnFocus]);
-  var onFocus3 = React.useCallback(function(event2) {
+  var onFocus3 = React.useCallback(function(event) {
     if (isActive.current) {
-      mediumFocus.useMedium(event2);
+      mediumFocus.useMedium(event);
     }
   }, []);
   var onBlur3 = mediumBlur.useMedium;
@@ -22810,7 +22810,7 @@ FocusLock$1.defaultProps = {
   onActivation: void 0,
   onDeactivation: void 0
 };
-var FocusLockUI = FocusLock$1;
+var FocusLockUI2 = FocusLock$1;
 function withSideEffect(reducePropsToState2, handleStateChangeOnClient2) {
   function getDisplayName(WrappedComponent) {
     return WrappedComponent.displayName || WrappedComponent.name || "Component";
@@ -22856,8 +22856,8 @@ function withSideEffect(reducePropsToState2, handleStateChangeOnClient2) {
 }
 var toArray = function(a) {
   var ret = Array(a.length);
-  for (var i2 = 0; i2 < a.length; ++i2) {
-    ret[i2] = a[i2];
+  for (var i = 0; i < a.length; ++i) {
+    ret[i] = a[i];
   }
   return ret;
 };
@@ -22867,14 +22867,14 @@ var asArray = function(a) {
 var filterNested = function(nodes) {
   var contained = new Set();
   var l = nodes.length;
-  for (var i2 = 0; i2 < l; i2 += 1) {
-    for (var j = i2 + 1; j < l; j += 1) {
-      var position = nodes[i2].compareDocumentPosition(nodes[j]);
+  for (var i = 0; i < l; i += 1) {
+    for (var j = i + 1; j < l; j += 1) {
+      var position = nodes[i].compareDocumentPosition(nodes[j]);
       if ((position & Node.DOCUMENT_POSITION_CONTAINED_BY) > 0) {
         contained.add(j);
       }
       if ((position & Node.DOCUMENT_POSITION_CONTAINS) > 0) {
-        contained.add(i2);
+        contained.add(i);
       }
     }
   }
@@ -23014,8 +23014,8 @@ var getParents = function(node, parents) {
 var getCommonParent = function(nodeA, nodeB) {
   var parentsA = getParents(nodeA);
   var parentsB = getParents(nodeB);
-  for (var i2 = 0; i2 < parentsA.length; i2 += 1) {
-    var currentParent = parentsA[i2];
+  for (var i = 0; i < parentsA.length; i += 1) {
+    var currentParent = parentsA[i];
     if (parentsB.indexOf(currentParent) >= 0) {
       return currentParent;
     }
@@ -23293,22 +23293,22 @@ var focusIsPortaledPair = function focusIsPortaledPair2(element) {
 };
 function autoGuard(startIndex, end, step, allNodes) {
   var lastGuard = null;
-  var i2 = startIndex;
+  var i = startIndex;
   do {
-    var item2 = allNodes[i2];
+    var item2 = allNodes[i];
     if (item2.guard) {
       if (item2.node.dataset.focusAutoGuard) {
         lastGuard = item2;
       }
     } else if (item2.lockItem) {
-      if (i2 !== startIndex) {
+      if (i !== startIndex) {
         return;
       }
       lastGuard = null;
     } else {
       break;
     }
-  } while ((i2 += step) !== end);
+  } while ((i += step) !== end);
   if (lastGuard) {
     lastGuard.node.tabIndex = 0;
   }
@@ -23370,18 +23370,18 @@ var activateTrap = function activateTrap2() {
   }
   return result;
 };
-var onTrap = function onTrap2(event2) {
-  if (activateTrap() && event2) {
-    event2.stopPropagation();
-    event2.preventDefault();
+var onTrap = function onTrap2(event) {
+  if (activateTrap() && event) {
+    event.stopPropagation();
+    event.preventDefault();
   }
 };
 var onBlur = function onBlur2() {
   return deferAction(activateTrap);
 };
-var onFocus = function onFocus2(event2) {
-  var source = event2.target;
-  var currentNode = event2.currentTarget;
+var onFocus = function onFocus2(event) {
+  var source = event.target;
+  var currentNode = event.currentTarget;
   if (!currentNode.contains(source)) {
     recordPortal(currentNode, source);
   }
@@ -23450,12 +23450,12 @@ mediumEffect.assignMedium(function(cb) {
 });
 var FocusTrap = withSideEffect(reducePropsToState, handleStateChangeOnClient)(FocusWatcher);
 var FocusLockCombination = /* @__PURE__ */ React.forwardRef(function FocusLockUICombination(props, ref) {
-  return /* @__PURE__ */ React.createElement(FocusLockUI, _extends({
+  return /* @__PURE__ */ React.createElement(FocusLockUI2, _extends({
     sideCar: FocusTrap,
     ref
   }, props));
 });
-var _ref = FocusLockUI.propTypes || {};
+var _ref = FocusLockUI2.propTypes || {};
 _ref.sideCar;
 _objectWithoutPropertiesLoose(_ref, ["sideCar"]);
 FocusLockCombination.propTypes = {};
@@ -23538,8 +23538,8 @@ var __extends$3 = globalThis && globalThis.__extends || function() {
 }();
 var __assign$J = globalThis && globalThis.__assign || function() {
   __assign$J = Object.assign || function(t2) {
-    for (var s, i2 = 1, n = arguments.length; i2 < n; i2++) {
-      s = arguments[i2];
+    for (var s, i = 1, n = arguments.length; i < n; i++) {
+      s = arguments[i];
       for (var p in s)
         if (Object.prototype.hasOwnProperty.call(s, p))
           t2[p] = s[p];
@@ -23597,8 +23597,8 @@ function useOverflowHidden(getContainer, _a) {
     if (needResetContainerStyle.current && getContainer()) {
       var container_1 = getContainer();
       var originStyle_1 = originContainerStyle.current;
-      Object.keys(originStyle_1).forEach(function(i2) {
-        return container_1.style[i2] = originStyle_1[i2];
+      Object.keys(originStyle_1).forEach(function(i) {
+        return container_1.style[i] = originStyle_1[i];
       });
     }
     needResetContainerStyle.current = false;
@@ -23614,8 +23614,8 @@ function useOverflowHidden(getContainer, _a) {
 }
 var __assign$I = globalThis && globalThis.__assign || function() {
   __assign$I = Object.assign || function(t2) {
-    for (var s, i2 = 1, n = arguments.length; i2 < n; i2++) {
-      s = arguments[i2];
+    for (var s, i = 1, n = arguments.length; i < n; i++) {
+      s = arguments[i];
       for (var p in s)
         if (Object.prototype.hasOwnProperty.call(s, p))
           t2[p] = s[p];
@@ -23628,16 +23628,16 @@ var __read$C = globalThis && globalThis.__read || function(o, n) {
   var m = typeof Symbol === "function" && o[Symbol.iterator];
   if (!m)
     return o;
-  var i2 = m.call(o), r, ar = [], e;
+  var i = m.call(o), r, ar = [], e;
   try {
-    while ((n === void 0 || n-- > 0) && !(r = i2.next()).done)
+    while ((n === void 0 || n-- > 0) && !(r = i.next()).done)
       ar.push(r.value);
   } catch (error2) {
     e = { error: error2 };
   } finally {
     try {
-      if (r && !r.done && (m = i2["return"]))
-        m.call(i2);
+      if (r && !r.done && (m = i["return"]))
+        m.call(i);
     } finally {
       if (e)
         throw e.error;
@@ -24179,8 +24179,8 @@ var mergeTemplate = function(defaultValidateMessages, validateMessages2) {
 var getTemplate = function(validateMessages2, keyPath) {
   var keys2 = keyPath.split(".");
   var result = validateMessages2;
-  for (var i2 = 0; i2 < keys2.length; i2++) {
-    result = result && result[keys2[i2]];
+  for (var i = 0; i < keys2.length; i++) {
+    result = result && result[keys2[i]];
     if (result === void 0) {
       return result;
     }
@@ -24234,7 +24234,7 @@ var validateMessages = {
     false: "Expect false but got `#{value}`"
   }
 };
-var Base$1 = function Base2(obj, options2) {
+var Base$1 = function Base(obj, options2) {
   var this$1$1 = this;
   this.getValidateMsg = function(keyPath, info2) {
     if (info2 === void 0)
@@ -24551,8 +24551,8 @@ Schema.prototype.validate = function validate2(values2, callback) {
   if (this.schema) {
     Object.keys(this.schema).forEach(function(key) {
       if (isArray(this$1$1.schema[key])) {
-        var loop = function(i3) {
-          var rule = this$1$1.schema[key][i3];
+        var loop = function(i2) {
+          var rule = this$1$1.schema[key][i2];
           var type = rule.type;
           var message = rule.message;
           if (!type && !rule.validator) {
@@ -24597,8 +24597,8 @@ Schema.prototype.validate = function validate2(values2, callback) {
             return "break";
           }
         };
-        for (var i2 = 0; i2 < this$1$1.schema[key].length; i2++) {
-          var returned = loop(i2);
+        for (var i = 0; i < this$1$1.schema[key].length; i++) {
+          var returned = loop(i);
           if (returned === "break")
             break;
         }
@@ -24622,8 +24622,8 @@ Schema.prototype.validate = function validate2(values2, callback) {
 };
 var __assign$H = globalThis && globalThis.__assign || function() {
   __assign$H = Object.assign || function(t2) {
-    for (var s, i2 = 1, n = arguments.length; i2 < n; i2++) {
-      s = arguments[i2];
+    for (var s, i = 1, n = arguments.length; i < n; i++) {
+      s = arguments[i];
       for (var p in s)
         if (Object.prototype.hasOwnProperty.call(s, p))
           t2[p] = s[p];
@@ -24739,16 +24739,16 @@ var __read$B = globalThis && globalThis.__read || function(o, n) {
   var m = typeof Symbol === "function" && o[Symbol.iterator];
   if (!m)
     return o;
-  var i2 = m.call(o), r, ar = [], e;
+  var i = m.call(o), r, ar = [], e;
   try {
-    while ((n === void 0 || n-- > 0) && !(r = i2.next()).done)
+    while ((n === void 0 || n-- > 0) && !(r = i.next()).done)
       ar.push(r.value);
   } catch (error2) {
     e = { error: error2 };
   } finally {
     try {
-      if (r && !r.done && (m = i2["return"]))
-        m.call(i2);
+      if (r && !r.done && (m = i["return"]))
+        m.call(i);
     } finally {
       if (e)
         throw e.error;
@@ -24758,11 +24758,11 @@ var __read$B = globalThis && globalThis.__read || function(o, n) {
 };
 var __spreadArray$e = globalThis && globalThis.__spreadArray || function(to, from, pack) {
   if (pack || arguments.length === 2)
-    for (var i2 = 0, l = from.length, ar; i2 < l; i2++) {
-      if (ar || !(i2 in from)) {
+    for (var i = 0, l = from.length, ar; i < l; i++) {
+      if (ar || !(i in from)) {
         if (!ar)
-          ar = Array.prototype.slice.call(from, 0, i2);
-        ar[i2] = from[i2];
+          ar = Array.prototype.slice.call(from, 0, i);
+        ar[i] = from[i];
       }
     }
   return to.concat(ar || Array.prototype.slice.call(from));
@@ -24922,8 +24922,8 @@ function promisify(fn) {
 }
 var __assign$G = globalThis && globalThis.__assign || function() {
   __assign$G = Object.assign || function(t2) {
-    for (var s, i2 = 1, n = arguments.length; i2 < n; i2++) {
-      s = arguments[i2];
+    for (var s, i = 1, n = arguments.length; i < n; i++) {
+      s = arguments[i];
       for (var p in s)
         if (Object.prototype.hasOwnProperty.call(s, p))
           t2[p] = s[p];
@@ -24936,16 +24936,16 @@ var __read$A = globalThis && globalThis.__read || function(o, n) {
   var m = typeof Symbol === "function" && o[Symbol.iterator];
   if (!m)
     return o;
-  var i2 = m.call(o), r, ar = [], e;
+  var i = m.call(o), r, ar = [], e;
   try {
-    while ((n === void 0 || n-- > 0) && !(r = i2.next()).done)
+    while ((n === void 0 || n-- > 0) && !(r = i.next()).done)
       ar.push(r.value);
   } catch (error2) {
     e = { error: error2 };
   } finally {
     try {
-      if (r && !r.done && (m = i2["return"]))
-        m.call(i2);
+      if (r && !r.done && (m = i["return"]))
+        m.call(i);
     } finally {
       if (e)
         throw e.error;
@@ -24955,11 +24955,11 @@ var __read$A = globalThis && globalThis.__read || function(o, n) {
 };
 var __spreadArray$d = globalThis && globalThis.__spreadArray || function(to, from, pack) {
   if (pack || arguments.length === 2)
-    for (var i2 = 0, l = from.length, ar; i2 < l; i2++) {
-      if (ar || !(i2 in from)) {
+    for (var i = 0, l = from.length, ar; i < l; i++) {
+      if (ar || !(i in from)) {
         if (!ar)
-          ar = Array.prototype.slice.call(from, 0, i2);
-        ar[i2] = from[i2];
+          ar = Array.prototype.slice.call(from, 0, i);
+        ar[i] = from[i];
       }
     }
   return to.concat(ar || Array.prototype.slice.call(from));
@@ -25390,8 +25390,8 @@ var FormProviderContext = createContext({});
 var FormListContext = createContext({});
 var __assign$F = globalThis && globalThis.__assign || function() {
   __assign$F = Object.assign || function(t2) {
-    for (var s, i2 = 1, n = arguments.length; i2 < n; i2++) {
-      s = arguments[i2];
+    for (var s, i = 1, n = arguments.length; i < n; i++) {
+      s = arguments[i];
       for (var p in s)
         if (Object.prototype.hasOwnProperty.call(s, p))
           t2[p] = s[p];
@@ -25406,9 +25406,9 @@ var __rest$g = globalThis && globalThis.__rest || function(s, e) {
     if (Object.prototype.hasOwnProperty.call(s, p) && e.indexOf(p) < 0)
       t2[p] = s[p];
   if (s != null && typeof Object.getOwnPropertySymbols === "function")
-    for (var i2 = 0, p = Object.getOwnPropertySymbols(s); i2 < p.length; i2++) {
-      if (e.indexOf(p[i2]) < 0 && Object.prototype.propertyIsEnumerable.call(s, p[i2]))
-        t2[p[i2]] = s[p[i2]];
+    for (var i = 0, p = Object.getOwnPropertySymbols(s); i < p.length; i++) {
+      if (e.indexOf(p[i]) < 0 && Object.prototype.propertyIsEnumerable.call(s, p[i]))
+        t2[p[i]] = s[p[i]];
     }
   return t2;
 };
@@ -25416,16 +25416,16 @@ var __read$z = globalThis && globalThis.__read || function(o, n) {
   var m = typeof Symbol === "function" && o[Symbol.iterator];
   if (!m)
     return o;
-  var i2 = m.call(o), r, ar = [], e;
+  var i = m.call(o), r, ar = [], e;
   try {
-    while ((n === void 0 || n-- > 0) && !(r = i2.next()).done)
+    while ((n === void 0 || n-- > 0) && !(r = i.next()).done)
       ar.push(r.value);
   } catch (error2) {
     e = { error: error2 };
   } finally {
     try {
-      if (r && !r.done && (m = i2["return"]))
-        m.call(i2);
+      if (r && !r.done && (m = i["return"]))
+        m.call(i);
     } finally {
       if (e)
         throw e.error;
@@ -25543,8 +25543,8 @@ var Form$2 = FormComponent;
 var RowContext = createContext({});
 var __assign$E = globalThis && globalThis.__assign || function() {
   __assign$E = Object.assign || function(t2) {
-    for (var s, i2 = 1, n = arguments.length; i2 < n; i2++) {
-      s = arguments[i2];
+    for (var s, i = 1, n = arguments.length; i < n; i++) {
+      s = arguments[i];
       for (var p in s)
         if (Object.prototype.hasOwnProperty.call(s, p))
           t2[p] = s[p];
@@ -25559,9 +25559,9 @@ var __rest$f = globalThis && globalThis.__rest || function(s, e) {
     if (Object.prototype.hasOwnProperty.call(s, p) && e.indexOf(p) < 0)
       t2[p] = s[p];
   if (s != null && typeof Object.getOwnPropertySymbols === "function")
-    for (var i2 = 0, p = Object.getOwnPropertySymbols(s); i2 < p.length; i2++) {
-      if (e.indexOf(p[i2]) < 0 && Object.prototype.propertyIsEnumerable.call(s, p[i2]))
-        t2[p[i2]] = s[p[i2]];
+    for (var i = 0, p = Object.getOwnPropertySymbols(s); i < p.length; i++) {
+      if (e.indexOf(p[i]) < 0 && Object.prototype.propertyIsEnumerable.call(s, p[i]))
+        t2[p[i]] = s[p[i]];
     }
   return t2;
 };
@@ -25625,8 +25625,8 @@ ColComponent.displayName = "Col";
 var Col$2 = ColComponent;
 var __assign$D = globalThis && globalThis.__assign || function() {
   __assign$D = Object.assign || function(t2) {
-    for (var s, i2 = 1, n = arguments.length; i2 < n; i2++) {
-      s = arguments[i2];
+    for (var s, i = 1, n = arguments.length; i < n; i++) {
+      s = arguments[i];
       for (var p in s)
         if (Object.prototype.hasOwnProperty.call(s, p))
           t2[p] = s[p];
@@ -25641,9 +25641,9 @@ var __rest$e = globalThis && globalThis.__rest || function(s, e) {
     if (Object.prototype.hasOwnProperty.call(s, p) && e.indexOf(p) < 0)
       t2[p] = s[p];
   if (s != null && typeof Object.getOwnPropertySymbols === "function")
-    for (var i2 = 0, p = Object.getOwnPropertySymbols(s); i2 < p.length; i2++) {
-      if (e.indexOf(p[i2]) < 0 && Object.prototype.propertyIsEnumerable.call(s, p[i2]))
-        t2[p[i2]] = s[p[i2]];
+    for (var i = 0, p = Object.getOwnPropertySymbols(s); i < p.length; i++) {
+      if (e.indexOf(p[i]) < 0 && Object.prototype.propertyIsEnumerable.call(s, p[i]))
+        t2[p[i]] = s[p[i]];
     }
   return t2;
 };
@@ -25651,16 +25651,16 @@ var __read$y = globalThis && globalThis.__read || function(o, n) {
   var m = typeof Symbol === "function" && o[Symbol.iterator];
   if (!m)
     return o;
-  var i2 = m.call(o), r, ar = [], e;
+  var i = m.call(o), r, ar = [], e;
   try {
-    while ((n === void 0 || n-- > 0) && !(r = i2.next()).done)
+    while ((n === void 0 || n-- > 0) && !(r = i.next()).done)
       ar.push(r.value);
   } catch (error2) {
     e = { error: error2 };
   } finally {
     try {
-      if (r && !r.done && (m = i2["return"]))
-        m.call(i2);
+      if (r && !r.done && (m = i["return"]))
+        m.call(i);
     } finally {
       if (e)
         throw e.error;
@@ -25700,8 +25700,8 @@ function Row$1(baseProps, ref) {
   function getGutter(gutter2) {
     var result = 0;
     if (typeof gutter2 === "object") {
-      for (var i2 = 0; i2 < responsiveArray.length; i2++) {
-        var breakpoint = responsiveArray[i2];
+      for (var i = 0; i < responsiveArray.length; i++) {
+        var breakpoint = responsiveArray[i];
         if (screens2[breakpoint] && gutter2[breakpoint] !== void 0) {
           result = gutter2[breakpoint];
           break;
@@ -25767,8 +25767,8 @@ var __extends$1 = globalThis && globalThis.__extends || function() {
 }();
 var __assign$C = globalThis && globalThis.__assign || function() {
   __assign$C = Object.assign || function(t2) {
-    for (var s, i2 = 1, n = arguments.length; i2 < n; i2++) {
-      s = arguments[i2];
+    for (var s, i = 1, n = arguments.length; i < n; i++) {
+      s = arguments[i];
       for (var p in s)
         if (Object.prototype.hasOwnProperty.call(s, p))
           t2[p] = s[p];
@@ -25781,16 +25781,16 @@ var __read$x = globalThis && globalThis.__read || function(o, n) {
   var m = typeof Symbol === "function" && o[Symbol.iterator];
   if (!m)
     return o;
-  var i2 = m.call(o), r, ar = [], e;
+  var i = m.call(o), r, ar = [], e;
   try {
-    while ((n === void 0 || n-- > 0) && !(r = i2.next()).done)
+    while ((n === void 0 || n-- > 0) && !(r = i.next()).done)
       ar.push(r.value);
   } catch (error2) {
     e = { error: error2 };
   } finally {
     try {
-      if (r && !r.done && (m = i2["return"]))
-        m.call(i2);
+      if (r && !r.done && (m = i["return"]))
+        m.call(i);
     } finally {
       if (e)
         throw e.error;
@@ -25800,11 +25800,11 @@ var __read$x = globalThis && globalThis.__read || function(o, n) {
 };
 var __spreadArray$c = globalThis && globalThis.__spreadArray || function(to, from, pack) {
   if (pack || arguments.length === 2)
-    for (var i2 = 0, l = from.length, ar; i2 < l; i2++) {
-      if (ar || !(i2 in from)) {
+    for (var i = 0, l = from.length, ar; i < l; i++) {
+      if (ar || !(i in from)) {
         if (!ar)
-          ar = Array.prototype.slice.call(from, 0, i2);
-        ar[i2] = from[i2];
+          ar = Array.prototype.slice.call(from, 0, i);
+        ar[i] = from[i];
       }
     }
   return to.concat(ar || Array.prototype.slice.call(from));
@@ -26072,8 +26072,8 @@ var FormItemLabel = function(_a) {
 var FormItemLabel$1 = FormItemLabel;
 var __assign$B = globalThis && globalThis.__assign || function() {
   __assign$B = Object.assign || function(t2) {
-    for (var s, i2 = 1, n = arguments.length; i2 < n; i2++) {
-      s = arguments[i2];
+    for (var s, i = 1, n = arguments.length; i < n; i++) {
+      s = arguments[i];
       for (var p in s)
         if (Object.prototype.hasOwnProperty.call(s, p))
           t2[p] = s[p];
@@ -26088,9 +26088,9 @@ var __rest$d = globalThis && globalThis.__rest || function(s, e) {
     if (Object.prototype.hasOwnProperty.call(s, p) && e.indexOf(p) < 0)
       t2[p] = s[p];
   if (s != null && typeof Object.getOwnPropertySymbols === "function")
-    for (var i2 = 0, p = Object.getOwnPropertySymbols(s); i2 < p.length; i2++) {
-      if (e.indexOf(p[i2]) < 0 && Object.prototype.propertyIsEnumerable.call(s, p[i2]))
-        t2[p[i2]] = s[p[i2]];
+    for (var i = 0, p = Object.getOwnPropertySymbols(s); i < p.length; i++) {
+      if (e.indexOf(p[i]) < 0 && Object.prototype.propertyIsEnumerable.call(s, p[i]))
+        t2[p[i]] = s[p[i]];
     }
   return t2;
 };
@@ -26098,16 +26098,16 @@ var __read$w = globalThis && globalThis.__read || function(o, n) {
   var m = typeof Symbol === "function" && o[Symbol.iterator];
   if (!m)
     return o;
-  var i2 = m.call(o), r, ar = [], e;
+  var i = m.call(o), r, ar = [], e;
   try {
-    while ((n === void 0 || n-- > 0) && !(r = i2.next()).done)
+    while ((n === void 0 || n-- > 0) && !(r = i.next()).done)
       ar.push(r.value);
   } catch (error2) {
     e = { error: error2 };
   } finally {
     try {
-      if (r && !r.done && (m = i2["return"]))
-        m.call(i2);
+      if (r && !r.done && (m = i["return"]))
+        m.call(i);
     } finally {
       if (e)
         throw e.error;
@@ -26117,11 +26117,11 @@ var __read$w = globalThis && globalThis.__read || function(o, n) {
 };
 var __spreadArray$b = globalThis && globalThis.__spreadArray || function(to, from, pack) {
   if (pack || arguments.length === 2)
-    for (var i2 = 0, l = from.length, ar; i2 < l; i2++) {
-      if (ar || !(i2 in from)) {
+    for (var i = 0, l = from.length, ar; i < l; i++) {
+      if (ar || !(i in from)) {
         if (!ar)
-          ar = Array.prototype.slice.call(from, 0, i2);
-        ar[i2] = from[i2];
+          ar = Array.prototype.slice.call(from, 0, i);
+        ar[i] = from[i];
       }
     }
   return to.concat(ar || Array.prototype.slice.call(from));
@@ -26131,14 +26131,14 @@ var Col = Grid.Col;
 var FormItemTip = function(_a) {
   var _b;
   var prefixCls2 = _a.prefixCls, help = _a.help, propsErrors = _a.errors, warnings = _a.warnings;
-  var errorTip = propsErrors.map(function(item2, i2) {
+  var errorTip = propsErrors.map(function(item2, i) {
     if (item2) {
-      return React__default.createElement("div", { key: i2, role: "alert" }, item2.message);
+      return React__default.createElement("div", { key: i, role: "alert" }, item2.message);
     }
   });
   var warningTip = [];
-  warnings.map(function(item2, i2) {
-    warningTip.push(React__default.createElement("div", { key: i2, role: "alert", className: prefixCls2 + "-message-help-warning" }, item2));
+  warnings.map(function(item2, i) {
+    warningTip.push(React__default.createElement("div", { key: i, role: "alert", className: prefixCls2 + "-message-help-warning" }, item2));
   });
   var isHelpTip = !isUndefined(help) || !!warningTip.length;
   var visible = isHelpTip || !!errorTip.length;
@@ -26232,8 +26232,8 @@ var Item$2 = function(props, ref) {
       });
     }
     if (isArray$c(children)) {
-      var childrenDom = React__default.Children.map(children, function(child, i2) {
-        var key2 = isObject$e(child) && child.key || i2;
+      var childrenDom = React__default.Children.map(children, function(child, i) {
+        var key2 = isObject$e(child) && child.key || i;
         var childProps2 = !isUndefined(disabled) ? { key: key2, disabled } : { key: key2 };
         return isObject$e(child) ? cloneElement(child, childProps2) : child;
       });
@@ -26299,8 +26299,8 @@ ItemComponent$1.displayName = "FormItem";
 var FormItem = ItemComponent$1;
 var __assign$A = globalThis && globalThis.__assign || function() {
   __assign$A = Object.assign || function(t2) {
-    for (var s, i2 = 1, n = arguments.length; i2 < n; i2++) {
-      s = arguments[i2];
+    for (var s, i = 1, n = arguments.length; i < n; i++) {
+      s = arguments[i];
       for (var p in s)
         if (Object.prototype.hasOwnProperty.call(s, p))
           t2[p] = s[p];
@@ -26313,16 +26313,16 @@ var __read$v = globalThis && globalThis.__read || function(o, n) {
   var m = typeof Symbol === "function" && o[Symbol.iterator];
   if (!m)
     return o;
-  var i2 = m.call(o), r, ar = [], e;
+  var i = m.call(o), r, ar = [], e;
   try {
-    while ((n === void 0 || n-- > 0) && !(r = i2.next()).done)
+    while ((n === void 0 || n-- > 0) && !(r = i.next()).done)
       ar.push(r.value);
   } catch (error2) {
     e = { error: error2 };
   } finally {
     try {
-      if (r && !r.done && (m = i2["return"]))
-        m.call(i2);
+      if (r && !r.done && (m = i["return"]))
+        m.call(i);
     } finally {
       if (e)
         throw e.error;
@@ -26332,11 +26332,11 @@ var __read$v = globalThis && globalThis.__read || function(o, n) {
 };
 var __spreadArray$a = globalThis && globalThis.__spreadArray || function(to, from, pack) {
   if (pack || arguments.length === 2)
-    for (var i2 = 0, l = from.length, ar; i2 < l; i2++) {
-      if (ar || !(i2 in from)) {
+    for (var i = 0, l = from.length, ar; i < l; i++) {
+      if (ar || !(i in from)) {
         if (!ar)
-          ar = Array.prototype.slice.call(from, 0, i2);
-        ar[i2] = from[i2];
+          ar = Array.prototype.slice.call(from, 0, i);
+        ar[i] = from[i];
       }
     }
   return to.concat(ar || Array.prototype.slice.call(from));
@@ -26390,8 +26390,8 @@ var List$2 = function(props) {
     };
     var remove = function(index2) {
       var value = getFieldValue(field) || [];
-      var newValue = value.filter(function(_2, i2) {
-        return i2 !== index2;
+      var newValue = value.filter(function(_2, i) {
+        return i !== index2;
       });
       currentKeys.splice(index2, 1);
       innerSetFieldValue(field, __spreadArray$a([], __read$v(newValue), false), { isFormList: true });
@@ -26432,21 +26432,21 @@ List$2.displayName = "FormList";
 var FormList = List$2;
 var FormProviderComponent = function(props, _) {
   var formsRef = useRef({});
-  var register = useCallback(function(name2, form) {
-    if (name2) {
-      formsRef.current[name2] = form;
+  var register = useCallback(function(name, form) {
+    if (name) {
+      formsRef.current[name] = form;
     }
     return function() {
-      delete formsRef.current[name2];
+      delete formsRef.current[name];
     };
   }, []);
-  var onFormSubmit = useCallback(function(name2, changedValues) {
-    props.onFormSubmit && props.onFormSubmit(name2, changedValues, {
+  var onFormSubmit = useCallback(function(name, changedValues) {
+    props.onFormSubmit && props.onFormSubmit(name, changedValues, {
       forms: formsRef.current
     });
   }, [props.onFormSubmit]);
-  var onFormValuesChange = useCallback(function(name2, values2) {
-    props.onFormValuesChange && props.onFormValuesChange(name2, values2, {
+  var onFormValuesChange = useCallback(function(name, values2) {
+    props.onFormValuesChange && props.onFormValuesChange(name, values2, {
       forms: formsRef.current
     });
   }, [props.onFormValuesChange]);
@@ -26463,16 +26463,16 @@ var __read$u = globalThis && globalThis.__read || function(o, n) {
   var m = typeof Symbol === "function" && o[Symbol.iterator];
   if (!m)
     return o;
-  var i2 = m.call(o), r, ar = [], e;
+  var i = m.call(o), r, ar = [], e;
   try {
-    while ((n === void 0 || n-- > 0) && !(r = i2.next()).done)
+    while ((n === void 0 || n-- > 0) && !(r = i.next()).done)
       ar.push(r.value);
   } catch (error2) {
     e = { error: error2 };
   } finally {
     try {
-      if (r && !r.done && (m = i2["return"]))
-        m.call(i2);
+      if (r && !r.done && (m = i["return"]))
+        m.call(i);
     } finally {
       if (e)
         throw e.error;
@@ -26652,9 +26652,9 @@ function ownKeys$8(object, enumerableOnly) {
   return keys2;
 }
 function _objectSpread$8(target2) {
-  for (var i2 = 1; i2 < arguments.length; i2++) {
-    var source = arguments[i2] != null ? arguments[i2] : {};
-    if (i2 % 2) {
+  for (var i = 1; i < arguments.length; i++) {
+    var source = arguments[i] != null ? arguments[i] : {};
+    if (i % 2) {
       ownKeys$8(Object(source), true).forEach(function(key) {
         _defineProperty$1(target2, key, source[key]);
       });
@@ -26712,9 +26712,9 @@ function ownKeys$7(object, enumerableOnly) {
   return keys2;
 }
 function _objectSpread$7(target2) {
-  for (var i2 = 1; i2 < arguments.length; i2++) {
-    var source = arguments[i2] != null ? arguments[i2] : {};
-    if (i2 % 2) {
+  for (var i = 1; i < arguments.length; i++) {
+    var source = arguments[i] != null ? arguments[i] : {};
+    if (i % 2) {
       ownKeys$7(Object(source), true).forEach(function(key) {
         _defineProperty$1(target2, key, source[key]);
       });
@@ -26785,8 +26785,8 @@ function toSafeString(number) {
 }
 var __assign$z = globalThis && globalThis.__assign || function() {
   __assign$z = Object.assign || function(t2) {
-    for (var s, i2 = 1, n = arguments.length; i2 < n; i2++) {
-      s = arguments[i2];
+    for (var s, i = 1, n = arguments.length; i < n; i++) {
+      s = arguments[i];
       for (var p in s)
         if (Object.prototype.hasOwnProperty.call(s, p))
           t2[p] = s[p];
@@ -26801,9 +26801,9 @@ var __rest$c = globalThis && globalThis.__rest || function(s, e) {
     if (Object.prototype.hasOwnProperty.call(s, p) && e.indexOf(p) < 0)
       t2[p] = s[p];
   if (s != null && typeof Object.getOwnPropertySymbols === "function")
-    for (var i2 = 0, p = Object.getOwnPropertySymbols(s); i2 < p.length; i2++) {
-      if (e.indexOf(p[i2]) < 0 && Object.prototype.propertyIsEnumerable.call(s, p[i2]))
-        t2[p[i2]] = s[p[i2]];
+    for (var i = 0, p = Object.getOwnPropertySymbols(s); i < p.length; i++) {
+      if (e.indexOf(p[i]) < 0 && Object.prototype.propertyIsEnumerable.call(s, p[i]))
+        t2[p[i]] = s[p[i]];
     }
   return t2;
 };
@@ -26811,16 +26811,16 @@ var __read$t = globalThis && globalThis.__read || function(o, n) {
   var m = typeof Symbol === "function" && o[Symbol.iterator];
   if (!m)
     return o;
-  var i2 = m.call(o), r, ar = [], e;
+  var i = m.call(o), r, ar = [], e;
   try {
-    while ((n === void 0 || n-- > 0) && !(r = i2.next()).done)
+    while ((n === void 0 || n-- > 0) && !(r = i.next()).done)
       ar.push(r.value);
   } catch (error2) {
     e = { error: error2 };
   } finally {
     try {
-      if (r && !r.done && (m = i2["return"]))
-        m.call(i2);
+      if (r && !r.done && (m = i["return"]))
+        m.call(i);
     } finally {
       if (e)
         throw e.error;
@@ -26911,12 +26911,12 @@ function InputNumber(baseProps, ref) {
     }
     setIsOutOfRange(_isOutOfRange);
   }, [min, max, value, getLegalValue]);
-  var handleArrowKey = function(event2, method, needRepeat) {
+  var handleArrowKey = function(event, method, needRepeat) {
     if (needRepeat === void 0) {
       needRepeat = false;
     }
-    event2.persist();
-    event2.preventDefault();
+    event.persist();
+    event.preventDefault();
     setIsUserInputting(false);
     if (disabled) {
       return;
@@ -26930,7 +26930,7 @@ function InputNumber(baseProps, ref) {
     if (needRepeat) {
       var isFirstRepeat = refAutoTimer.current === null;
       refAutoTimer.current = setTimeout(function() {
-        return event2.target.dispatchEvent(event2.nativeEvent);
+        return event.target.dispatchEvent(event.nativeEvent);
       }, isFirstRepeat ? AUTO_CHANGE_START_DELAY : AUTO_CHANGE_INTERVAL);
     }
   };
@@ -27003,8 +27003,8 @@ InputNumberComponent.displayName = "InputNumber";
 var InputNumber$1 = InputNumberComponent;
 var __assign$y = globalThis && globalThis.__assign || function() {
   __assign$y = Object.assign || function(t2) {
-    for (var s, i2 = 1, n = arguments.length; i2 < n; i2++) {
-      s = arguments[i2];
+    for (var s, i = 1, n = arguments.length; i < n; i++) {
+      s = arguments[i];
       for (var p in s)
         if (Object.prototype.hasOwnProperty.call(s, p))
           t2[p] = s[p];
@@ -27042,8 +27042,8 @@ function Pager(props) {
   var ariaCurrentProps = isActive ? { "aria-current": true } : {};
   return React__default.createElement("li", __assign$y({ style, className: classnames2, onClick, "aria-label": (_a = locale.Pagination.currentPage) === null || _a === void 0 ? void 0 : _a.replace("{0}", pageNum) }, ariaCurrentProps), itemRender ? itemRender(pageNum, "page", pageNum) : pageNum);
 }
-function getIcon(name2, icons) {
-  switch (name2) {
+function getIcon(name, icons) {
+  switch (name) {
     case "prev":
       return icons && icons.prev ? icons.prev : React__default.createElement(IconLeft$1, null);
     case "next":
@@ -27098,8 +27098,8 @@ var StepPager = function(props) {
 };
 var __assign$x = globalThis && globalThis.__assign || function() {
   __assign$x = Object.assign || function(t2) {
-    for (var s, i2 = 1, n = arguments.length; i2 < n; i2++) {
-      s = arguments[i2];
+    for (var s, i = 1, n = arguments.length; i < n; i++) {
+      s = arguments[i];
       for (var p in s)
         if (Object.prototype.hasOwnProperty.call(s, p))
           t2[p] = s[p];
@@ -27126,8 +27126,8 @@ function PageOption(props) {
 }
 var __assign$w = globalThis && globalThis.__assign || function() {
   __assign$w = Object.assign || function(t2) {
-    for (var s, i2 = 1, n = arguments.length; i2 < n; i2++) {
-      s = arguments[i2];
+    for (var s, i = 1, n = arguments.length; i < n; i++) {
+      s = arguments[i];
       for (var p in s)
         if (Object.prototype.hasOwnProperty.call(s, p))
           t2[p] = s[p];
@@ -27140,16 +27140,16 @@ var __read$s = globalThis && globalThis.__read || function(o, n) {
   var m = typeof Symbol === "function" && o[Symbol.iterator];
   if (!m)
     return o;
-  var i2 = m.call(o), r, ar = [], e;
+  var i = m.call(o), r, ar = [], e;
   try {
-    while ((n === void 0 || n-- > 0) && !(r = i2.next()).done)
+    while ((n === void 0 || n-- > 0) && !(r = i.next()).done)
       ar.push(r.value);
   } catch (error2) {
     e = { error: error2 };
   } finally {
     try {
-      if (r && !r.done && (m = i2["return"]))
-        m.call(i2);
+      if (r && !r.done && (m = i["return"]))
+        m.call(i);
     } finally {
       if (e)
         throw e.error;
@@ -27204,8 +27204,8 @@ function PageJumper(props) {
 }
 var __assign$v = globalThis && globalThis.__assign || function() {
   __assign$v = Object.assign || function(t2) {
-    for (var s, i2 = 1, n = arguments.length; i2 < n; i2++) {
-      s = arguments[i2];
+    for (var s, i = 1, n = arguments.length; i < n; i++) {
+      s = arguments[i];
       for (var p in s)
         if (Object.prototype.hasOwnProperty.call(s, p))
           t2[p] = s[p];
@@ -27218,16 +27218,16 @@ var __read$r = globalThis && globalThis.__read || function(o, n) {
   var m = typeof Symbol === "function" && o[Symbol.iterator];
   if (!m)
     return o;
-  var i2 = m.call(o), r, ar = [], e;
+  var i = m.call(o), r, ar = [], e;
   try {
-    while ((n === void 0 || n-- > 0) && !(r = i2.next()).done)
+    while ((n === void 0 || n-- > 0) && !(r = i.next()).done)
       ar.push(r.value);
   } catch (error2) {
     e = { error: error2 };
   } finally {
     try {
-      if (r && !r.done && (m = i2["return"]))
-        m.call(i2);
+      if (r && !r.done && (m = i["return"]))
+        m.call(i);
     } finally {
       if (e)
         throw e.error;
@@ -27350,8 +27350,8 @@ function Pagination(baseProps, ref) {
     var beginFoldPage = 1 + 2 + bufferSize;
     var endFoldPage = allPages - 2 - bufferSize;
     if (allPages <= 4 + bufferSize * 2 || current === beginFoldPage && current === endFoldPage) {
-      for (var i2 = 1; i2 <= allPages; i2++) {
-        pageList.push(React__default.createElement(Pager, __assign$v({}, pagerProps, { key: i2, pageNum: i2 })));
+      for (var i = 1; i <= allPages; i++) {
+        pageList.push(React__default.createElement(Pager, __assign$v({}, pagerProps, { key: i, pageNum: i })));
       }
     } else {
       var left = 1;
@@ -27370,8 +27370,8 @@ function Pagination(baseProps, ref) {
         right = allPages;
         left = Math.min(endFoldPage, current - bufferSize);
       }
-      for (var i2 = left; i2 <= right; i2++) {
-        pageList.push(React__default.createElement(Pager, __assign$v({ key: i2, pageNum: i2 }, pagerProps)));
+      for (var i = left; i <= right; i++) {
+        pageList.push(React__default.createElement(Pager, __assign$v({ key: i, pageNum: i }, pagerProps)));
       }
       var JumpPre = React__default.createElement(JumpPager, __assign$v({}, pagerProps, { key: left - 1, type: StepType.previous, jumpPage: -(bufferSize * 2 + 1) }));
       var JumpNext = React__default.createElement(JumpPager, __assign$v({}, pagerProps, { key: right + 1, type: StepType.next, jumpPage: bufferSize * 2 + 1 }));
@@ -27408,8 +27408,8 @@ PaginationComponent.displayName = "Pagination";
 var Pagination$1 = PaginationComponent;
 var __assign$u = globalThis && globalThis.__assign || function() {
   __assign$u = Object.assign || function(t2) {
-    for (var s, i2 = 1, n = arguments.length; i2 < n; i2++) {
-      s = arguments[i2];
+    for (var s, i = 1, n = arguments.length; i < n; i++) {
+      s = arguments[i];
       for (var p in s)
         if (Object.prototype.hasOwnProperty.call(s, p))
           t2[p] = s[p];
@@ -27424,9 +27424,9 @@ var __rest$b = globalThis && globalThis.__rest || function(s, e) {
     if (Object.prototype.hasOwnProperty.call(s, p) && e.indexOf(p) < 0)
       t2[p] = s[p];
   if (s != null && typeof Object.getOwnPropertySymbols === "function")
-    for (var i2 = 0, p = Object.getOwnPropertySymbols(s); i2 < p.length; i2++) {
-      if (e.indexOf(p[i2]) < 0 && Object.prototype.propertyIsEnumerable.call(s, p[i2]))
-        t2[p[i2]] = s[p[i2]];
+    for (var i = 0, p = Object.getOwnPropertySymbols(s); i < p.length; i++) {
+      if (e.indexOf(p[i]) < 0 && Object.prototype.propertyIsEnumerable.call(s, p[i]))
+        t2[p[i]] = s[p[i]];
     }
   return t2;
 };
@@ -27444,8 +27444,8 @@ MetaComponent.displayName = "ListItemMeta";
 var Meta$1 = MetaComponent;
 var __assign$t = globalThis && globalThis.__assign || function() {
   __assign$t = Object.assign || function(t2) {
-    for (var s, i2 = 1, n = arguments.length; i2 < n; i2++) {
-      s = arguments[i2];
+    for (var s, i = 1, n = arguments.length; i < n; i++) {
+      s = arguments[i];
       for (var p in s)
         if (Object.prototype.hasOwnProperty.call(s, p))
           t2[p] = s[p];
@@ -27460,9 +27460,9 @@ var __rest$a = globalThis && globalThis.__rest || function(s, e) {
     if (Object.prototype.hasOwnProperty.call(s, p) && e.indexOf(p) < 0)
       t2[p] = s[p];
   if (s != null && typeof Object.getOwnPropertySymbols === "function")
-    for (var i2 = 0, p = Object.getOwnPropertySymbols(s); i2 < p.length; i2++) {
-      if (e.indexOf(p[i2]) < 0 && Object.prototype.propertyIsEnumerable.call(s, p[i2]))
-        t2[p[i2]] = s[p[i2]];
+    for (var i = 0, p = Object.getOwnPropertySymbols(s); i < p.length; i++) {
+      if (e.indexOf(p[i]) < 0 && Object.prototype.propertyIsEnumerable.call(s, p[i]))
+        t2[p[i]] = s[p[i]];
     }
   return t2;
 };
@@ -27486,8 +27486,8 @@ function Item(baseProps, ref) {
   });
   var content = mainContent.length ? React__default.createElement("div", { className: baseClassName + "-content" }, mainContent) : null;
   var extraContent = extra ? React__default.createElement("div", { className: baseClassName + "-extra-content" }, extra) : null;
-  var actionsContent = actions && actions.length ? React__default.createElement("div", { className: baseClassName + "-action" }, actions.map(function(action, i2) {
-    return React__default.createElement("li", { key: baseClassName + "-action-" + i2 }, action);
+  var actionsContent = actions && actions.length ? React__default.createElement("div", { className: baseClassName + "-action" }, actions.map(function(action, i) {
+    return React__default.createElement("li", { key: baseClassName + "-action-" + i }, action);
   })) : null;
   return React__default.createElement("div", __assign$t({ role: "listitem", ref, className: cs$1(baseClassName, className) }, rest), React__default.createElement("div", { className: baseClassName + "-main" }, metaContent, content, actionLayout === "vertical" ? actionsContent : null), actionLayout === "horizontal" ? actionsContent : null, extraContent);
 }
@@ -27498,8 +27498,8 @@ ItemComponent.Meta = Meta$1;
 var Item$1 = ItemComponent;
 var __assign$s = globalThis && globalThis.__assign || function() {
   __assign$s = Object.assign || function(t2) {
-    for (var s, i2 = 1, n = arguments.length; i2 < n; i2++) {
-      s = arguments[i2];
+    for (var s, i = 1, n = arguments.length; i < n; i++) {
+      s = arguments[i];
       for (var p in s)
         if (Object.prototype.hasOwnProperty.call(s, p))
           t2[p] = s[p];
@@ -27521,8 +27521,8 @@ function scrollIntoViewIfNeed(node, options2) {
 }
 var __assign$r = globalThis && globalThis.__assign || function() {
   __assign$r = Object.assign || function(t2) {
-    for (var s, i2 = 1, n = arguments.length; i2 < n; i2++) {
-      s = arguments[i2];
+    for (var s, i = 1, n = arguments.length; i < n; i++) {
+      s = arguments[i];
       for (var p in s)
         if (Object.prototype.hasOwnProperty.call(s, p))
           t2[p] = s[p];
@@ -27537,9 +27537,9 @@ var __rest$9 = globalThis && globalThis.__rest || function(s, e) {
     if (Object.prototype.hasOwnProperty.call(s, p) && e.indexOf(p) < 0)
       t2[p] = s[p];
   if (s != null && typeof Object.getOwnPropertySymbols === "function")
-    for (var i2 = 0, p = Object.getOwnPropertySymbols(s); i2 < p.length; i2++) {
-      if (e.indexOf(p[i2]) < 0 && Object.prototype.propertyIsEnumerable.call(s, p[i2]))
-        t2[p[i2]] = s[p[i2]];
+    for (var i = 0, p = Object.getOwnPropertySymbols(s); i < p.length; i++) {
+      if (e.indexOf(p[i]) < 0 && Object.prototype.propertyIsEnumerable.call(s, p[i]))
+        t2[p[i]] = s[p[i]];
     }
   return t2;
 };
@@ -27547,16 +27547,16 @@ var __read$q = globalThis && globalThis.__read || function(o, n) {
   var m = typeof Symbol === "function" && o[Symbol.iterator];
   if (!m)
     return o;
-  var i2 = m.call(o), r, ar = [], e;
+  var i = m.call(o), r, ar = [], e;
   try {
-    while ((n === void 0 || n-- > 0) && !(r = i2.next()).done)
+    while ((n === void 0 || n-- > 0) && !(r = i.next()).done)
       ar.push(r.value);
   } catch (error2) {
     e = { error: error2 };
   } finally {
     try {
-      if (r && !r.done && (m = i2["return"]))
-        m.call(i2);
+      if (r && !r.done && (m = i["return"]))
+        m.call(i);
     } finally {
       if (e)
         throw e.error;
@@ -27707,8 +27707,8 @@ ListComponent.Item = Item$1;
 var List$1 = ListComponent;
 var __assign$q = globalThis && globalThis.__assign || function() {
   __assign$q = Object.assign || function(t2) {
-    for (var s, i2 = 1, n = arguments.length; i2 < n; i2++) {
-      s = arguments[i2];
+    for (var s, i = 1, n = arguments.length; i < n; i++) {
+      s = arguments[i];
       for (var p in s)
         if (Object.prototype.hasOwnProperty.call(s, p))
           t2[p] = s[p];
@@ -27786,10 +27786,10 @@ function confirm(config2, renderFunc) {
     if (unmountEle && div.parentNode) {
       div.parentNode.removeChild(div);
     }
-    for (var i2 = 0; i2 < destroyList.length; i2++) {
-      var fn = destroyList[i2];
+    for (var i = 0; i < destroyList.length; i++) {
+      var fn = destroyList[i];
       if (fn === close) {
-        destroyList.splice(i2, 1);
+        destroyList.splice(i, 1);
         break;
       }
     }
@@ -27826,16 +27826,16 @@ var __read$p = globalThis && globalThis.__read || function(o, n) {
   var m = typeof Symbol === "function" && o[Symbol.iterator];
   if (!m)
     return o;
-  var i2 = m.call(o), r, ar = [], e;
+  var i = m.call(o), r, ar = [], e;
   try {
-    while ((n === void 0 || n-- > 0) && !(r = i2.next()).done)
+    while ((n === void 0 || n-- > 0) && !(r = i.next()).done)
       ar.push(r.value);
   } catch (error2) {
     e = { error: error2 };
   } finally {
     try {
-      if (r && !r.done && (m = i2["return"]))
-        m.call(i2);
+      if (r && !r.done && (m = i["return"]))
+        m.call(i);
     } finally {
       if (e)
         throw e.error;
@@ -27845,11 +27845,11 @@ var __read$p = globalThis && globalThis.__read || function(o, n) {
 };
 var __spreadArray$9 = globalThis && globalThis.__spreadArray || function(to, from, pack) {
   if (pack || arguments.length === 2)
-    for (var i2 = 0, l = from.length, ar; i2 < l; i2++) {
-      if (ar || !(i2 in from)) {
+    for (var i = 0, l = from.length, ar; i < l; i++) {
+      if (ar || !(i in from)) {
         if (!ar)
-          ar = Array.prototype.slice.call(from, 0, i2);
-        ar[i2] = from[i2];
+          ar = Array.prototype.slice.call(from, 0, i);
+        ar[i] = from[i];
       }
     }
   return to.concat(ar || Array.prototype.slice.call(from));
@@ -27879,8 +27879,8 @@ var ContextHolderElement = forwardRef(function(_props, ref) {
 var ContextHolderElement$1 = ContextHolderElement;
 var __assign$p = globalThis && globalThis.__assign || function() {
   __assign$p = Object.assign || function(t2) {
-    for (var s, i2 = 1, n = arguments.length; i2 < n; i2++) {
-      s = arguments[i2];
+    for (var s, i = 1, n = arguments.length; i < n; i++) {
+      s = arguments[i];
       for (var p in s)
         if (Object.prototype.hasOwnProperty.call(s, p))
           t2[p] = s[p];
@@ -27893,16 +27893,16 @@ var __read$o = globalThis && globalThis.__read || function(o, n) {
   var m = typeof Symbol === "function" && o[Symbol.iterator];
   if (!m)
     return o;
-  var i2 = m.call(o), r, ar = [], e;
+  var i = m.call(o), r, ar = [], e;
   try {
-    while ((n === void 0 || n-- > 0) && !(r = i2.next()).done)
+    while ((n === void 0 || n-- > 0) && !(r = i.next()).done)
       ar.push(r.value);
   } catch (error2) {
     e = { error: error2 };
   } finally {
     try {
-      if (r && !r.done && (m = i2["return"]))
-        m.call(i2);
+      if (r && !r.done && (m = i["return"]))
+        m.call(i);
     } finally {
       if (e)
         throw e.error;
@@ -27945,8 +27945,8 @@ function HookModal(props, ref) {
 var HookModal$1 = forwardRef(HookModal);
 var __assign$o = globalThis && globalThis.__assign || function() {
   __assign$o = Object.assign || function(t2) {
-    for (var s, i2 = 1, n = arguments.length; i2 < n; i2++) {
-      s = arguments[i2];
+    for (var s, i = 1, n = arguments.length; i < n; i++) {
+      s = arguments[i];
       for (var p in s)
         if (Object.prototype.hasOwnProperty.call(s, p))
           t2[p] = s[p];
@@ -27995,8 +27995,8 @@ function useModal() {
 }
 var __assign$n = globalThis && globalThis.__assign || function() {
   __assign$n = Object.assign || function(t2) {
-    for (var s, i2 = 1, n = arguments.length; i2 < n; i2++) {
-      s = arguments[i2];
+    for (var s, i = 1, n = arguments.length; i < n; i++) {
+      s = arguments[i];
       for (var p in s)
         if (Object.prototype.hasOwnProperty.call(s, p))
           t2[p] = s[p];
@@ -28011,9 +28011,9 @@ var __rest$8 = globalThis && globalThis.__rest || function(s, e) {
     if (Object.prototype.hasOwnProperty.call(s, p) && e.indexOf(p) < 0)
       t2[p] = s[p];
   if (s != null && typeof Object.getOwnPropertySymbols === "function")
-    for (var i2 = 0, p = Object.getOwnPropertySymbols(s); i2 < p.length; i2++) {
-      if (e.indexOf(p[i2]) < 0 && Object.prototype.propertyIsEnumerable.call(s, p[i2]))
-        t2[p[i2]] = s[p[i2]];
+    for (var i = 0, p = Object.getOwnPropertySymbols(s); i < p.length; i++) {
+      if (e.indexOf(p[i]) < 0 && Object.prototype.propertyIsEnumerable.call(s, p[i]))
+        t2[p[i]] = s[p[i]];
     }
   return t2;
 };
@@ -28021,16 +28021,16 @@ var __read$n = globalThis && globalThis.__read || function(o, n) {
   var m = typeof Symbol === "function" && o[Symbol.iterator];
   if (!m)
     return o;
-  var i2 = m.call(o), r, ar = [], e;
+  var i = m.call(o), r, ar = [], e;
   try {
-    while ((n === void 0 || n-- > 0) && !(r = i2.next()).done)
+    while ((n === void 0 || n-- > 0) && !(r = i.next()).done)
       ar.push(r.value);
   } catch (error2) {
     e = { error: error2 };
   } finally {
     try {
-      if (r && !r.done && (m = i2["return"]))
-        m.call(i2);
+      if (r && !r.done && (m = i["return"]))
+        m.call(i);
     } finally {
       if (e)
         throw e.error;
@@ -28095,9 +28095,9 @@ function Modal(baseProps, ref) {
   var onCancel = function() {
     props.onCancel && props.onCancel();
   };
-  var onEscExit = function(event2) {
-    if (escToExit && visible && event2.key === Esc.key) {
-      event2.stopPropagation();
+  var onEscExit = function(event) {
+    if (escToExit && visible && event.key === Esc.key) {
+      event.stopPropagation();
       onCancel();
     }
   };
@@ -28262,16 +28262,16 @@ var __read$m = globalThis && globalThis.__read || function(o, n) {
   var m = typeof Symbol === "function" && o[Symbol.iterator];
   if (!m)
     return o;
-  var i2 = m.call(o), r, ar = [], e;
+  var i = m.call(o), r, ar = [], e;
   try {
-    while ((n === void 0 || n-- > 0) && !(r = i2.next()).done)
+    while ((n === void 0 || n-- > 0) && !(r = i.next()).done)
       ar.push(r.value);
   } catch (error2) {
     e = { error: error2 };
   } finally {
     try {
-      if (r && !r.done && (m = i2["return"]))
-        m.call(i2);
+      if (r && !r.done && (m = i["return"]))
+        m.call(i);
     } finally {
       if (e)
         throw e.error;
@@ -28396,16 +28396,16 @@ var __read$l = globalThis && globalThis.__read || function(o, n) {
   var m = typeof Symbol === "function" && o[Symbol.iterator];
   if (!m)
     return o;
-  var i2 = m.call(o), r, ar = [], e;
+  var i = m.call(o), r, ar = [], e;
   try {
-    while ((n === void 0 || n-- > 0) && !(r = i2.next()).done)
+    while ((n === void 0 || n-- > 0) && !(r = i.next()).done)
       ar.push(r.value);
   } catch (error2) {
     e = { error: error2 };
   } finally {
     try {
-      if (r && !r.done && (m = i2["return"]))
-        m.call(i2);
+      if (r && !r.done && (m = i["return"]))
+        m.call(i);
     } finally {
       if (e)
         throw e.error;
@@ -28482,8 +28482,8 @@ var Marks = function(props) {
 var Marks$1 = memo(Marks);
 var __assign$m = globalThis && globalThis.__assign || function() {
   __assign$m = Object.assign || function(t2) {
-    for (var s, i2 = 1, n = arguments.length; i2 < n; i2++) {
-      s = arguments[i2];
+    for (var s, i = 1, n = arguments.length; i < n; i++) {
+      s = arguments[i];
       for (var p in s)
         if (Object.prototype.hasOwnProperty.call(s, p))
           t2[p] = s[p];
@@ -28509,8 +28509,8 @@ var Dots = function(props) {
 var Dots$1 = memo(Dots);
 var __assign$l = globalThis && globalThis.__assign || function() {
   __assign$l = Object.assign || function(t2) {
-    for (var s, i2 = 1, n = arguments.length; i2 < n; i2++) {
-      s = arguments[i2];
+    for (var s, i = 1, n = arguments.length; i < n; i++) {
+      s = arguments[i];
       for (var p in s)
         if (Object.prototype.hasOwnProperty.call(s, p))
           t2[p] = s[p];
@@ -28523,16 +28523,16 @@ var __read$k = globalThis && globalThis.__read || function(o, n) {
   var m = typeof Symbol === "function" && o[Symbol.iterator];
   if (!m)
     return o;
-  var i2 = m.call(o), r, ar = [], e;
+  var i = m.call(o), r, ar = [], e;
   try {
-    while ((n === void 0 || n-- > 0) && !(r = i2.next()).done)
+    while ((n === void 0 || n-- > 0) && !(r = i.next()).done)
       ar.push(r.value);
   } catch (error2) {
     e = { error: error2 };
   } finally {
     try {
-      if (r && !r.done && (m = i2["return"]))
-        m.call(i2);
+      if (r && !r.done && (m = i["return"]))
+        m.call(i);
     } finally {
       if (e)
         throw e.error;
@@ -28542,11 +28542,11 @@ var __read$k = globalThis && globalThis.__read || function(o, n) {
 };
 var __spreadArray$8 = globalThis && globalThis.__spreadArray || function(to, from, pack) {
   if (pack || arguments.length === 2)
-    for (var i2 = 0, l = from.length, ar; i2 < l; i2++) {
-      if (ar || !(i2 in from)) {
+    for (var i = 0, l = from.length, ar; i < l; i++) {
+      if (ar || !(i in from)) {
         if (!ar)
-          ar = Array.prototype.slice.call(from, 0, i2);
-        ar[i2] = from[i2];
+          ar = Array.prototype.slice.call(from, 0, i);
+        ar[i] = from[i];
       }
     }
   return to.concat(ar || Array.prototype.slice.call(from));
@@ -28592,8 +28592,8 @@ var Ticks = memo(function Ticks2(props) {
   var getCurrentSteps = function(interval) {
     var step = interval.step, begin = interval.begin, end = interval.end;
     var stepsLength = Math.floor((end - begin) / step);
-    for (var i2 = 0; i2 <= stepsLength; i2++) {
-      var stepVal = plus(i2 * step, begin);
+    for (var i = 0; i <= stepsLength; i++) {
+      var stepVal = plus(i * step, begin);
       if (stepVal <= min || stepVal >= max)
         continue;
       var offset = formatPercent(getIntervalOffset(stepVal, intervalConfigs));
@@ -28616,16 +28616,16 @@ var __read$j = globalThis && globalThis.__read || function(o, n) {
   var m = typeof Symbol === "function" && o[Symbol.iterator];
   if (!m)
     return o;
-  var i2 = m.call(o), r, ar = [], e;
+  var i = m.call(o), r, ar = [], e;
   try {
-    while ((n === void 0 || n-- > 0) && !(r = i2.next()).done)
+    while ((n === void 0 || n-- > 0) && !(r = i.next()).done)
       ar.push(r.value);
   } catch (error2) {
     e = { error: error2 };
   } finally {
     try {
-      if (r && !r.done && (m = i2["return"]))
-        m.call(i2);
+      if (r && !r.done && (m = i["return"]))
+        m.call(i);
     } finally {
       if (e)
         throw e.error;
@@ -28700,16 +28700,16 @@ var __read$i = globalThis && globalThis.__read || function(o, n) {
   var m = typeof Symbol === "function" && o[Symbol.iterator];
   if (!m)
     return o;
-  var i2 = m.call(o), r, ar = [], e;
+  var i = m.call(o), r, ar = [], e;
   try {
-    while ((n === void 0 || n-- > 0) && !(r = i2.next()).done)
+    while ((n === void 0 || n-- > 0) && !(r = i.next()).done)
       ar.push(r.value);
   } catch (error2) {
     e = { error: error2 };
   } finally {
     try {
-      if (r && !r.done && (m = i2["return"]))
-        m.call(i2);
+      if (r && !r.done && (m = i["return"]))
+        m.call(i);
     } finally {
       if (e)
         throw e.error;
@@ -28722,9 +28722,9 @@ function getIntervals(nums) {
     return [];
   }
   var result = [];
-  for (var i2 = 1; i2 < nums.length; i2++) {
-    var begin = nums[i2 - 1];
-    var end = nums[i2];
+  for (var i = 1; i < nums.length; i++) {
+    var begin = nums[i - 1];
+    var end = nums[i];
     result.push([begin, end]);
   }
   return result;
@@ -28827,8 +28827,8 @@ function useInterval(props) {
 }
 var __assign$k = globalThis && globalThis.__assign || function() {
   __assign$k = Object.assign || function(t2) {
-    for (var s, i2 = 1, n = arguments.length; i2 < n; i2++) {
-      s = arguments[i2];
+    for (var s, i = 1, n = arguments.length; i < n; i++) {
+      s = arguments[i];
       for (var p in s)
         if (Object.prototype.hasOwnProperty.call(s, p))
           t2[p] = s[p];
@@ -28841,16 +28841,16 @@ var __read$h = globalThis && globalThis.__read || function(o, n) {
   var m = typeof Symbol === "function" && o[Symbol.iterator];
   if (!m)
     return o;
-  var i2 = m.call(o), r, ar = [], e;
+  var i = m.call(o), r, ar = [], e;
   try {
-    while ((n === void 0 || n-- > 0) && !(r = i2.next()).done)
+    while ((n === void 0 || n-- > 0) && !(r = i.next()).done)
       ar.push(r.value);
   } catch (error2) {
     e = { error: error2 };
   } finally {
     try {
-      if (r && !r.done && (m = i2["return"]))
-        m.call(i2);
+      if (r && !r.done && (m = i["return"]))
+        m.call(i);
     } finally {
       if (e)
         throw e.error;
@@ -28860,11 +28860,11 @@ var __read$h = globalThis && globalThis.__read || function(o, n) {
 };
 var __spreadArray$7 = globalThis && globalThis.__spreadArray || function(to, from, pack) {
   if (pack || arguments.length === 2)
-    for (var i2 = 0, l = from.length, ar; i2 < l; i2++) {
-      if (ar || !(i2 in from)) {
+    for (var i = 0, l = from.length, ar; i < l; i++) {
+      if (ar || !(i in from)) {
         if (!ar)
-          ar = Array.prototype.slice.call(from, 0, i2);
-        ar[i2] = from[i2];
+          ar = Array.prototype.slice.call(from, 0, i);
+        ar[i] = from[i];
       }
     }
   return to.concat(ar || Array.prototype.slice.call(from));
@@ -29086,8 +29086,8 @@ SliderComponent.displayName = "Slider";
 var Slider$1 = memo(SliderComponent);
 var __assign$j = globalThis && globalThis.__assign || function() {
   __assign$j = Object.assign || function(t2) {
-    for (var s, i2 = 1, n = arguments.length; i2 < n; i2++) {
-      s = arguments[i2];
+    for (var s, i = 1, n = arguments.length; i < n; i++) {
+      s = arguments[i];
       for (var p in s)
         if (Object.prototype.hasOwnProperty.call(s, p))
           t2[p] = s[p];
@@ -29102,9 +29102,9 @@ var __rest$7 = globalThis && globalThis.__rest || function(s, e) {
     if (Object.prototype.hasOwnProperty.call(s, p) && e.indexOf(p) < 0)
       t2[p] = s[p];
   if (s != null && typeof Object.getOwnPropertySymbols === "function")
-    for (var i2 = 0, p = Object.getOwnPropertySymbols(s); i2 < p.length; i2++) {
-      if (e.indexOf(p[i2]) < 0 && Object.prototype.propertyIsEnumerable.call(s, p[i2]))
-        t2[p[i2]] = s[p[i2]];
+    for (var i = 0, p = Object.getOwnPropertySymbols(s); i < p.length; i++) {
+      if (e.indexOf(p[i]) < 0 && Object.prototype.propertyIsEnumerable.call(s, p[i]))
+        t2[p[i]] = s[p[i]];
     }
   return t2;
 };
@@ -29171,8 +29171,8 @@ SpaceComponent.displayName = "Space";
 var Space$1 = SpaceComponent;
 var __assign$i = globalThis && globalThis.__assign || function() {
   __assign$i = Object.assign || function(t2) {
-    for (var s, i2 = 1, n = arguments.length; i2 < n; i2++) {
-      s = arguments[i2];
+    for (var s, i = 1, n = arguments.length; i < n; i++) {
+      s = arguments[i];
       for (var p in s)
         if (Object.prototype.hasOwnProperty.call(s, p))
           t2[p] = s[p];
@@ -29187,9 +29187,9 @@ var __rest$6 = globalThis && globalThis.__rest || function(s, e) {
     if (Object.prototype.hasOwnProperty.call(s, p) && e.indexOf(p) < 0)
       t2[p] = s[p];
   if (s != null && typeof Object.getOwnPropertySymbols === "function")
-    for (var i2 = 0, p = Object.getOwnPropertySymbols(s); i2 < p.length; i2++) {
-      if (e.indexOf(p[i2]) < 0 && Object.prototype.propertyIsEnumerable.call(s, p[i2]))
-        t2[p[i2]] = s[p[i2]];
+    for (var i = 0, p = Object.getOwnPropertySymbols(s); i < p.length; i++) {
+      if (e.indexOf(p[i]) < 0 && Object.prototype.propertyIsEnumerable.call(s, p[i]))
+        t2[p[i]] = s[p[i]];
     }
   return t2;
 };
@@ -29197,16 +29197,16 @@ var __read$g = globalThis && globalThis.__read || function(o, n) {
   var m = typeof Symbol === "function" && o[Symbol.iterator];
   if (!m)
     return o;
-  var i2 = m.call(o), r, ar = [], e;
+  var i = m.call(o), r, ar = [], e;
   try {
-    while ((n === void 0 || n-- > 0) && !(r = i2.next()).done)
+    while ((n === void 0 || n-- > 0) && !(r = i.next()).done)
       ar.push(r.value);
   } catch (error2) {
     e = { error: error2 };
   } finally {
     try {
-      if (r && !r.done && (m = i2["return"]))
-        m.call(i2);
+      if (r && !r.done && (m = i["return"]))
+        m.call(i);
     } finally {
       if (e)
         throw e.error;
@@ -29226,15 +29226,15 @@ function Switch(baseProps, ref) {
   var size = propSize || ctxSize;
   var _d = __read$g(useState(props.defaultChecked), 2), checked = _d[0], setChecked = _d[1];
   var mergedChecked = "checked" in props ? props.checked : checked;
-  var onHandleClick = function(event2) {
+  var onHandleClick = function(event) {
     if (loading) {
       return;
     }
-    props.onClick && props.onClick(event2);
+    props.onClick && props.onClick(event);
     if (!("checked" in props)) {
       setChecked(!mergedChecked);
     }
-    onChange && onChange(!mergedChecked, event2);
+    onChange && onChange(!mergedChecked, event);
   };
   var classNames = cs$1(prefixCls2, size === "small" ? prefixCls2 + "-" + size : void 0, (_a = {}, _a[prefixCls2 + "-type-" + type] = type, _a[prefixCls2 + "-checked"] = mergedChecked, _a[prefixCls2 + "-loading"] = loading, _a), className);
   var checkedElement = checkedText;
@@ -29263,8 +29263,8 @@ SwitchComponent.displayName = "Switch";
 var Switch$1 = SwitchComponent;
 var __assign$h = globalThis && globalThis.__assign || function() {
   __assign$h = Object.assign || function(t2) {
-    for (var s, i2 = 1, n = arguments.length; i2 < n; i2++) {
-      s = arguments[i2];
+    for (var s, i = 1, n = arguments.length; i < n; i++) {
+      s = arguments[i];
       for (var p in s)
         if (Object.prototype.hasOwnProperty.call(s, p))
           t2[p] = s[p];
@@ -29279,9 +29279,9 @@ var __rest$5 = globalThis && globalThis.__rest || function(s, e) {
     if (Object.prototype.hasOwnProperty.call(s, p) && e.indexOf(p) < 0)
       t2[p] = s[p];
   if (s != null && typeof Object.getOwnPropertySymbols === "function")
-    for (var i2 = 0, p = Object.getOwnPropertySymbols(s); i2 < p.length; i2++) {
-      if (e.indexOf(p[i2]) < 0 && Object.prototype.propertyIsEnumerable.call(s, p[i2]))
-        t2[p[i2]] = s[p[i2]];
+    for (var i = 0, p = Object.getOwnPropertySymbols(s); i < p.length; i++) {
+      if (e.indexOf(p[i]) < 0 && Object.prototype.propertyIsEnumerable.call(s, p[i]))
+        t2[p[i]] = s[p[i]];
     }
   return t2;
 };
@@ -29432,8 +29432,8 @@ var getKeyDownEvent = function(_a) {
 };
 var __assign$g = globalThis && globalThis.__assign || function() {
   __assign$g = Object.assign || function(t2) {
-    for (var s, i2 = 1, n = arguments.length; i2 < n; i2++) {
-      s = arguments[i2];
+    for (var s, i = 1, n = arguments.length; i < n; i++) {
+      s = arguments[i];
       for (var p in s)
         if (Object.prototype.hasOwnProperty.call(s, p))
           t2[p] = s[p];
@@ -29459,10 +29459,10 @@ var TabHeaderTitle = function(_a, ref) {
       return;
     onClickTab(e);
   };
-  return render(React__default.createElement("div", { ref, key: tabKey, className: cs$1(prefixCls2 + "-header-title", (_b = {}, _b[prefixCls2 + "-header-title-active"] = isActive, _b[prefixCls2 + "-header-title-editable"] = editable, _b[prefixCls2 + "-header-title-disabled"] = disabled, _b)), role: "tab", "aria-selected": isActive, tabIndex: disabled ? -1 : 0, "aria-disabled": disabled || void 0, id: getIdPrefix(index2).tab, "aria-controls": getIdPrefix(index2).tabpane, onClick: handleTabClick, onKeyDown: function(event2) {
-    var keyCode = event2.keyCode || event2.which;
+  return render(React__default.createElement("div", { ref, key: tabKey, className: cs$1(prefixCls2 + "-header-title", (_b = {}, _b[prefixCls2 + "-header-title-active"] = isActive, _b[prefixCls2 + "-header-title-editable"] = editable, _b[prefixCls2 + "-header-title-disabled"] = disabled, _b)), role: "tab", "aria-selected": isActive, tabIndex: disabled ? -1 : 0, "aria-disabled": disabled || void 0, id: getIdPrefix(index2).tab, "aria-controls": getIdPrefix(index2).tabpane, onClick: handleTabClick, onKeyDown: function(event) {
+    var keyCode = event.keyCode || event.which;
     if (keyCode === Enter.code) {
-      handleTabClick(event2);
+      handleTabClick(event);
     }
   } }, React__default.createElement("span", { className: prefixCls2 + "-header-title-text" }, title2), editable && React__default.createElement("span", __assign$g({ role: "button", "aria-label": "remove tab", "aria-disabled": disabled || void 0, tabIndex: disabled ? -1 : 0, className: prefixCls2 + "-close-icon" }, getKeyDownEvent({ onPressEnter: handleDeleteTab }), { onClick: handleDeleteTab }), deleteButton || React__default.createElement(IconHover, { prefix: prefixCls2 }, deleteIcon || React__default.createElement(IconClose$1, null)))), {
     key: tabKey,
@@ -29521,16 +29521,16 @@ var __read$f = globalThis && globalThis.__read || function(o, n) {
   var m = typeof Symbol === "function" && o[Symbol.iterator];
   if (!m)
     return o;
-  var i2 = m.call(o), r, ar = [], e;
+  var i = m.call(o), r, ar = [], e;
   try {
-    while ((n === void 0 || n-- > 0) && !(r = i2.next()).done)
+    while ((n === void 0 || n-- > 0) && !(r = i.next()).done)
       ar.push(r.value);
   } catch (error2) {
     e = { error: error2 };
   } finally {
     try {
-      if (r && !r.done && (m = i2["return"]))
-        m.call(i2);
+      if (r && !r.done && (m = i["return"]))
+        m.call(i);
     } finally {
       if (e)
         throw e.error;
@@ -29634,8 +29634,8 @@ function useHeaderScroll(props) {
 }
 var __assign$f = globalThis && globalThis.__assign || function() {
   __assign$f = Object.assign || function(t2) {
-    for (var s, i2 = 1, n = arguments.length; i2 < n; i2++) {
-      s = arguments[i2];
+    for (var s, i = 1, n = arguments.length; i < n; i++) {
+      s = arguments[i];
       for (var p in s)
         if (Object.prototype.hasOwnProperty.call(s, p))
           t2[p] = s[p];
@@ -29648,16 +29648,16 @@ var __read$e = globalThis && globalThis.__read || function(o, n) {
   var m = typeof Symbol === "function" && o[Symbol.iterator];
   if (!m)
     return o;
-  var i2 = m.call(o), r, ar = [], e;
+  var i = m.call(o), r, ar = [], e;
   try {
-    while ((n === void 0 || n-- > 0) && !(r = i2.next()).done)
+    while ((n === void 0 || n-- > 0) && !(r = i.next()).done)
       ar.push(r.value);
   } catch (error2) {
     e = { error: error2 };
   } finally {
     try {
-      if (r && !r.done && (m = i2["return"]))
-        m.call(i2);
+      if (r && !r.done && (m = i["return"]))
+        m.call(i);
     } finally {
       if (e)
         throw e.error;
@@ -29922,8 +29922,8 @@ function TabContent(props) {
 }
 var __assign$e = globalThis && globalThis.__assign || function() {
   __assign$e = Object.assign || function(t2) {
-    for (var s, i2 = 1, n = arguments.length; i2 < n; i2++) {
-      s = arguments[i2];
+    for (var s, i = 1, n = arguments.length; i < n; i++) {
+      s = arguments[i];
       for (var p in s)
         if (Object.prototype.hasOwnProperty.call(s, p))
           t2[p] = s[p];
@@ -29938,9 +29938,9 @@ var __rest$4 = globalThis && globalThis.__rest || function(s, e) {
     if (Object.prototype.hasOwnProperty.call(s, p) && e.indexOf(p) < 0)
       t2[p] = s[p];
   if (s != null && typeof Object.getOwnPropertySymbols === "function")
-    for (var i2 = 0, p = Object.getOwnPropertySymbols(s); i2 < p.length; i2++) {
-      if (e.indexOf(p[i2]) < 0 && Object.prototype.propertyIsEnumerable.call(s, p[i2]))
-        t2[p[i2]] = s[p[i2]];
+    for (var i = 0, p = Object.getOwnPropertySymbols(s); i < p.length; i++) {
+      if (e.indexOf(p[i]) < 0 && Object.prototype.propertyIsEnumerable.call(s, p[i]))
+        t2[p[i]] = s[p[i]];
     }
   return t2;
 };
@@ -29948,16 +29948,16 @@ var __read$d = globalThis && globalThis.__read || function(o, n) {
   var m = typeof Symbol === "function" && o[Symbol.iterator];
   if (!m)
     return o;
-  var i2 = m.call(o), r, ar = [], e;
+  var i = m.call(o), r, ar = [], e;
   try {
-    while ((n === void 0 || n-- > 0) && !(r = i2.next()).done)
+    while ((n === void 0 || n-- > 0) && !(r = i.next()).done)
       ar.push(r.value);
   } catch (error2) {
     e = { error: error2 };
   } finally {
     try {
-      if (r && !r.done && (m = i2["return"]))
-        m.call(i2);
+      if (r && !r.done && (m = i["return"]))
+        m.call(i);
     } finally {
       if (e)
         throw e.error;
@@ -30081,9 +30081,9 @@ function ownKeys$6(object, enumerableOnly) {
   return keys2;
 }
 function _objectSpread$6(target2) {
-  for (var i2 = 1; i2 < arguments.length; i2++) {
-    var source = arguments[i2] != null ? arguments[i2] : {};
-    if (i2 % 2) {
+  for (var i = 1; i < arguments.length; i++) {
+    var source = arguments[i] != null ? arguments[i] : {};
+    if (i % 2) {
       ownKeys$6(Object(source), true).forEach(function(key) {
         _defineProperty$1(target2, key, source[key]);
       });
@@ -30141,9 +30141,9 @@ function ownKeys$5(object, enumerableOnly) {
   return keys2;
 }
 function _objectSpread$5(target2) {
-  for (var i2 = 1; i2 < arguments.length; i2++) {
-    var source = arguments[i2] != null ? arguments[i2] : {};
-    if (i2 % 2) {
+  for (var i = 1; i < arguments.length; i++) {
+    var source = arguments[i] != null ? arguments[i] : {};
+    if (i % 2) {
       ownKeys$5(Object(source), true).forEach(function(key) {
         _defineProperty$1(target2, key, source[key]);
       });
@@ -30190,8 +30190,8 @@ var IconFile$1 = IconFile;
 var TreeContext = createContext({});
 var __assign$d = globalThis && globalThis.__assign || function() {
   __assign$d = Object.assign || function(t2) {
-    for (var s, i2 = 1, n = arguments.length; i2 < n; i2++) {
-      s = arguments[i2];
+    for (var s, i = 1, n = arguments.length; i < n; i++) {
+      s = arguments[i];
       for (var p in s)
         if (Object.prototype.hasOwnProperty.call(s, p))
           t2[p] = s[p];
@@ -30282,8 +30282,8 @@ var TreeAnimation = function(props) {
 var AnimationNode = TreeAnimation;
 var __assign$c = globalThis && globalThis.__assign || function() {
   __assign$c = Object.assign || function(t2) {
-    for (var s, i2 = 1, n = arguments.length; i2 < n; i2++) {
-      s = arguments[i2];
+    for (var s, i = 1, n = arguments.length; i < n; i++) {
+      s = arguments[i];
       for (var p in s)
         if (Object.prototype.hasOwnProperty.call(s, p))
           t2[p] = s[p];
@@ -30399,16 +30399,16 @@ var __read$c = globalThis && globalThis.__read || function(o, n) {
   var m = typeof Symbol === "function" && o[Symbol.iterator];
   if (!m)
     return o;
-  var i2 = m.call(o), r, ar = [], e;
+  var i = m.call(o), r, ar = [], e;
   try {
-    while ((n === void 0 || n-- > 0) && !(r = i2.next()).done)
+    while ((n === void 0 || n-- > 0) && !(r = i.next()).done)
       ar.push(r.value);
   } catch (error2) {
     e = { error: error2 };
   } finally {
     try {
-      if (r && !r.done && (m = i2["return"]))
-        m.call(i2);
+      if (r && !r.done && (m = i["return"]))
+        m.call(i);
     } finally {
       if (e)
         throw e.error;
@@ -30418,11 +30418,11 @@ var __read$c = globalThis && globalThis.__read || function(o, n) {
 };
 var __spreadArray$6 = globalThis && globalThis.__spreadArray || function(to, from, pack) {
   if (pack || arguments.length === 2)
-    for (var i2 = 0, l = from.length, ar; i2 < l; i2++) {
-      if (ar || !(i2 in from)) {
+    for (var i = 0, l = from.length, ar; i < l; i++) {
+      if (ar || !(i in from)) {
         if (!ar)
-          ar = Array.prototype.slice.call(from, 0, i2);
-        ar[i2] = from[i2];
+          ar = Array.prototype.slice.call(from, 0, i);
+        ar[i] = from[i];
       }
     }
   return to.concat(ar || Array.prototype.slice.call(from));
@@ -30519,9 +30519,9 @@ function TreeNode(props, ref) {
     }
     treeContext.onCheck && treeContext.onCheck(checked, _key, e);
   };
-  return React__default.createElement(React__default.Fragment, null, React__default.createElement("div", { style: props.style, className: classNames, ref, role: "treeitem", "aria-disabled": disabled, "aria-expanded": expanded }, React__default.createElement("span", { className: prefixCls2 + "-indent", "aria-hidden": true }, __spreadArray$6([], __read$c(Array(props._level)), false).map(function(_, i2) {
+  return React__default.createElement(React__default.Fragment, null, React__default.createElement("div", { style: props.style, className: classNames, ref, role: "treeitem", "aria-disabled": disabled, "aria-expanded": expanded }, React__default.createElement("span", { className: prefixCls2 + "-indent", "aria-hidden": true }, __spreadArray$6([], __read$c(Array(props._level)), false).map(function(_, i) {
     var _a2;
-    return React__default.createElement("span", { className: cs$1(prefixCls2 + "-indent-block", (_a2 = {}, _a2[prefixCls2 + "-indent-block-lineless"] = props._lineless && props._lineless[i2], _a2)), key: i2 });
+    return React__default.createElement("span", { className: cs$1(prefixCls2 + "-indent-block", (_a2 = {}, _a2[prefixCls2 + "-indent-block-lineless"] = props._lineless && props._lineless[i], _a2)), key: i });
   })), React__default.createElement("span", { className: cs$1(prefixCls2 + "-switcher", (_b = {}, _b[prefixCls2 + "-switcher-expanded"] = expanded, _b)) }, getPrefixIcon()), checkable ? React__default.createElement(Checkbox$1, { disabled: disableCheckbox || disabled, value: _key, indeterminate: props.indeterminated, checked: props.checked, onChange: handleCheck }) : null, React__default.createElement("span", { "aria-grabbed": state.isDragging, ref: nodeTitleRef, className: cs$1(prefixCls2 + "-title", (_c = {}, _c[prefixCls2 + "-title-draggable"] = draggable, _c[prefixCls2 + "-title-gap-top"] = state.isDragOver && state.isAllowDrop && state.dragPosition < 0, _c[prefixCls2 + "-title-gap-bottom"] = state.isDragOver && state.isAllowDrop && state.dragPosition > 0, _c[prefixCls2 + "-title-highlight"] = !state.isDragging && state.isDragOver && state.isAllowDrop && state.dragPosition === 0, _c[prefixCls2 + "-title-dragging"] = state.isDragging, _c[prefixCls2 + "-title-block"] = props.blockNode, _c)), onClick: function(e) {
     var onSelect = treeContext.onSelect, actionOnClick = treeContext.actionOnClick;
     if (!props.disabled) {
@@ -30578,8 +30578,8 @@ TreeNodeComponent.displayName = "TreeNode";
 var Node$1 = React__default.memo(TreeNodeComponent);
 var __assign$b = globalThis && globalThis.__assign || function() {
   __assign$b = Object.assign || function(t2) {
-    for (var s, i2 = 1, n = arguments.length; i2 < n; i2++) {
-      s = arguments[i2];
+    for (var s, i = 1, n = arguments.length; i < n; i++) {
+      s = arguments[i];
       for (var p in s)
         if (Object.prototype.hasOwnProperty.call(s, p))
           t2[p] = s[p];
@@ -30592,16 +30592,16 @@ var __read$b = globalThis && globalThis.__read || function(o, n) {
   var m = typeof Symbol === "function" && o[Symbol.iterator];
   if (!m)
     return o;
-  var i2 = m.call(o), r, ar = [], e;
+  var i = m.call(o), r, ar = [], e;
   try {
-    while ((n === void 0 || n-- > 0) && !(r = i2.next()).done)
+    while ((n === void 0 || n-- > 0) && !(r = i.next()).done)
       ar.push(r.value);
   } catch (error2) {
     e = { error: error2 };
   } finally {
     try {
-      if (r && !r.done && (m = i2["return"]))
-        m.call(i2);
+      if (r && !r.done && (m = i["return"]))
+        m.call(i);
     } finally {
       if (e)
         throw e.error;
@@ -30611,11 +30611,11 @@ var __read$b = globalThis && globalThis.__read || function(o, n) {
 };
 var __spreadArray$5 = globalThis && globalThis.__spreadArray || function(to, from, pack) {
   if (pack || arguments.length === 2)
-    for (var i2 = 0, l = from.length, ar; i2 < l; i2++) {
-      if (ar || !(i2 in from)) {
+    for (var i = 0, l = from.length, ar; i < l; i++) {
+      if (ar || !(i in from)) {
         if (!ar)
-          ar = Array.prototype.slice.call(from, 0, i2);
-        ar[i2] = from[i2];
+          ar = Array.prototype.slice.call(from, 0, i);
+        ar[i] = from[i];
       }
     }
   return to.concat(ar || Array.prototype.slice.call(from));
@@ -30702,8 +30702,8 @@ function NodeList(props, ref) {
 var NodeList$1 = forwardRef(NodeList);
 var __assign$a = globalThis && globalThis.__assign || function() {
   __assign$a = Object.assign || function(t2) {
-    for (var s, i2 = 1, n = arguments.length; i2 < n; i2++) {
-      s = arguments[i2];
+    for (var s, i = 1, n = arguments.length; i < n; i++) {
+      s = arguments[i];
       for (var p in s)
         if (Object.prototype.hasOwnProperty.call(s, p))
           t2[p] = s[p];
@@ -30716,16 +30716,16 @@ var __read$a = globalThis && globalThis.__read || function(o, n) {
   var m = typeof Symbol === "function" && o[Symbol.iterator];
   if (!m)
     return o;
-  var i2 = m.call(o), r, ar = [], e;
+  var i = m.call(o), r, ar = [], e;
   try {
-    while ((n === void 0 || n-- > 0) && !(r = i2.next()).done)
+    while ((n === void 0 || n-- > 0) && !(r = i.next()).done)
       ar.push(r.value);
   } catch (error2) {
     e = { error: error2 };
   } finally {
     try {
-      if (r && !r.done && (m = i2["return"]))
-        m.call(i2);
+      if (r && !r.done && (m = i["return"]))
+        m.call(i);
     } finally {
       if (e)
         throw e.error;
@@ -30735,11 +30735,11 @@ var __read$a = globalThis && globalThis.__read || function(o, n) {
 };
 var __spreadArray$4 = globalThis && globalThis.__spreadArray || function(to, from, pack) {
   if (pack || arguments.length === 2)
-    for (var i2 = 0, l = from.length, ar; i2 < l; i2++) {
-      if (ar || !(i2 in from)) {
+    for (var i = 0, l = from.length, ar; i < l; i++) {
+      if (ar || !(i in from)) {
         if (!ar)
-          ar = Array.prototype.slice.call(from, 0, i2);
-        ar[i2] = from[i2];
+          ar = Array.prototype.slice.call(from, 0, i);
+        ar[i] = from[i];
       }
     }
   return to.concat(ar || Array.prototype.slice.call(from));
@@ -30883,8 +30883,8 @@ var __extends = globalThis && globalThis.__extends || function() {
 }();
 var __assign$9 = globalThis && globalThis.__assign || function() {
   __assign$9 = Object.assign || function(t2) {
-    for (var s, i2 = 1, n = arguments.length; i2 < n; i2++) {
-      s = arguments[i2];
+    for (var s, i = 1, n = arguments.length; i < n; i++) {
+      s = arguments[i];
       for (var p in s)
         if (Object.prototype.hasOwnProperty.call(s, p))
           t2[p] = s[p];
@@ -31002,9 +31002,9 @@ var __rest$3 = globalThis && globalThis.__rest || function(s, e) {
     if (Object.prototype.hasOwnProperty.call(s, p) && e.indexOf(p) < 0)
       t2[p] = s[p];
   if (s != null && typeof Object.getOwnPropertySymbols === "function")
-    for (var i2 = 0, p = Object.getOwnPropertySymbols(s); i2 < p.length; i2++) {
-      if (e.indexOf(p[i2]) < 0 && Object.prototype.propertyIsEnumerable.call(s, p[i2]))
-        t2[p[i2]] = s[p[i2]];
+    for (var i = 0, p = Object.getOwnPropertySymbols(s); i < p.length; i++) {
+      if (e.indexOf(p[i]) < 0 && Object.prototype.propertyIsEnumerable.call(s, p[i]))
+        t2[p[i]] = s[p[i]];
     }
   return t2;
 };
@@ -31012,16 +31012,16 @@ var __read$9 = globalThis && globalThis.__read || function(o, n) {
   var m = typeof Symbol === "function" && o[Symbol.iterator];
   if (!m)
     return o;
-  var i2 = m.call(o), r, ar = [], e;
+  var i = m.call(o), r, ar = [], e;
   try {
-    while ((n === void 0 || n-- > 0) && !(r = i2.next()).done)
+    while ((n === void 0 || n-- > 0) && !(r = i.next()).done)
       ar.push(r.value);
   } catch (error2) {
     e = { error: error2 };
   } finally {
     try {
-      if (r && !r.done && (m = i2["return"]))
-        m.call(i2);
+      if (r && !r.done && (m = i["return"]))
+        m.call(i);
     } finally {
       if (e)
         throw e.error;
@@ -31031,11 +31031,11 @@ var __read$9 = globalThis && globalThis.__read || function(o, n) {
 };
 var __spreadArray$3 = globalThis && globalThis.__spreadArray || function(to, from, pack) {
   if (pack || arguments.length === 2)
-    for (var i2 = 0, l = from.length, ar; i2 < l; i2++) {
-      if (ar || !(i2 in from)) {
+    for (var i = 0, l = from.length, ar; i < l; i++) {
+      if (ar || !(i in from)) {
         if (!ar)
-          ar = Array.prototype.slice.call(from, 0, i2);
-        ar[i2] = from[i2];
+          ar = Array.prototype.slice.call(from, 0, i);
+        ar[i] = from[i];
       }
     }
   return to.concat(ar || Array.prototype.slice.call(from));
@@ -31652,8 +31652,8 @@ var normalizeValueToArray = function(val) {
 };
 var __assign$8 = globalThis && globalThis.__assign || function() {
   __assign$8 = Object.assign || function(t2) {
-    for (var s, i2 = 1, n = arguments.length; i2 < n; i2++) {
-      s = arguments[i2];
+    for (var s, i = 1, n = arguments.length; i < n; i++) {
+      s = arguments[i];
       for (var p in s)
         if (Object.prototype.hasOwnProperty.call(s, p))
           t2[p] = s[p];
@@ -31666,16 +31666,16 @@ var __read$8 = globalThis && globalThis.__read || function(o, n) {
   var m = typeof Symbol === "function" && o[Symbol.iterator];
   if (!m)
     return o;
-  var i2 = m.call(o), r, ar = [], e;
+  var i = m.call(o), r, ar = [], e;
   try {
-    while ((n === void 0 || n-- > 0) && !(r = i2.next()).done)
+    while ((n === void 0 || n-- > 0) && !(r = i.next()).done)
       ar.push(r.value);
   } catch (error2) {
     e = { error: error2 };
   } finally {
     try {
-      if (r && !r.done && (m = i2["return"]))
-        m.call(i2);
+      if (r && !r.done && (m = i["return"]))
+        m.call(i);
     } finally {
       if (e)
         throw e.error;
@@ -31794,16 +31794,16 @@ var __read$7 = globalThis && globalThis.__read || function(o, n) {
   var m = typeof Symbol === "function" && o[Symbol.iterator];
   if (!m)
     return o;
-  var i2 = m.call(o), r, ar = [], e;
+  var i = m.call(o), r, ar = [], e;
   try {
-    while ((n === void 0 || n-- > 0) && !(r = i2.next()).done)
+    while ((n === void 0 || n-- > 0) && !(r = i.next()).done)
       ar.push(r.value);
   } catch (error2) {
     e = { error: error2 };
   } finally {
     try {
-      if (r && !r.done && (m = i2["return"]))
-        m.call(i2);
+      if (r && !r.done && (m = i["return"]))
+        m.call(i);
     } finally {
       if (e)
         throw e.error;
@@ -31826,8 +31826,8 @@ function useTreeData(props) {
 }
 var __assign$7 = globalThis && globalThis.__assign || function() {
   __assign$7 = Object.assign || function(t2) {
-    for (var s, i2 = 1, n = arguments.length; i2 < n; i2++) {
-      s = arguments[i2];
+    for (var s, i = 1, n = arguments.length; i < n; i++) {
+      s = arguments[i];
       for (var p in s)
         if (Object.prototype.hasOwnProperty.call(s, p))
           t2[p] = s[p];
@@ -31840,16 +31840,16 @@ var __read$6 = globalThis && globalThis.__read || function(o, n) {
   var m = typeof Symbol === "function" && o[Symbol.iterator];
   if (!m)
     return o;
-  var i2 = m.call(o), r, ar = [], e;
+  var i = m.call(o), r, ar = [], e;
   try {
-    while ((n === void 0 || n-- > 0) && !(r = i2.next()).done)
+    while ((n === void 0 || n-- > 0) && !(r = i.next()).done)
       ar.push(r.value);
   } catch (error2) {
     e = { error: error2 };
   } finally {
     try {
-      if (r && !r.done && (m = i2["return"]))
-        m.call(i2);
+      if (r && !r.done && (m = i["return"]))
+        m.call(i);
     } finally {
       if (e)
         throw e.error;
@@ -31859,11 +31859,11 @@ var __read$6 = globalThis && globalThis.__read || function(o, n) {
 };
 var __spreadArray$2 = globalThis && globalThis.__spreadArray || function(to, from, pack) {
   if (pack || arguments.length === 2)
-    for (var i2 = 0, l = from.length, ar; i2 < l; i2++) {
-      if (ar || !(i2 in from)) {
+    for (var i = 0, l = from.length, ar; i < l; i++) {
+      if (ar || !(i in from)) {
         if (!ar)
-          ar = Array.prototype.slice.call(from, 0, i2);
-        ar[i2] = from[i2];
+          ar = Array.prototype.slice.call(from, 0, i);
+        ar[i] = from[i];
       }
     }
   return to.concat(ar || Array.prototype.slice.call(from));
@@ -31909,8 +31909,8 @@ var useKeyCache = function(treeData, fieldNames) {
 var useKeyCache$1 = useKeyCache;
 var __assign$6 = globalThis && globalThis.__assign || function() {
   __assign$6 = Object.assign || function(t2) {
-    for (var s, i2 = 1, n = arguments.length; i2 < n; i2++) {
-      s = arguments[i2];
+    for (var s, i = 1, n = arguments.length; i < n; i++) {
+      s = arguments[i];
       for (var p in s)
         if (Object.prototype.hasOwnProperty.call(s, p))
           t2[p] = s[p];
@@ -31923,16 +31923,16 @@ var __read$5 = globalThis && globalThis.__read || function(o, n) {
   var m = typeof Symbol === "function" && o[Symbol.iterator];
   if (!m)
     return o;
-  var i2 = m.call(o), r, ar = [], e;
+  var i = m.call(o), r, ar = [], e;
   try {
-    while ((n === void 0 || n-- > 0) && !(r = i2.next()).done)
+    while ((n === void 0 || n-- > 0) && !(r = i.next()).done)
       ar.push(r.value);
   } catch (error2) {
     e = { error: error2 };
   } finally {
     try {
-      if (r && !r.done && (m = i2["return"]))
-        m.call(i2);
+      if (r && !r.done && (m = i["return"]))
+        m.call(i);
     } finally {
       if (e)
         throw e.error;
@@ -31942,11 +31942,11 @@ var __read$5 = globalThis && globalThis.__read || function(o, n) {
 };
 var __spreadArray$1 = globalThis && globalThis.__spreadArray || function(to, from, pack) {
   if (pack || arguments.length === 2)
-    for (var i2 = 0, l = from.length, ar; i2 < l; i2++) {
-      if (ar || !(i2 in from)) {
+    for (var i = 0, l = from.length, ar; i < l; i++) {
+      if (ar || !(i in from)) {
         if (!ar)
-          ar = Array.prototype.slice.call(from, 0, i2);
-        ar[i2] = from[i2];
+          ar = Array.prototype.slice.call(from, 0, i);
+        ar[i] = from[i];
       }
     }
   return to.concat(ar || Array.prototype.slice.call(from));
@@ -32062,8 +32062,8 @@ function TreeList(props, ref) {
 var TreeList$1 = forwardRef(TreeList);
 var __assign$5 = globalThis && globalThis.__assign || function() {
   __assign$5 = Object.assign || function(t2) {
-    for (var s, i2 = 1, n = arguments.length; i2 < n; i2++) {
-      s = arguments[i2];
+    for (var s, i = 1, n = arguments.length; i < n; i++) {
+      s = arguments[i];
       for (var p in s)
         if (Object.prototype.hasOwnProperty.call(s, p))
           t2[p] = s[p];
@@ -32179,16 +32179,16 @@ var __read$4 = globalThis && globalThis.__read || function(o, n) {
   var m = typeof Symbol === "function" && o[Symbol.iterator];
   if (!m)
     return o;
-  var i2 = m.call(o), r, ar = [], e;
+  var i = m.call(o), r, ar = [], e;
   try {
-    while ((n === void 0 || n-- > 0) && !(r = i2.next()).done)
+    while ((n === void 0 || n-- > 0) && !(r = i.next()).done)
       ar.push(r.value);
   } catch (error2) {
     e = { error: error2 };
   } finally {
     try {
-      if (r && !r.done && (m = i2["return"]))
-        m.call(i2);
+      if (r && !r.done && (m = i["return"]))
+        m.call(i);
     } finally {
       if (e)
         throw e.error;
@@ -32198,11 +32198,11 @@ var __read$4 = globalThis && globalThis.__read || function(o, n) {
 };
 var __spreadArray = globalThis && globalThis.__spreadArray || function(to, from, pack) {
   if (pack || arguments.length === 2)
-    for (var i2 = 0, l = from.length, ar; i2 < l; i2++) {
-      if (ar || !(i2 in from)) {
+    for (var i = 0, l = from.length, ar; i < l; i++) {
+      if (ar || !(i in from)) {
         if (!ar)
-          ar = Array.prototype.slice.call(from, 0, i2);
-        ar[i2] = from[i2];
+          ar = Array.prototype.slice.call(from, 0, i);
+        ar[i] = from[i];
       }
     }
   return to.concat(ar || Array.prototype.slice.call(from));
@@ -32304,8 +32304,8 @@ var TreeSelect = function(baseProps, ref) {
       return;
     }
     if (!props.treeCheckable || props.treeCheckStrictly || !key2nodeProps[item2.value]) {
-      var newValue = value.filter(function(_, i2) {
-        return i2 !== index2;
+      var newValue = value.filter(function(_, i) {
+        return i !== index2;
       });
       triggerChange(newValue, {
         trigger: key2nodeProps[item2.value] || item2,
@@ -32591,9 +32591,9 @@ function ownKeys$4(object, enumerableOnly) {
   return keys2;
 }
 function _objectSpread$4(target2) {
-  for (var i2 = 1; i2 < arguments.length; i2++) {
-    var source = arguments[i2] != null ? arguments[i2] : {};
-    if (i2 % 2) {
+  for (var i = 1; i < arguments.length; i++) {
+    var source = arguments[i] != null ? arguments[i] : {};
+    if (i % 2) {
       ownKeys$4(Object(source), true).forEach(function(key) {
         _defineProperty$1(target2, key, source[key]);
       });
@@ -32651,9 +32651,9 @@ function ownKeys$3(object, enumerableOnly) {
   return keys2;
 }
 function _objectSpread$3(target2) {
-  for (var i2 = 1; i2 < arguments.length; i2++) {
-    var source = arguments[i2] != null ? arguments[i2] : {};
-    if (i2 % 2) {
+  for (var i = 1; i < arguments.length; i++) {
+    var source = arguments[i] != null ? arguments[i] : {};
+    if (i % 2) {
       ownKeys$3(Object(source), true).forEach(function(key) {
         _defineProperty$1(target2, key, source[key]);
       });
@@ -32717,16 +32717,16 @@ var __read$3 = globalThis && globalThis.__read || function(o, n) {
   var m = typeof Symbol === "function" && o[Symbol.iterator];
   if (!m)
     return o;
-  var i2 = m.call(o), r, ar = [], e;
+  var i = m.call(o), r, ar = [], e;
   try {
-    while ((n === void 0 || n-- > 0) && !(r = i2.next()).done)
+    while ((n === void 0 || n-- > 0) && !(r = i.next()).done)
       ar.push(r.value);
   } catch (error2) {
     e = { error: error2 };
   } finally {
     try {
-      if (r && !r.done && (m = i2["return"]))
-        m.call(i2);
+      if (r && !r.done && (m = i["return"]))
+        m.call(i);
     } finally {
       if (e)
         throw e.error;
@@ -32796,8 +32796,8 @@ function EditContent(props) {
 }
 var __assign$4 = globalThis && globalThis.__assign || function() {
   __assign$4 = Object.assign || function(t2) {
-    for (var s, i2 = 1, n = arguments.length; i2 < n; i2++) {
-      s = arguments[i2];
+    for (var s, i = 1, n = arguments.length; i < n; i++) {
+      s = arguments[i];
       for (var p in s)
         if (Object.prototype.hasOwnProperty.call(s, p))
           t2[p] = s[p];
@@ -32810,16 +32810,16 @@ var __read$2 = globalThis && globalThis.__read || function(o, n) {
   var m = typeof Symbol === "function" && o[Symbol.iterator];
   if (!m)
     return o;
-  var i2 = m.call(o), r, ar = [], e;
+  var i = m.call(o), r, ar = [], e;
   try {
-    while ((n === void 0 || n-- > 0) && !(r = i2.next()).done)
+    while ((n === void 0 || n-- > 0) && !(r = i.next()).done)
       ar.push(r.value);
   } catch (error2) {
     e = { error: error2 };
   } finally {
     try {
-      if (r && !r.done && (m = i2["return"]))
-        m.call(i2);
+      if (r && !r.done && (m = i["return"]))
+        m.call(i);
     } finally {
       if (e)
         throw e.error;
@@ -32994,16 +32994,16 @@ var __read$1 = globalThis && globalThis.__read || function(o, n) {
   var m = typeof Symbol === "function" && o[Symbol.iterator];
   if (!m)
     return o;
-  var i2 = m.call(o), r, ar = [], e;
+  var i = m.call(o), r, ar = [], e;
   try {
-    while ((n === void 0 || n-- > 0) && !(r = i2.next()).done)
+    while ((n === void 0 || n-- > 0) && !(r = i.next()).done)
       ar.push(r.value);
   } catch (error2) {
     e = { error: error2 };
   } finally {
     try {
-      if (r && !r.done && (m = i2["return"]))
-        m.call(i2);
+      if (r && !r.done && (m = i["return"]))
+        m.call(i);
     } finally {
       if (e)
         throw e.error;
@@ -33063,8 +33063,8 @@ function useCssEllipsis(props) {
 }
 var __assign$3 = globalThis && globalThis.__assign || function() {
   __assign$3 = Object.assign || function(t2) {
-    for (var s, i2 = 1, n = arguments.length; i2 < n; i2++) {
-      s = arguments[i2];
+    for (var s, i = 1, n = arguments.length; i < n; i++) {
+      s = arguments[i];
       for (var p in s)
         if (Object.prototype.hasOwnProperty.call(s, p))
           t2[p] = s[p];
@@ -33079,9 +33079,9 @@ var __rest$2 = globalThis && globalThis.__rest || function(s, e) {
     if (Object.prototype.hasOwnProperty.call(s, p) && e.indexOf(p) < 0)
       t2[p] = s[p];
   if (s != null && typeof Object.getOwnPropertySymbols === "function")
-    for (var i2 = 0, p = Object.getOwnPropertySymbols(s); i2 < p.length; i2++) {
-      if (e.indexOf(p[i2]) < 0 && Object.prototype.propertyIsEnumerable.call(s, p[i2]))
-        t2[p[i2]] = s[p[i2]];
+    for (var i = 0, p = Object.getOwnPropertySymbols(s); i < p.length; i++) {
+      if (e.indexOf(p[i]) < 0 && Object.prototype.propertyIsEnumerable.call(s, p[i]))
+        t2[p[i]] = s[p[i]];
     }
   return t2;
 };
@@ -33089,16 +33089,16 @@ var __read = globalThis && globalThis.__read || function(o, n) {
   var m = typeof Symbol === "function" && o[Symbol.iterator];
   if (!m)
     return o;
-  var i2 = m.call(o), r, ar = [], e;
+  var i = m.call(o), r, ar = [], e;
   try {
-    while ((n === void 0 || n-- > 0) && !(r = i2.next()).done)
+    while ((n === void 0 || n-- > 0) && !(r = i.next()).done)
       ar.push(r.value);
   } catch (error2) {
     e = { error: error2 };
   } finally {
     try {
-      if (r && !r.done && (m = i2["return"]))
-        m.call(i2);
+      if (r && !r.done && (m = i["return"]))
+        m.call(i);
     } finally {
       if (e)
         throw e.error;
@@ -33107,7 +33107,7 @@ var __read = globalThis && globalThis.__read || function(o, n) {
   return ar;
 };
 function getClassNameAndComponentName(props, prefixCls2) {
-  var type = props.type, bold = props.bold, disabled = props.disabled, mark = props.mark, underline = props.underline, propDelete = props.delete, code2 = props.code;
+  var type = props.type, bold = props.bold, disabled = props.disabled, mark = props.mark, underline = props.underline, propDelete = props.delete, code = props.code;
   var component = [];
   var className = [];
   if (type) {
@@ -33125,7 +33125,7 @@ function getClassNameAndComponentName(props, prefixCls2) {
   if (propDelete) {
     component.push("del");
   }
-  if (code2) {
+  if (code) {
     component.push("code");
   }
   if (mark) {
@@ -33136,7 +33136,7 @@ function getClassNameAndComponentName(props, prefixCls2) {
     className
   };
 }
-function Base(props) {
+function Base2(props) {
   var componentType = props.componentType, style = props.style, className = props.className, children = props.children, editable = props.editable, ellipsis = props.ellipsis, heading = props.heading, blockquote = props.blockquote, rest = __rest$2(props, ["componentType", "style", "className", "children", "editable", "ellipsis", "heading", "blockquote"]);
   var configContext = useContext(ConfigContext);
   var getPrefixCls = configContext.getPrefixCls;
@@ -33240,8 +33240,8 @@ function Base(props) {
 }
 var __assign$2 = globalThis && globalThis.__assign || function() {
   __assign$2 = Object.assign || function(t2) {
-    for (var s, i2 = 1, n = arguments.length; i2 < n; i2++) {
-      s = arguments[i2];
+    for (var s, i = 1, n = arguments.length; i < n; i++) {
+      s = arguments[i];
       for (var p in s)
         if (Object.prototype.hasOwnProperty.call(s, p))
           t2[p] = s[p];
@@ -33256,21 +33256,21 @@ var __rest$1 = globalThis && globalThis.__rest || function(s, e) {
     if (Object.prototype.hasOwnProperty.call(s, p) && e.indexOf(p) < 0)
       t2[p] = s[p];
   if (s != null && typeof Object.getOwnPropertySymbols === "function")
-    for (var i2 = 0, p = Object.getOwnPropertySymbols(s); i2 < p.length; i2++) {
-      if (e.indexOf(p[i2]) < 0 && Object.prototype.propertyIsEnumerable.call(s, p[i2]))
-        t2[p[i2]] = s[p[i2]];
+    for (var i = 0, p = Object.getOwnPropertySymbols(s); i < p.length; i++) {
+      if (e.indexOf(p[i]) < 0 && Object.prototype.propertyIsEnumerable.call(s, p[i]))
+        t2[p[i]] = s[p[i]];
     }
   return t2;
 };
 function Title(props) {
   var _a = props.heading, heading = _a === void 0 ? 1 : _a, rest = __rest$1(props, ["heading"]);
-  return React__default.createElement(Base, __assign$2({ heading }, rest, { componentType: "Title" }));
+  return React__default.createElement(Base2, __assign$2({ heading }, rest, { componentType: "Title" }));
 }
 Title.displayName = "Title";
 var __assign$1 = globalThis && globalThis.__assign || function() {
   __assign$1 = Object.assign || function(t2) {
-    for (var s, i2 = 1, n = arguments.length; i2 < n; i2++) {
-      s = arguments[i2];
+    for (var s, i = 1, n = arguments.length; i < n; i++) {
+      s = arguments[i];
       for (var p in s)
         if (Object.prototype.hasOwnProperty.call(s, p))
           t2[p] = s[p];
@@ -33280,13 +33280,13 @@ var __assign$1 = globalThis && globalThis.__assign || function() {
   return __assign$1.apply(this, arguments);
 };
 function Text$1(props) {
-  return React__default.createElement(Base, __assign$1({}, props, { componentType: "Text" }));
+  return React__default.createElement(Base2, __assign$1({}, props, { componentType: "Text" }));
 }
 Text$1.displayName = "Text";
 var __assign = globalThis && globalThis.__assign || function() {
   __assign = Object.assign || function(t2) {
-    for (var s, i2 = 1, n = arguments.length; i2 < n; i2++) {
-      s = arguments[i2];
+    for (var s, i = 1, n = arguments.length; i < n; i++) {
+      s = arguments[i];
       for (var p in s)
         if (Object.prototype.hasOwnProperty.call(s, p))
           t2[p] = s[p];
@@ -33300,7 +33300,7 @@ function Paragraph(props) {
   var getPrefixCls = useContext(ConfigContext).getPrefixCls;
   var prefixCls2 = getPrefixCls("typography");
   var classNames = spacing === "close" ? cs$1(prefixCls2 + "-spacing-close", className) : className;
-  return React__default.createElement(Base, __assign({}, props, { componentType: "Paragraph", className: classNames }));
+  return React__default.createElement(Base2, __assign({}, props, { componentType: "Paragraph", className: classNames }));
 }
 Paragraph.displayName = "Paragraph";
 var Typography = OriginTypography;
@@ -33322,9 +33322,9 @@ function ownKeys$2(object, enumerableOnly) {
   return keys2;
 }
 function _objectSpread$2(target2) {
-  for (var i2 = 1; i2 < arguments.length; i2++) {
-    var source = arguments[i2] != null ? arguments[i2] : {};
-    if (i2 % 2) {
+  for (var i = 1; i < arguments.length; i++) {
+    var source = arguments[i] != null ? arguments[i] : {};
+    if (i % 2) {
       ownKeys$2(Object(source), true).forEach(function(key) {
         _defineProperty$1(target2, key, source[key]);
       });
@@ -33549,10 +33549,10 @@ if (getRandomValues) {
 } else {
   var rnds = new Array(16);
   rngBrowser.exports = function mathRNG() {
-    for (var i2 = 0, r; i2 < 16; i2++) {
-      if ((i2 & 3) === 0)
+    for (var i = 0, r; i < 16; i++) {
+      if ((i & 3) === 0)
         r = Math.random() * 4294967296;
-      rnds[i2] = r >>> ((i2 & 3) << 3) & 255;
+      rnds[i] = r >>> ((i & 3) << 3) & 255;
     }
     return rnds;
   };
@@ -33562,29 +33562,29 @@ for (var i = 0; i < 256; ++i) {
   byteToHex[i] = (i + 256).toString(16).substr(1);
 }
 function bytesToUuid$2(buf, offset) {
-  var i2 = offset || 0;
+  var i = offset || 0;
   var bth = byteToHex;
   return [
-    bth[buf[i2++]],
-    bth[buf[i2++]],
-    bth[buf[i2++]],
-    bth[buf[i2++]],
+    bth[buf[i++]],
+    bth[buf[i++]],
+    bth[buf[i++]],
+    bth[buf[i++]],
     "-",
-    bth[buf[i2++]],
-    bth[buf[i2++]],
+    bth[buf[i++]],
+    bth[buf[i++]],
     "-",
-    bth[buf[i2++]],
-    bth[buf[i2++]],
+    bth[buf[i++]],
+    bth[buf[i++]],
     "-",
-    bth[buf[i2++]],
-    bth[buf[i2++]],
+    bth[buf[i++]],
+    bth[buf[i++]],
     "-",
-    bth[buf[i2++]],
-    bth[buf[i2++]],
-    bth[buf[i2++]],
-    bth[buf[i2++]],
-    bth[buf[i2++]],
-    bth[buf[i2++]]
+    bth[buf[i++]],
+    bth[buf[i++]],
+    bth[buf[i++]],
+    bth[buf[i++]],
+    bth[buf[i++]],
+    bth[buf[i++]]
   ].join("");
 }
 var bytesToUuid_1 = bytesToUuid$2;
@@ -33595,7 +33595,7 @@ var _clockseq;
 var _lastMSecs = 0;
 var _lastNSecs = 0;
 function v1$1(options2, buf, offset) {
-  var i2 = buf && offset || 0;
+  var i = buf && offset || 0;
   var b = buf || [];
   options2 = options2 || {};
   var node = options2.node || _nodeId;
@@ -33633,19 +33633,19 @@ function v1$1(options2, buf, offset) {
   _clockseq = clockseq;
   msecs += 122192928e5;
   var tl = ((msecs & 268435455) * 1e4 + nsecs) % 4294967296;
-  b[i2++] = tl >>> 24 & 255;
-  b[i2++] = tl >>> 16 & 255;
-  b[i2++] = tl >>> 8 & 255;
-  b[i2++] = tl & 255;
+  b[i++] = tl >>> 24 & 255;
+  b[i++] = tl >>> 16 & 255;
+  b[i++] = tl >>> 8 & 255;
+  b[i++] = tl & 255;
   var tmh = msecs / 4294967296 * 1e4 & 268435455;
-  b[i2++] = tmh >>> 8 & 255;
-  b[i2++] = tmh & 255;
-  b[i2++] = tmh >>> 24 & 15 | 16;
-  b[i2++] = tmh >>> 16 & 255;
-  b[i2++] = clockseq >>> 8 | 128;
-  b[i2++] = clockseq & 255;
+  b[i++] = tmh >>> 8 & 255;
+  b[i++] = tmh & 255;
+  b[i++] = tmh >>> 24 & 15 | 16;
+  b[i++] = tmh >>> 16 & 255;
+  b[i++] = clockseq >>> 8 | 128;
+  b[i++] = clockseq & 255;
   for (var n = 0; n < 6; ++n) {
-    b[i2 + n] = node[n];
+    b[i + n] = node[n];
   }
   return buf ? buf : bytesToUuid$1(b);
 }
@@ -33653,21 +33653,21 @@ var v1_1 = v1$1;
 var rng = rngBrowser.exports;
 var bytesToUuid = bytesToUuid_1;
 function v4$1(options2, buf, offset) {
-  var i2 = buf && offset || 0;
+  var i = buf && offset || 0;
   if (typeof options2 == "string") {
     buf = options2 === "binary" ? new Array(16) : null;
     options2 = null;
   }
   options2 = options2 || {};
-  var rnds2 = options2.random || (options2.rng || rng)();
-  rnds2[6] = rnds2[6] & 15 | 64;
-  rnds2[8] = rnds2[8] & 63 | 128;
+  var rnds = options2.random || (options2.rng || rng)();
+  rnds[6] = rnds[6] & 15 | 64;
+  rnds[8] = rnds[8] & 63 | 128;
   if (buf) {
     for (var ii = 0; ii < 16; ++ii) {
-      buf[i2 + ii] = rnds2[ii];
+      buf[i + ii] = rnds[ii];
     }
   }
-  return buf || bytesToUuid(rnds2);
+  return buf || bytesToUuid(rnds);
 }
 var v4_1 = v4$1;
 var v1 = v1_1;
@@ -33690,9 +33690,9 @@ function ownKeys$1(object, enumerableOnly) {
   return keys2;
 }
 function _objectSpread$1(target2) {
-  for (var i2 = 1; i2 < arguments.length; i2++) {
-    var source = arguments[i2] != null ? arguments[i2] : {};
-    if (i2 % 2) {
+  for (var i = 1; i < arguments.length; i++) {
+    var source = arguments[i] != null ? arguments[i] : {};
+    if (i % 2) {
       ownKeys$1(Object(source), true).forEach(function(key) {
         _defineProperty$1(target2, key, source[key]);
       });
@@ -33752,9 +33752,9 @@ function ownKeys(object, enumerableOnly) {
   return keys2;
 }
 function _objectSpread(target2) {
-  for (var i2 = 1; i2 < arguments.length; i2++) {
-    var source = arguments[i2] != null ? arguments[i2] : {};
-    if (i2 % 2) {
+  for (var i = 1; i < arguments.length; i++) {
+    var source = arguments[i] != null ? arguments[i] : {};
+    if (i % 2) {
       ownKeys(Object(source), true).forEach(function(key) {
         _defineProperty$1(target2, key, source[key]);
       });
@@ -33959,13 +33959,13 @@ class Uploader {
       el.parentNode && el.parentNode.removeChild(el);
     });
   }
-  on(event2, fn) {
-    const handler = this.handler[event2];
+  on(event, fn) {
+    const handler = this.handler[event];
     handler.push(fn);
   }
-  off(event2, fn) {
-    const handles = this.handler[event2];
-    this.handler[event2] = handles.filter((item2) => item2 !== fn);
+  off(event, fn) {
+    const handles = this.handler[event];
+    this.handler[event] = handles.filter((item2) => item2 !== fn);
   }
 }
 function classnames$1(...rest) {
@@ -33981,7 +33981,7 @@ function previewLoadImage(url) {
   });
 }
 function ImageUploader(props) {
-  const { mergeTags: mergeTags2 } = useEditorProps();
+  const { mergeTags } = useEditorProps();
   const [isUploading, setIsUploading] = useState(false);
   const [preview, setPreview] = useState(false);
   const uploadHandlerRef = useRef(props.uploadHandler);
@@ -34013,8 +34013,8 @@ function ImageUploader(props) {
     if (!uploadHandlerRef.current)
       return;
     const clipboardData = e.clipboardData;
-    for (let i2 = 0; i2 < clipboardData.items.length; i2++) {
-      const item2 = clipboardData.items[i2];
+    for (let i = 0; i < clipboardData.items.length; i++) {
+      const item2 = clipboardData.items[i];
       if (item2.kind == "file") {
         const blob = item2.getAsFile();
         if (!blob || blob.size === 0) {
@@ -34080,7 +34080,7 @@ function ImageUploader(props) {
     className: styles$8["container"]
   }, content, props.showInputField && /* @__PURE__ */ React__default.createElement(Grid.Row, {
     style: { width: "100%" }
-  }, mergeTags2 && /* @__PURE__ */ React__default.createElement(Popover$1, {
+  }, mergeTags && /* @__PURE__ */ React__default.createElement(Popover$1, {
     trigger: "click",
     content: /* @__PURE__ */ React__default.createElement(MergeTags$1, {
       value: props.value,
@@ -34162,8 +34162,8 @@ const defaultImagesMap$1 = {
   AttributePanel_03: "https://easy-email-m-ryan.vercel.app/images/Fi_vI4vyLhTM-Tp6ivq4dR_ieGHk.png"
 };
 ImageManager.add(defaultImagesMap$1);
-function getImg$1(name2) {
-  return ImageManager.get(name2);
+function getImg$1(name) {
+  return ImageManager.get(name);
 }
 var noop = function() {
 };
@@ -34441,20 +34441,20 @@ var colorName = {
   "yellowgreen": [154, 205, 50]
 };
 var simpleSwizzle = { exports: {} };
-var isArrayish$1 = function isArrayish2(obj) {
+var isArrayish$1 = function isArrayish(obj) {
   if (!obj || typeof obj === "string") {
     return false;
   }
   return obj instanceof Array || Array.isArray(obj) || obj.length >= 0 && (obj.splice instanceof Function || Object.getOwnPropertyDescriptor(obj, obj.length - 1) && obj.constructor.name !== "String");
 };
-var isArrayish = isArrayish$1;
+var isArrayish2 = isArrayish$1;
 var concat = Array.prototype.concat;
 var slice = Array.prototype.slice;
-var swizzle$1 = simpleSwizzle.exports = function swizzle2(args) {
+var swizzle$1 = simpleSwizzle.exports = function swizzle(args) {
   var results = [];
-  for (var i2 = 0, len = args.length; i2 < len; i2++) {
-    var arg = args[i2];
-    if (isArrayish(arg)) {
+  for (var i = 0, len = args.length; i < len; i++) {
+    var arg = args[i];
+    if (isArrayish2(arg)) {
       results = concat.call(results, slice.call(arg));
     } else {
       results.push(arg);
@@ -34468,7 +34468,7 @@ swizzle$1.wrap = function(fn) {
   };
 };
 var colorNames = colorName;
-var swizzle = simpleSwizzle.exports;
+var swizzle2 = simpleSwizzle.exports;
 var hasOwnProperty = Object.hasOwnProperty;
 var reverseNames = Object.create(null);
 for (var name in colorNames) {
@@ -34514,14 +34514,14 @@ cs.get.rgb = function(string) {
   var keyword = /^(\w+)$/;
   var rgb = [0, 0, 0, 1];
   var match;
-  var i2;
+  var i;
   var hexAlpha;
   if (match = string.match(hex)) {
     hexAlpha = match[2];
     match = match[1];
-    for (i2 = 0; i2 < 3; i2++) {
-      var i22 = i2 * 2;
-      rgb[i2] = parseInt(match.slice(i22, i22 + 2), 16);
+    for (i = 0; i < 3; i++) {
+      var i2 = i * 2;
+      rgb[i] = parseInt(match.slice(i2, i2 + 2), 16);
     }
     if (hexAlpha) {
       rgb[3] = parseInt(hexAlpha, 16) / 255;
@@ -34529,15 +34529,15 @@ cs.get.rgb = function(string) {
   } else if (match = string.match(abbr)) {
     match = match[1];
     hexAlpha = match[3];
-    for (i2 = 0; i2 < 3; i2++) {
-      rgb[i2] = parseInt(match[i2] + match[i2], 16);
+    for (i = 0; i < 3; i++) {
+      rgb[i] = parseInt(match[i] + match[i], 16);
     }
     if (hexAlpha) {
       rgb[3] = parseInt(hexAlpha + hexAlpha, 16) / 255;
     }
   } else if (match = string.match(rgba)) {
-    for (i2 = 0; i2 < 3; i2++) {
-      rgb[i2] = parseInt(match[i2 + 1], 0);
+    for (i = 0; i < 3; i++) {
+      rgb[i] = parseInt(match[i + 1], 0);
     }
     if (match[4]) {
       if (match[5]) {
@@ -34547,8 +34547,8 @@ cs.get.rgb = function(string) {
       }
     }
   } else if (match = string.match(per)) {
-    for (i2 = 0; i2 < 3; i2++) {
-      rgb[i2] = Math.round(parseFloat(match[i2 + 1]) * 2.55);
+    for (i = 0; i < 3; i++) {
+      rgb[i] = Math.round(parseFloat(match[i + 1]) * 2.55);
     }
     if (match[4]) {
       if (match[5]) {
@@ -34570,8 +34570,8 @@ cs.get.rgb = function(string) {
   } else {
     return null;
   }
-  for (i2 = 0; i2 < 3; i2++) {
-    rgb[i2] = clamp(rgb[i2], 0, 255);
+  for (i = 0; i < 3; i++) {
+    rgb[i] = clamp(rgb[i], 0, 255);
   }
   rgb[3] = clamp(rgb[3], 0, 1);
   return rgb;
@@ -34609,26 +34609,26 @@ cs.get.hwb = function(string) {
   return null;
 };
 cs.to.hex = function() {
-  var rgba = swizzle(arguments);
+  var rgba = swizzle2(arguments);
   return "#" + hexDouble(rgba[0]) + hexDouble(rgba[1]) + hexDouble(rgba[2]) + (rgba[3] < 1 ? hexDouble(Math.round(rgba[3] * 255)) : "");
 };
 cs.to.rgb = function() {
-  var rgba = swizzle(arguments);
+  var rgba = swizzle2(arguments);
   return rgba.length < 4 || rgba[3] === 1 ? "rgb(" + Math.round(rgba[0]) + ", " + Math.round(rgba[1]) + ", " + Math.round(rgba[2]) + ")" : "rgba(" + Math.round(rgba[0]) + ", " + Math.round(rgba[1]) + ", " + Math.round(rgba[2]) + ", " + rgba[3] + ")";
 };
 cs.to.rgb.percent = function() {
-  var rgba = swizzle(arguments);
+  var rgba = swizzle2(arguments);
   var r = Math.round(rgba[0] / 255 * 100);
   var g = Math.round(rgba[1] / 255 * 100);
   var b = Math.round(rgba[2] / 255 * 100);
   return rgba.length < 4 || rgba[3] === 1 ? "rgb(" + r + "%, " + g + "%, " + b + "%)" : "rgba(" + r + "%, " + g + "%, " + b + "%, " + rgba[3] + ")";
 };
 cs.to.hsl = function() {
-  var hsla = swizzle(arguments);
+  var hsla = swizzle2(arguments);
   return hsla.length < 4 || hsla[3] === 1 ? "hsl(" + hsla[0] + ", " + hsla[1] + "%, " + hsla[2] + "%)" : "hsla(" + hsla[0] + ", " + hsla[1] + "%, " + hsla[2] + "%, " + hsla[3] + ")";
 };
 cs.to.hwb = function() {
-  var hwba = swizzle(arguments);
+  var hwba = swizzle2(arguments);
   var a = "";
   if (hwba.length >= 4 && hwba[3] !== 1) {
     a = ", " + hwba[3];
@@ -34845,8 +34845,8 @@ convert$2.hsl.rgb = function(hsl) {
   }
   const t1 = 2 * l - t2;
   const rgb = [0, 0, 0];
-  for (let i2 = 0; i2 < 3; i2++) {
-    t3 = h + 1 / 3 * -(i2 - 1);
+  for (let i = 0; i < 3; i++) {
+    t3 = h + 1 / 3 * -(i - 1);
     if (t3 < 0) {
       t3++;
     }
@@ -34862,7 +34862,7 @@ convert$2.hsl.rgb = function(hsl) {
     } else {
       val = t1;
     }
-    rgb[i2] = val * 255;
+    rgb[i] = val * 255;
   }
   return rgb;
 };
@@ -34929,17 +34929,17 @@ convert$2.hwb.rgb = function(hwb) {
     wh /= ratio;
     bl /= ratio;
   }
-  const i2 = Math.floor(6 * h);
+  const i = Math.floor(6 * h);
   const v = 1 - bl;
-  f = 6 * h - i2;
-  if ((i2 & 1) !== 0) {
+  f = 6 * h - i;
+  if ((i & 1) !== 0) {
     f = 1 - f;
   }
   const n = wh + f * (v - wh);
   let r;
   let g;
   let b;
-  switch (i2) {
+  switch (i) {
     default:
     case 6:
     case 0:
@@ -35314,8 +35314,8 @@ const conversions$1 = conversions$2;
 function buildGraph() {
   const graph = {};
   const models2 = Object.keys(conversions$1);
-  for (let len = models2.length, i2 = 0; i2 < len; i2++) {
-    graph[models2[i2]] = {
+  for (let len = models2.length, i = 0; i < len; i++) {
+    graph[models2[i]] = {
       distance: -1,
       parent: null
     };
@@ -35329,8 +35329,8 @@ function deriveBFS(fromModel) {
   while (queue.length) {
     const current = queue.pop();
     const adjacents = Object.keys(conversions$1[current]);
-    for (let len = adjacents.length, i2 = 0; i2 < len; i2++) {
-      const adjacent = adjacents[i2];
+    for (let len = adjacents.length, i = 0; i < len; i++) {
+      const adjacent = adjacents[i];
       const node = graph[adjacent];
       if (node.distance === -1) {
         node.distance = graph[current].distance + 1;
@@ -35362,8 +35362,8 @@ var route$1 = function(fromModel) {
   const graph = deriveBFS(fromModel);
   const conversion = {};
   const models2 = Object.keys(graph);
-  for (let len = models2.length, i2 = 0; i2 < len; i2++) {
-    const toModel = models2[i2];
+  for (let len = models2.length, i = 0; i < len; i++) {
+    const toModel = models2[i];
     const node = graph[toModel];
     if (node.parent === null) {
       continue;
@@ -35403,8 +35403,8 @@ function wrapRounded(fn) {
     }
     const result = fn(args);
     if (typeof result === "object") {
-      for (let len = result.length, i2 = 0; i2 < len; i2++) {
-        result[i2] = Math.round(result[i2]);
+      for (let len = result.length, i = 0; i < len; i++) {
+        result[i] = Math.round(result[i]);
       }
     }
     return result;
@@ -35449,7 +35449,7 @@ function Color$1(object, model) {
   if (model && !(model in convert)) {
     throw new Error("Unknown model: " + model);
   }
-  let i2;
+  let i;
   let channels;
   if (object == null) {
     this.model = "rgb";
@@ -35496,17 +35496,17 @@ function Color$1(object, model) {
     this.model = hashedModelKeys[hashedKeys];
     const { labels } = convert[this.model];
     const color2 = [];
-    for (i2 = 0; i2 < labels.length; i2++) {
-      color2.push(object[labels[i2]]);
+    for (i = 0; i < labels.length; i++) {
+      color2.push(object[labels[i]]);
     }
     this.color = zeroArray(color2);
   }
   if (limiters[this.model]) {
     channels = convert[this.model].channels;
-    for (i2 = 0; i2 < channels; i2++) {
-      const limit = limiters[this.model][i2];
+    for (i = 0; i < channels; i++) {
+      const limit = limiters[this.model][i];
       if (limit) {
-        this.color[i2] = limit(this.color[i2]);
+        this.color[i] = limit(this.color[i]);
       }
     }
   }
@@ -35540,8 +35540,8 @@ Color$1.prototype = {
     const result = {};
     const { channels } = convert[this.model];
     const { labels } = convert[this.model];
-    for (let i2 = 0; i2 < channels; i2++) {
-      result[labels[i2]] = this.color[i2];
+    for (let i = 0; i < channels; i++) {
+      result[labels[i]] = this.color[i];
     }
     if (this.valpha !== 1) {
       result.alpha = this.valpha;
@@ -35630,9 +35630,9 @@ Color$1.prototype = {
   luminosity() {
     const rgb = this.rgb().color;
     const lum = [];
-    for (const [i2, element] of rgb.entries()) {
+    for (const [i, element] of rgb.entries()) {
       const chan = element / 255;
-      lum[i2] = chan <= 0.04045 ? chan / 12.92 : __pow((chan + 0.055) / 1.055, 2.4);
+      lum[i] = chan <= 0.04045 ? chan / 12.92 : __pow((chan + 0.055) / 1.055, 2.4);
     }
     return 0.2126 * lum[0] + 0.7152 * lum[1] + 0.0722 * lum[2];
   },
@@ -35661,8 +35661,8 @@ Color$1.prototype = {
   },
   negate() {
     const rgb = this.rgb();
-    for (let i2 = 0; i2 < 3; i2++) {
-      rgb.color[i2] = 255 - rgb.color[i2];
+    for (let i = 0; i < 3; i++) {
+      rgb.color[i] = 255 - rgb.color[i];
     }
     return rgb;
   },
@@ -35791,9 +35791,9 @@ function assertArray(value) {
   return Array.isArray(value) ? value : [value];
 }
 function zeroArray(array, length2) {
-  for (let i2 = 0; i2 < length2; i2++) {
-    if (typeof array[i2] !== "number") {
-      array[i2] = 0;
+  for (let i = 0; i < length2; i++) {
+    if (typeof array[i] !== "number") {
+      array[i] = 0;
     }
   }
   return array;
@@ -35976,7 +35976,7 @@ const parse = (v) => v;
 function enhancer(Component2, changeAdapter) {
   return (props) => {
     const _a = props, {
-      name: name2,
+      name,
       onChangeAdapter,
       valueAdapter,
       inline,
@@ -36008,7 +36008,7 @@ function enhancer(Component2, changeAdapter) {
     ]);
     const {
       input: { value, onChange }
-    } = useField(name2, {
+    } = useField(name, {
       validate: validate3,
       parse: (v) => v
     });
@@ -36023,7 +36023,7 @@ function enhancer(Component2, changeAdapter) {
       return `enhancer-${primaryId++}`;
     }, []);
     return /* @__PURE__ */ React__default.createElement(Field, {
-      name: name2,
+      name,
       validate: validate3,
       parse
     }, ({ input: { onBlur: onBlur3 }, meta: { touched, error: error2 } }) => {
@@ -36036,7 +36036,7 @@ function enhancer(Component2, changeAdapter) {
       if (!wrapper2)
         return /* @__PURE__ */ React__default.createElement(Component2, __spreadProps(__spreadValues({}, rest), {
           id,
-          name: name2,
+          name,
           checked: valueAdapter ? valueAdapter(currentValue) : currentValue,
           value: valueAdapter ? valueAdapter(currentValue) : currentValue,
           onChange: onFieldChange
@@ -36093,7 +36093,7 @@ function enhancer(Component2, changeAdapter) {
         size
       }, rest), {
         id,
-        name: name2,
+        name,
         checked: valueAdapter ? valueAdapter(currentValue) : currentValue,
         value: valueAdapter ? valueAdapter(currentValue) : currentValue,
         onChange: onFieldChange
@@ -36111,7 +36111,7 @@ function Input(props) {
     onChange: propsOnChange,
     showMergeTags
   } = props;
-  const { mergeTags: mergeTags2 } = useEditorProps();
+  const { mergeTags } = useEditorProps();
   const inputRef = useRef(null);
   const [selectedMergeTag, setSelectedMergeTag] = useState("");
   const [popupVisible, setPopupVisible] = useState(false);
@@ -36160,7 +36160,7 @@ function Input(props) {
     onKeyDown,
     style: { flex: 1 },
     ref: inputRef
-  })), showMergeTags && mergeTags2 && /* @__PURE__ */ React__default.createElement(Popover$1, {
+  })), showMergeTags && mergeTags && /* @__PURE__ */ React__default.createElement(Popover$1, {
     trigger: "click",
     popupVisible,
     onVisibleChange,
@@ -36189,7 +36189,7 @@ function TextArea(props) {
     onChange: propsOnChange,
     showMergeTags
   } = props;
-  const { mergeTags: mergeTags2 } = useEditorProps();
+  const { mergeTags } = useEditorProps();
   const inputRef = useRef(null);
   const [selectedMergeTag, setSelectedMergeTag] = useState("");
   const [popupVisible, setPopupVisible] = useState(false);
@@ -36215,7 +36215,7 @@ function TextArea(props) {
     onChange: (value, e) => onChange(value),
     style: { flex: 1 },
     ref: inputRef
-  })), showMergeTags && mergeTags2 && /* @__PURE__ */ React__default.createElement(Popover$1, {
+  })), showMergeTags && mergeTags && /* @__PURE__ */ React__default.createElement(Popover$1, {
     trigger: "click",
     popupVisible,
     onVisibleChange,
@@ -36516,7 +36516,7 @@ function Link$1(props) {
 var ARRAY_ERROR = "FINAL_FORM/array-error";
 var fieldSubscriptionItems = ["active", "data", "dirty", "dirtySinceLastSubmit", "error", "initial", "invalid", "length", "modified", "modifiedSinceLastSubmit", "pristine", "submitError", "submitFailed", "submitSucceeded", "submitting", "touched", "valid", "value", "visited", "validating"];
 var version$1 = "4.20.4";
-function renderComponent(props, name2) {
+function renderComponent(props, name) {
   var render = props.render, children = props.children, component = props.component, rest = _objectWithoutPropertiesLoose(props, ["render", "children", "component"]);
   if (component) {
     return /* @__PURE__ */ createElement(component, _extends({}, rest, {
@@ -36530,7 +36530,7 @@ function renderComponent(props, name2) {
     }));
   }
   if (typeof children !== "function") {
-    throw new Error("Must specify either a render prop, a render function as children, or a component prop to " + name2);
+    throw new Error("Must specify either a render prop, a render function as children, or a component prop to " + name);
   }
   return children(rest);
 }
@@ -36550,7 +36550,7 @@ var all = fieldSubscriptionItems.reduce(function(result, key) {
   result[key] = true;
   return result;
 }, {});
-var useFieldArray = function useFieldArray2(name2, _temp) {
+var useFieldArray = function useFieldArray2(name, _temp) {
   var _ref2 = _temp === void 0 ? {} : _temp, _ref$subscription = _ref2.subscription, subscription = _ref$subscription === void 0 ? all : _ref$subscription, defaultValue = _ref2.defaultValue, initialValue = _ref2.initialValue, _ref$isEqual = _ref2.isEqual, isEqual2 = _ref$isEqual === void 0 ? defaultIsEqual : _ref$isEqual, validateProp = _ref2.validate;
   var form = useForm$1("useFieldArray");
   var formMutators = form.mutators;
@@ -36564,7 +36564,7 @@ var useFieldArray = function useFieldArray2(name2, _temp) {
         for (var _len = arguments.length, args = new Array(_len), _key = 0; _key < _len; _key++) {
           args[_key] = arguments[_key];
         }
-        return formMutators[key].apply(formMutators, [name2].concat(args));
+        return formMutators[key].apply(formMutators, [name].concat(args));
       };
       return result;
     }, {});
@@ -36583,7 +36583,7 @@ var useFieldArray = function useFieldArray2(name2, _temp) {
       }
     };
   });
-  var _useField = useField(name2, {
+  var _useField = useField(name, {
     subscription: _extends({}, subscription, {
       length: true
     }),
@@ -36597,21 +36597,21 @@ var useFieldArray = function useFieldArray2(name2, _temp) {
   }), _useField$meta = _useField.meta, length2 = _useField$meta.length, meta = _objectWithoutPropertiesLoose(_useField$meta, ["length"]), input = _useField.input, fieldState = _objectWithoutPropertiesLoose(_useField, ["meta", "input"]);
   var forEach = function forEach2(iterator) {
     var len = length2 || 0;
-    for (var i2 = 0; i2 < len; i2++) {
-      iterator(name2 + "[" + i2 + "]", i2);
+    for (var i = 0; i < len; i++) {
+      iterator(name + "[" + i + "]", i);
     }
   };
   var map = function map2(iterator) {
     var len = length2 || 0;
     var results = [];
-    for (var i2 = 0; i2 < len; i2++) {
-      results.push(iterator(name2 + "[" + i2 + "]", i2));
+    for (var i = 0; i < len; i++) {
+      results.push(iterator(name + "[" + i + "]", i));
     }
     return results;
   };
   return {
     fields: _extends({
-      name: name2,
+      name,
       forEach,
       length: length2 || 0,
       map
@@ -36628,8 +36628,8 @@ var versions = {
   "react-final-form-arrays": version
 };
 var FieldArray = function FieldArray2(_ref2) {
-  var name2 = _ref2.name, subscription = _ref2.subscription, defaultValue = _ref2.defaultValue, initialValue = _ref2.initialValue, isEqual2 = _ref2.isEqual, validate3 = _ref2.validate, rest = _objectWithoutPropertiesLoose(_ref2, ["name", "subscription", "defaultValue", "initialValue", "isEqual", "validate"]);
-  var _useFieldArray = useFieldArray(name2, {
+  var name = _ref2.name, subscription = _ref2.subscription, defaultValue = _ref2.defaultValue, initialValue = _ref2.initialValue, isEqual2 = _ref2.isEqual, validate3 = _ref2.validate, rest = _objectWithoutPropertiesLoose(_ref2, ["name", "subscription", "defaultValue", "initialValue", "isEqual", "validate"]);
+  var _useFieldArray = useFieldArray(name, {
     subscription,
     defaultValue,
     initialValue,
@@ -36641,7 +36641,7 @@ var FieldArray = function FieldArray2(_ref2) {
     meta: _extends({}, meta, {
       __versions: versions
     })
-  }, rest), "FieldArray(" + name2 + ")");
+  }, rest), "FieldArray(" + name + ")");
 };
 function Help(props) {
   return /* @__PURE__ */ React__default.createElement(Tooltip$1, __spreadProps(__spreadValues({}, __spreadProps(__spreadValues({}, props), { style: void 0 })), {
@@ -36653,11 +36653,11 @@ function Help(props) {
   })));
 }
 function AddFont() {
-  const { focusBlock: focusBlock2 } = useBlock();
-  const { focusIdx: focusIdx2 } = useFocusIdx();
-  const value = focusBlock2 == null ? void 0 : focusBlock2.data.value;
+  const { focusBlock } = useBlock();
+  const { focusIdx } = useFocusIdx();
+  const value = focusBlock == null ? void 0 : focusBlock.data.value;
   return /* @__PURE__ */ React__default.createElement(FieldArray, {
-    name: `${focusIdx2}.data.value.fonts`,
+    name: `${focusIdx}.data.value.fonts`,
     render: (arrayHelpers) => {
       var _a;
       return /* @__PURE__ */ React__default.createElement("div", null, /* @__PURE__ */ React__default.createElement(Stack$4, {
@@ -36685,12 +36685,12 @@ function AddFont() {
         }, /* @__PURE__ */ React__default.createElement(Stack$4.Item, {
           fill: true
         }, /* @__PURE__ */ React__default.createElement(TextField, {
-          name: `${focusIdx2}.data.value.fonts.${index2}.name`,
+          name: `${focusIdx}.data.value.fonts.${index2}.name`,
           label: "Name"
         })), /* @__PURE__ */ React__default.createElement(Stack$4.Item, {
           fill: true
         }, /* @__PURE__ */ React__default.createElement(TextField, {
-          name: `${focusIdx2}.data.value.fonts.${index2}.href`,
+          name: `${focusIdx}.data.value.fonts.${index2}.href`,
           label: "Href"
         })), /* @__PURE__ */ React__default.createElement(Stack$4, {
           vertical: true,
@@ -36704,15 +36704,15 @@ function AddFont() {
   });
 }
 const AttributesPanelWrapper = (props) => {
-  const { focusBlock: focusBlock2, setFocusBlock } = useBlock();
-  const block2 = focusBlock2 && BlockManager.getBlockByType(focusBlock2.type);
+  const { focusBlock, setFocusBlock } = useBlock();
+  const block = focusBlock && BlockManager.getBlockByType(focusBlock.type);
   useCallback((val) => {
-    if (!focusBlock2)
+    if (!focusBlock)
       return;
-    focusBlock2.data.hidden = val;
-    setFocusBlock(__spreadValues({}, focusBlock2));
-  }, [focusBlock2, setFocusBlock]);
-  if (!focusBlock2 || !block2)
+    focusBlock.data.hidden = val;
+    setFocusBlock(__spreadValues({}, focusBlock));
+  }, [focusBlock, setFocusBlock]);
+  if (!focusBlock || !block)
     return null;
   return /* @__PURE__ */ React__default.createElement("div", null, /* @__PURE__ */ React__default.createElement("div", {
     style: {
@@ -36731,30 +36731,30 @@ const AttributesPanelWrapper = (props) => {
   }, /* @__PURE__ */ React__default.createElement(Stack$4, {
     spacing: "extraTight",
     alignment: "center"
-  }, (Object.values(BasicType).includes(block2.type) || Object.values(AdvancedType).includes(block2.type)) && /* @__PURE__ */ React__default.createElement(EyeIcon, null), /* @__PURE__ */ React__default.createElement(TextStyle, {
+  }, (Object.values(BasicType).includes(block.type) || Object.values(AdvancedType).includes(block.type)) && /* @__PURE__ */ React__default.createElement(EyeIcon, null), /* @__PURE__ */ React__default.createElement(TextStyle, {
     variation: "strong",
     size: "large"
-  }, `${block2.name} `, " ", t("attributes"))), /* @__PURE__ */ React__default.createElement(Stack$4.Item, null, props.extra))))), /* @__PURE__ */ React__default.createElement("div", {
+  }, `${block.name} `, " ", t("attributes"))), /* @__PURE__ */ React__default.createElement(Stack$4.Item, null, props.extra))))), /* @__PURE__ */ React__default.createElement("div", {
     style: __spreadValues({ padding: "0px" }, props.style)
   }, props.children));
 };
 function EyeIcon() {
-  const { setFocusBlock, focusBlock: focusBlock2 } = useBlock();
+  const { setFocusBlock, focusBlock } = useBlock();
   const onToggleVisible = useCallback((e) => {
-    if (!focusBlock2)
+    if (!focusBlock)
       return null;
     e.stopPropagation();
-    setFocusBlock(__spreadProps(__spreadValues({}, focusBlock2), {
-      data: __spreadProps(__spreadValues({}, focusBlock2.data), {
-        hidden: !focusBlock2.data.hidden
+    setFocusBlock(__spreadProps(__spreadValues({}, focusBlock), {
+      data: __spreadProps(__spreadValues({}, focusBlock.data), {
+        hidden: !focusBlock.data.hidden
       })
     }));
-  }, [focusBlock2, setFocusBlock]);
-  if (!focusBlock2)
+  }, [focusBlock, setFocusBlock]);
+  if (!focusBlock)
     return null;
-  if (focusBlock2.type === BasicType.PAGE)
+  if (focusBlock.type === BasicType.PAGE)
     return null;
-  return focusBlock2.data.hidden ? /* @__PURE__ */ React__default.createElement(IconEyeInvisible$1, {
+  return focusBlock.data.hidden ? /* @__PURE__ */ React__default.createElement(IconEyeInvisible$1, {
     style: { cursor: "pointer", fontSize: 18 },
     onClick: onToggleVisible
   }) : /* @__PURE__ */ React__default.createElement(IconEye$1, {
@@ -36764,8 +36764,8 @@ function EyeIcon() {
 }
 function useFontFamily() {
   const { fontList: defaultFontList } = useEditorProps();
-  const { pageData: pageData2 } = useEditorContext();
-  const addFonts = pageData2.data.value.fonts;
+  const { pageData } = useEditorContext();
+  const addFonts = pageData.data.value.fonts;
   const fontList2 = useMemo(() => {
     const fonts = [];
     if (defaultFontList) {
@@ -36783,22 +36783,22 @@ function useFontFamily() {
     fontList: fontList2
   };
 }
-function FontFamily({ name: name2 }) {
-  const { focusIdx: focusIdx2 } = useFocusIdx();
+function FontFamily({ name }) {
+  const { focusIdx } = useFocusIdx();
   const { fontList: fontList2 } = useFontFamily();
   return useMemo(() => {
     return /* @__PURE__ */ React__default.createElement(AutoCompleteField, {
       style: { minWidth: 100, flex: 1 },
       showSearch: true,
       label: t("Font family"),
-      name: name2 || `${focusIdx2}.attributes.font-family`,
+      name: name || `${focusIdx}.attributes.font-family`,
       options: fontList2
     });
-  }, [focusIdx2, fontList2, name2]);
+  }, [focusIdx, fontList2, name]);
 }
 function Page() {
-  const { focusIdx: focusIdx2 } = useFocusIdx();
-  if (!focusIdx2)
+  const { focusIdx } = useFocusIdx();
+  if (!focusIdx)
     return null;
   return /* @__PURE__ */ React__default.createElement(AttributesPanelWrapper, {
     style: { padding: 0 }
@@ -36821,12 +36821,12 @@ function Page() {
     inline: true
   }), /* @__PURE__ */ React__default.createElement(InputWithUnitField, {
     label: t("Width"),
-    name: `${focusIdx2}.attributes.width`,
+    name: `${focusIdx}.attributes.width`,
     inline: true
   }), /* @__PURE__ */ React__default.createElement(InputWithUnitField, {
     label: t("Breakpoint"),
     helpText: t("Allows you to control on which breakpoint the layout should go desktop/mobile."),
-    name: `${focusIdx2}.data.value.breakpoint`,
+    name: `${focusIdx}.data.value.breakpoint`,
     inline: true
   }))), /* @__PURE__ */ React__default.createElement(Collapse$1.Item, {
     name: "1",
@@ -36837,64 +36837,64 @@ function Page() {
   }, /* @__PURE__ */ React__default.createElement(Grid.Row, null, /* @__PURE__ */ React__default.createElement(Grid.Col, {
     span: 11
   }, /* @__PURE__ */ React__default.createElement(FontFamily, {
-    name: `${focusIdx2}.data.value.font-family`
+    name: `${focusIdx}.data.value.font-family`
   })), /* @__PURE__ */ React__default.createElement(Grid.Col, {
     offset: 1,
     span: 11
   }, /* @__PURE__ */ React__default.createElement(InputWithUnitField, {
     label: t("Font size"),
-    name: `${focusIdx2}.data.value.font-size`
+    name: `${focusIdx}.data.value.font-size`
   }))), /* @__PURE__ */ React__default.createElement(Grid.Row, null, /* @__PURE__ */ React__default.createElement(Grid.Col, {
     span: 11
   }, /* @__PURE__ */ React__default.createElement(InputWithUnitField, {
     label: "Line height",
     unitOptions: "percent",
-    name: `${focusIdx2}.data.value.line-height`
+    name: `${focusIdx}.data.value.line-height`
   })), /* @__PURE__ */ React__default.createElement(Grid.Col, {
     offset: 1,
     span: 11
   }, /* @__PURE__ */ React__default.createElement(InputWithUnitField, {
     label: t("Font weight"),
     unitOptions: "percent",
-    name: `${focusIdx2}.data.value.font-weight`
+    name: `${focusIdx}.data.value.font-weight`
   }))), /* @__PURE__ */ React__default.createElement(Grid.Row, null, /* @__PURE__ */ React__default.createElement(Grid.Col, {
     span: 11
   }, /* @__PURE__ */ React__default.createElement(ColorPickerField, {
     label: t("Text color"),
-    name: `${focusIdx2}.data.value.text-color`
+    name: `${focusIdx}.data.value.text-color`
   })), /* @__PURE__ */ React__default.createElement(Grid.Col, {
     offset: 1,
     span: 11
   }, /* @__PURE__ */ React__default.createElement(ColorPickerField, {
     label: t("Background"),
-    name: `${focusIdx2}.attributes.background-color`
+    name: `${focusIdx}.attributes.background-color`
   }))), /* @__PURE__ */ React__default.createElement(Grid.Row, null, /* @__PURE__ */ React__default.createElement(ColorPickerField, {
     label: t("Content background"),
-    name: `${focusIdx2}.data.value.content-background-color`
+    name: `${focusIdx}.data.value.content-background-color`
   })), /* @__PURE__ */ React__default.createElement(TextAreaField, {
     autoSize: true,
     label: t("User style"),
-    name: `${focusIdx2}.data.value.user-style.content`
+    name: `${focusIdx}.data.value.user-style.content`
   }), /* @__PURE__ */ React__default.createElement(Stack$4.Item, null), /* @__PURE__ */ React__default.createElement(Stack$4.Item, null), /* @__PURE__ */ React__default.createElement(AddFont, null), /* @__PURE__ */ React__default.createElement(Stack$4.Item, null), /* @__PURE__ */ React__default.createElement(Stack$4.Item, null))))));
 }
 function Padding(props = {}) {
-  const { title: title2 = "Padding", attributeName = "padding", name: name2 } = props;
-  const { focusBlock: focusBlock2, change, values: values2 } = useBlock();
-  const { focusIdx: focusIdx2 } = useFocusIdx();
-  const type = focusBlock2 && focusBlock2.type;
+  const { title: title2 = "Padding", attributeName = "padding", name } = props;
+  const { focusBlock, change, values: values2 } = useBlock();
+  const { focusIdx } = useFocusIdx();
+  const type = focusBlock && focusBlock.type;
   const defaultConfig = useMemo(() => type ? createBlockDataByType(type) : void 0, [type]);
   const paddingValue = useMemo(() => {
-    if (name2) {
-      return lodash.exports.get(values2, name2);
+    if (name) {
+      return lodash.exports.get(values2, name);
     }
-    return focusBlock2 == null ? void 0 : focusBlock2.attributes[attributeName];
-  }, [attributeName, focusBlock2 == null ? void 0 : focusBlock2.attributes, name2, values2]);
+    return focusBlock == null ? void 0 : focusBlock.attributes[attributeName];
+  }, [attributeName, focusBlock == null ? void 0 : focusBlock.attributes, name, values2]);
   const defaultPaddingValue = useMemo(() => {
-    if (name2) {
+    if (name) {
       return null;
     }
     return defaultConfig == null ? void 0 : defaultConfig.attributes[attributeName];
-  }, [attributeName, defaultConfig == null ? void 0 : defaultConfig.attributes, name2]);
+  }, [attributeName, defaultConfig == null ? void 0 : defaultConfig.attributes, name]);
   const paddingFormValues = useMemo(() => {
     const paddingList = paddingValue == null ? void 0 : paddingValue.split(" ");
     const defaultPaddingList = defaultPaddingValue == null ? void 0 : defaultPaddingValue.split(" ");
@@ -36910,12 +36910,12 @@ function Padding(props = {}) {
     };
   }, [defaultPaddingValue, paddingValue]);
   const onChancePadding = useCallback((val) => {
-    if (name2) {
-      change(name2, val);
+    if (name) {
+      change(name, val);
     } else {
-      change(focusIdx2 + `.attributes[${attributeName}]`, val);
+      change(focusIdx + `.attributes[${attributeName}]`, val);
     }
-  }, [name2, change, focusIdx2, attributeName]);
+  }, [name, change, focusIdx, attributeName]);
   return /* @__PURE__ */ React__default.createElement(Form$3, {
     initialValues: paddingFormValues,
     subscription: { submitting: true, pristine: true },
@@ -36968,14 +36968,14 @@ const PaddingChangeWrapper = (props) => {
 function BackgroundColor({
   title: title2 = "Background color"
 }) {
-  const { focusIdx: focusIdx2 } = useFocusIdx();
+  const { focusIdx } = useFocusIdx();
   return useMemo(() => {
     return /* @__PURE__ */ React__default.createElement(ColorPickerField, {
       label: title2,
-      name: `${focusIdx2}.attributes.background-color`,
+      name: `${focusIdx}.attributes.background-color`,
       alignment: "center"
     });
-  }, [focusIdx2, title2]);
+  }, [focusIdx, title2]);
 }
 const backgroundRepeatOptions = [
   {
@@ -36996,15 +36996,15 @@ const backgroundRepeatOptions = [
   }
 ];
 function Background() {
-  const { focusIdx: focusIdx2 } = useFocusIdx();
+  const { focusIdx } = useFocusIdx();
   const { onUploadImage } = useEditorProps();
   return useMemo(() => {
     return /* @__PURE__ */ React__default.createElement(Space$1, {
-      key: focusIdx2,
+      key: focusIdx,
       direction: "vertical"
     }, /* @__PURE__ */ React__default.createElement(ImageUploaderField, {
       label: "Background image",
-      name: `${focusIdx2}.attributes.background-url`,
+      name: `${focusIdx}.attributes.background-url`,
       helpText: "The image suffix should be .jpg, jpeg, png, gif, etc. Otherwise, the picture may not be displayed normally.",
       uploadHandler: onUploadImage
     }), /* @__PURE__ */ React__default.createElement(Grid.Row, null, /* @__PURE__ */ React__default.createElement(Grid.Col, {
@@ -37014,51 +37014,51 @@ function Background() {
       span: 11
     }, /* @__PURE__ */ React__default.createElement(SelectField, {
       label: "Background repeat",
-      name: `${focusIdx2}.attributes.background-repeat`,
+      name: `${focusIdx}.attributes.background-repeat`,
       options: backgroundRepeatOptions
     }))), /* @__PURE__ */ React__default.createElement(TextField, {
       label: "Background size",
-      name: `${focusIdx2}.attributes.background-size`
+      name: `${focusIdx}.attributes.background-size`
     }));
-  }, [focusIdx2, onUploadImage]);
+  }, [focusIdx, onUploadImage]);
 }
 function Border() {
-  const { focusIdx: focusIdx2 } = useFocusIdx();
+  const { focusIdx } = useFocusIdx();
   return useMemo(() => {
     return /* @__PURE__ */ React__default.createElement(Grid.Row, null, /* @__PURE__ */ React__default.createElement(Grid.Col, {
       span: 11
     }, /* @__PURE__ */ React__default.createElement(TextField, {
       label: "Border",
-      name: `${focusIdx2}.attributes.border`
+      name: `${focusIdx}.attributes.border`
     })), /* @__PURE__ */ React__default.createElement(Grid.Col, {
       offset: 1,
       span: 11
     }, /* @__PURE__ */ React__default.createElement(InputWithUnitField, {
       label: "Border radius",
-      name: `${focusIdx2}.attributes.border-radius`,
+      name: `${focusIdx}.attributes.border-radius`,
       unitOptions: "percent"
     })));
-  }, [focusIdx2]);
+  }, [focusIdx]);
 }
 function ClassName() {
-  const { focusIdx: focusIdx2 } = useFocusIdx();
+  const { focusIdx } = useFocusIdx();
   return useMemo(() => {
     return /* @__PURE__ */ React__default.createElement(TextField, {
       label: "Class name",
-      name: `${focusIdx2}.attributes.css-class`
+      name: `${focusIdx}.attributes.css-class`
     });
-  }, [focusIdx2]);
+  }, [focusIdx]);
 }
 function Iteration() {
   var _a;
-  const { focusIdx: focusIdx2 } = useFocusIdx();
-  const { focusBlock: focusBlock2, change } = useBlock();
-  const iteration = (_a = focusBlock2 == null ? void 0 : focusBlock2.data.value) == null ? void 0 : _a.iteration;
+  const { focusIdx } = useFocusIdx();
+  const { focusBlock, change } = useBlock();
+  const iteration = (_a = focusBlock == null ? void 0 : focusBlock.data.value) == null ? void 0 : _a.iteration;
   Boolean(iteration && iteration.enabled);
   const onIterationToggle = useCallback((enabled2) => {
     if (enabled2) {
       if (!iteration) {
-        change(`${focusIdx2}.data.value.iteration`, {
+        change(`${focusIdx}.data.value.iteration`, {
           enabled: true,
           dataSource: "",
           itemName: "item",
@@ -37067,9 +37067,9 @@ function Iteration() {
         });
       }
     }
-    change(`${focusIdx2}.data.value.iteration.enabled`, enabled2);
-  }, [change, focusIdx2, iteration]);
-  if (!(focusBlock2 == null ? void 0 : focusBlock2.type) || !Object.values(AdvancedType).includes(focusBlock2 == null ? void 0 : focusBlock2.type)) {
+    change(`${focusIdx}.data.value.iteration.enabled`, enabled2);
+  }, [change, focusIdx, iteration]);
+  if (!(focusBlock == null ? void 0 : focusBlock.type) || !Object.values(AdvancedType).includes(focusBlock == null ? void 0 : focusBlock.type)) {
     return null;
   }
   return /* @__PURE__ */ React__default.createElement(Collapse$1.Item, {
@@ -37089,18 +37089,18 @@ function Iteration() {
     span: 11
   }, /* @__PURE__ */ React__default.createElement(TextField, {
     label: "Data source",
-    name: `${focusIdx2}.data.value.iteration.dataSource`
+    name: `${focusIdx}.data.value.iteration.dataSource`
   })), /* @__PURE__ */ React__default.createElement(Grid.Col, {
     offset: 1,
     span: 11
   }, /* @__PURE__ */ React__default.createElement(TextField, {
     label: "Item name",
-    name: `${focusIdx2}.data.value.iteration.itemName`
+    name: `${focusIdx}.data.value.iteration.itemName`
   }))), /* @__PURE__ */ React__default.createElement(Grid.Row, null, /* @__PURE__ */ React__default.createElement(Grid.Col, {
     span: 11
   }, /* @__PURE__ */ React__default.createElement(TextField, {
     label: "Limit",
-    name: `${focusIdx2}.data.value.iteration.limit`,
+    name: `${focusIdx}.data.value.iteration.limit`,
     quickchange: true,
     type: "number",
     onChangeAdapter: (v) => Number(v)
@@ -37110,7 +37110,7 @@ function Iteration() {
   }, /* @__PURE__ */ React__default.createElement(TextField, {
     label: "Mock quantity",
     max: iteration == null ? void 0 : iteration.limit,
-    name: `${focusIdx2}.data.value.iteration.mockQuantity`,
+    name: `${focusIdx}.data.value.iteration.mockQuantity`,
     type: "number",
     onChangeAdapter: (v) => Number(v),
     quickchange: true
@@ -37118,14 +37118,14 @@ function Iteration() {
 }
 function Condition() {
   var _a;
-  const { focusIdx: focusIdx2 } = useFocusIdx();
-  const { focusBlock: focusBlock2, change, values: values2 } = useBlock();
-  const condition = (_a = focusBlock2 == null ? void 0 : focusBlock2.data.value) == null ? void 0 : _a.condition;
+  const { focusIdx } = useFocusIdx();
+  const { focusBlock, change, values: values2 } = useBlock();
+  const condition = (_a = focusBlock == null ? void 0 : focusBlock.data.value) == null ? void 0 : _a.condition;
   Boolean(condition && condition.enabled);
   const onConditionToggle = useCallback((enabled2) => {
     if (enabled2) {
       if (!condition) {
-        change(`${focusIdx2}.data.value.condition`, {
+        change(`${focusIdx}.data.value.condition`, {
           enabled: true,
           symbol: OperatorSymbol.AND,
           groups: [
@@ -37143,8 +37143,8 @@ function Condition() {
         });
       }
     }
-    change(`${focusIdx2}.data.value.condition.enabled`, enabled2);
-  }, [change, condition, focusIdx2]);
+    change(`${focusIdx}.data.value.condition.enabled`, enabled2);
+  }, [change, condition, focusIdx]);
   const onAddCondition = useCallback((path) => {
     const groups = lodash.exports.get(values2, path);
     groups.push({
@@ -37186,7 +37186,7 @@ function Condition() {
       change(subPath, [...subGroups]);
     }
   }, [change, condition, values2]);
-  if (!(focusBlock2 == null ? void 0 : focusBlock2.type) || !Object.values(AdvancedType).includes(focusBlock2 == null ? void 0 : focusBlock2.type)) {
+  if (!(focusBlock == null ? void 0 : focusBlock.type) || !Object.values(AdvancedType).includes(focusBlock == null ? void 0 : focusBlock.type)) {
     return null;
   }
   !(condition == null ? void 0 : condition.groups.length);
@@ -37214,7 +37214,7 @@ function Condition() {
       span: 16
     }, condition.groups.length > 1 && /* @__PURE__ */ React__default.createElement(SelectField, {
       inline: true,
-      name: `${focusIdx2}.data.value.condition.symbol`,
+      name: `${focusIdx}.data.value.condition.symbol`,
       label: "Symbol",
       options: [
         {
@@ -37227,7 +37227,7 @@ function Condition() {
         }
       ]
     })), /* @__PURE__ */ React__default.createElement(Button$4, {
-      onClick: () => onAddCondition(`${focusIdx2}.data.value.condition.groups`),
+      onClick: () => onAddCondition(`${focusIdx}.data.value.condition.groups`),
       size: "small",
       icon: /* @__PURE__ */ React__default.createElement(IconPlus$1, null)
     })),
@@ -37241,7 +37241,7 @@ function Condition() {
         span: 16
       }, group.groups.length > 1 && /* @__PURE__ */ React__default.createElement(SelectField, {
         inline: true,
-        name: `${focusIdx2}.data.value.condition.symbol`,
+        name: `${focusIdx}.data.value.condition.symbol`,
         label: "Symbol",
         options: [
           {
@@ -37256,10 +37256,10 @@ function Condition() {
       })), /* @__PURE__ */ React__default.createElement(Button$4, {
         size: "small",
         icon: /* @__PURE__ */ React__default.createElement(IconPlus$1, null),
-        onClick: () => onAddSubCondition(`${focusIdx2}.data.value.condition.groups.${gIndex}.groups`)
+        onClick: () => onAddSubCondition(`${focusIdx}.data.value.condition.groups.${gIndex}.groups`)
       })), group.groups.map((item2, ggIndex) => /* @__PURE__ */ React__default.createElement(ConditionItem, {
         onDelete,
-        path: `${focusIdx2}.data.value.condition.groups`,
+        path: `${focusIdx}.data.value.condition.groups`,
         gIndex,
         ggIndex,
         key: ggIndex
@@ -37269,8 +37269,8 @@ function Condition() {
 }
 const options$b = Object.values(Operator).map((item2) => ({ label: lodash.exports.upperFirst(item2), value: item2 }));
 function ConditionItem({ path, onDelete, gIndex, ggIndex }) {
-  const name2 = `${path}.${gIndex}.groups.${ggIndex}`;
-  const { input: { value } } = useField(name2);
+  const name = `${path}.${gIndex}.groups.${ggIndex}`;
+  const { input: { value } } = useField(name);
   const hideRight = value.operator === Operator.TRUTHY || value.operator === Operator.FALSY;
   return /* @__PURE__ */ React__default.createElement(Grid.Row, {
     align: "end"
@@ -37278,18 +37278,18 @@ function ConditionItem({ path, onDelete, gIndex, ggIndex }) {
     span: 7
   }, " ", /* @__PURE__ */ React__default.createElement(TextField, {
     label: "Variable path",
-    name: `${name2}.left`
+    name: `${name}.left`
   })), /* @__PURE__ */ React__default.createElement(Grid.Col, {
     span: 7
   }, " ", /* @__PURE__ */ React__default.createElement(SelectField, {
     label: "Operator",
-    name: `${name2}.operator`,
+    name: `${name}.operator`,
     options: options$b
   })), /* @__PURE__ */ React__default.createElement(Grid.Col, {
     span: 7
   }, " ", !hideRight && /* @__PURE__ */ React__default.createElement(TextField, {
     label: "Right",
-    name: `${name2}.right`
+    name: `${name}.right`
   })), /* @__PURE__ */ React__default.createElement(Grid.Col, {
     span: 3
   }, /* @__PURE__ */ React__default.createElement(Button$4, {
@@ -37301,9 +37301,9 @@ const CollapseWrapper = (props) => {
   var _a, _b;
   const { enabledLogic } = useEditorProps();
   const [activeKeys, setActiveKeys] = useState(props.defaultActiveKey);
-  const { focusBlock: focusBlock2 } = useBlock();
-  const value = focusBlock2 == null ? void 0 : focusBlock2.data.value;
-  const isAdvancedBlockType = isAdvancedBlock(focusBlock2 == null ? void 0 : focusBlock2.type);
+  const { focusBlock } = useBlock();
+  const value = focusBlock == null ? void 0 : focusBlock.data.value;
+  const isAdvancedBlockType = isAdvancedBlock(focusBlock == null ? void 0 : focusBlock.type);
   const iterationEnabled = isAdvancedBlockType && Boolean((value == null ? void 0 : value.iteration) && ((_a = value == null ? void 0 : value.iteration) == null ? void 0 : _a.enabled));
   const conditionEnabled = isAdvancedBlockType && Boolean((value == null ? void 0 : value.condition) && ((_b = value == null ? void 0 : value.condition) == null ? void 0 : _b.enabled));
   const onChange = useCallback((key, keys2) => {
@@ -37337,35 +37337,35 @@ const CollapseWrapper = (props) => {
   }, props.children, enabledLogic && /* @__PURE__ */ React__default.createElement(React__default.Fragment, null, /* @__PURE__ */ React__default.createElement(Iteration, null), /* @__PURE__ */ React__default.createElement(Condition, null))), /* @__PURE__ */ React__default.createElement("div", null), /* @__PURE__ */ React__default.createElement("div", null), /* @__PURE__ */ React__default.createElement("div", null));
 };
 function Section() {
-  const { focusBlock: focusBlock2, setFocusBlock } = useBlock();
-  const noWrap = focusBlock2 == null ? void 0 : focusBlock2.data.value.noWrap;
+  const { focusBlock, setFocusBlock } = useBlock();
+  const noWrap = focusBlock == null ? void 0 : focusBlock.data.value.noWrap;
   const onChange = useCallback((checked) => {
     var _a;
-    if (!focusBlock2)
+    if (!focusBlock)
       return;
-    focusBlock2.data.value.noWrap = checked;
+    focusBlock.data.value.noWrap = checked;
     if (checked) {
-      const children = [...focusBlock2.children];
-      for (let i2 = 0; i2 < children.length; i2++) {
-        const child = children[i2];
+      const children = [...focusBlock.children];
+      for (let i = 0; i < children.length; i++) {
+        const child = children[i];
         if (!child)
           continue;
         if (child.type === BasicType.GROUP) {
-          children.splice(i2, 1, ...child.children);
+          children.splice(i, 1, ...child.children);
         }
       }
-      focusBlock2.children = [
+      focusBlock.children = [
         BlockManager.getBlockByType(BasicType.GROUP).create({
           children
         })
       ];
     } else {
-      if (focusBlock2.children.length === 1 && focusBlock2.children[0].type === BasicType.GROUP) {
-        focusBlock2.children = ((_a = focusBlock2.children[0]) == null ? void 0 : _a.children) || [];
+      if (focusBlock.children.length === 1 && focusBlock.children[0].type === BasicType.GROUP) {
+        focusBlock.children = ((_a = focusBlock.children[0]) == null ? void 0 : _a.children) || [];
       }
     }
-    setFocusBlock(__spreadValues({}, focusBlock2));
-  }, [focusBlock2, setFocusBlock]);
+    setFocusBlock(__spreadValues({}, focusBlock));
+  }, [focusBlock, setFocusBlock]);
   return /* @__PURE__ */ React__default.createElement(AttributesPanelWrapper, {
     style: { padding: 0 }
   }, /* @__PURE__ */ React__default.createElement(CollapseWrapper, {
@@ -37409,20 +37409,20 @@ function Width({
   unitOptions
 }) {
   var _a;
-  const { focusIdx: focusIdx2 } = useFocusIdx();
-  const { focusBlock: focusBlock2, values: values2 } = useBlock();
-  const parentType = (_a = getParentByIdx(values2, focusIdx2)) == null ? void 0 : _a.type;
+  const { focusIdx } = useFocusIdx();
+  const { focusBlock, values: values2 } = useBlock();
+  const parentType = (_a = getParentByIdx(values2, focusIdx)) == null ? void 0 : _a.type;
   const validate3 = useCallback((val) => {
-    if ((focusBlock2 == null ? void 0 : focusBlock2.type) === BasicType.COLUMN && parentType === BasicType.GROUP) {
+    if ((focusBlock == null ? void 0 : focusBlock.type) === BasicType.COLUMN && parentType === BasicType.GROUP) {
       return /(\d)*%/.test(val) ? void 0 : "Column inside a group must have a width in percentage, not in pixel";
     }
     return void 0;
-  }, [focusBlock2 == null ? void 0 : focusBlock2.type, parentType]);
+  }, [focusBlock == null ? void 0 : focusBlock.type, parentType]);
   return /* @__PURE__ */ React__default.createElement(InputWithUnitField, {
     validate: validate3,
     label: "Width",
     inline,
-    name: `${focusIdx2}.attributes.width`,
+    name: `${focusIdx}.attributes.width`,
     unitOptions
   });
 }
@@ -37443,15 +37443,15 @@ const options$a = [
 function VerticalAlign({
   attributeName = "vertical-align"
 }) {
-  const { focusIdx: focusIdx2 } = useFocusIdx();
+  const { focusIdx } = useFocusIdx();
   return useMemo(() => {
     return /* @__PURE__ */ React__default.createElement(Stack$4, null, /* @__PURE__ */ React__default.createElement(SelectField, {
       style: { width: 120 },
       label: "Vertical align",
-      name: `${focusIdx2}.attributes.${attributeName}`,
+      name: `${focusIdx}.attributes.${attributeName}`,
       options: options$a
     }));
-  }, [attributeName, focusIdx2]);
+  }, [attributeName, focusIdx]);
 }
 function Column() {
   return /* @__PURE__ */ React__default.createElement(AttributesPanelWrapper, null, /* @__PURE__ */ React__default.createElement(CollapseWrapper, {
@@ -37505,15 +37505,15 @@ const options$9 = [
     label: "Inherit"
   }
 ];
-function TextDecoration({ name: name2 }) {
-  const { focusIdx: focusIdx2 } = useFocusIdx();
+function TextDecoration({ name }) {
+  const { focusIdx } = useFocusIdx();
   return useMemo(() => {
     return /* @__PURE__ */ React__default.createElement(SelectField, {
       label: "Text decoration",
-      name: name2 || `${focusIdx2}.attributes.text-decoration`,
+      name: name || `${focusIdx}.attributes.text-decoration`,
       options: options$9
     });
-  }, [focusIdx2, name2]);
+  }, [focusIdx, name]);
 }
 const options$8 = [
   {
@@ -37561,15 +37561,15 @@ const options$8 = [
     label: "900"
   }
 ];
-function FontWeight({ name: name2 }) {
-  const { focusIdx: focusIdx2 } = useFocusIdx();
+function FontWeight({ name }) {
+  const { focusIdx } = useFocusIdx();
   return useMemo(() => {
     return /* @__PURE__ */ React__default.createElement(SelectField, {
       label: "Font weight",
-      name: name2 || `${focusIdx2}.attributes.font-weight`,
+      name: name || `${focusIdx}.attributes.font-weight`,
       options: options$8
     });
-  }, [focusIdx2, name2]);
+  }, [focusIdx, name]);
 }
 const options$7 = [
   {
@@ -37581,16 +37581,16 @@ const options$7 = [
     label: "Italic"
   }
 ];
-function FontStyle({ name: name2 }) {
-  const { focusIdx: focusIdx2 } = useFocusIdx();
+function FontStyle({ name }) {
+  const { focusIdx } = useFocusIdx();
   return /* @__PURE__ */ React__default.createElement(RadioGroupField, {
     label: "Font style",
-    name: name2 || `${focusIdx2}.attributes.font-style`,
+    name: name || `${focusIdx}.attributes.font-style`,
     options: options$7
   });
 }
 function Height({ inline }) {
-  const { focusIdx: focusIdx2 } = useFocusIdx();
+  const { focusIdx } = useFocusIdx();
   return useMemo(() => {
     return /* @__PURE__ */ React__default.createElement(Stack$4, {
       wrap: false
@@ -37598,38 +37598,38 @@ function Height({ inline }) {
       fill: true
     }, /* @__PURE__ */ React__default.createElement(TextField, {
       label: "Height",
-      name: `${focusIdx2}.attributes.height`,
+      name: `${focusIdx}.attributes.height`,
       quickchange: true,
       inline
     })));
-  }, [focusIdx2, inline]);
+  }, [focusIdx, inline]);
 }
 function ContainerBackgroundColor({
   title: title2 = "Container background color"
 }) {
-  const { focusIdx: focusIdx2 } = useFocusIdx();
+  const { focusIdx } = useFocusIdx();
   return useMemo(() => {
     return /* @__PURE__ */ React__default.createElement(ColorPickerField, {
       label: title2,
-      name: `${focusIdx2}.attributes.container-background-color`,
+      name: `${focusIdx}.attributes.container-background-color`,
       alignment: "center"
     });
-  }, [focusIdx2, title2]);
+  }, [focusIdx, title2]);
 }
 function FontSize$1() {
-  const { focusIdx: focusIdx2 } = useFocusIdx();
+  const { focusIdx } = useFocusIdx();
   return /* @__PURE__ */ React__default.createElement(InputWithUnitField, {
     label: "Font size",
-    name: `${focusIdx2}.attributes.font-size`
+    name: `${focusIdx}.attributes.font-size`
   });
 }
 function Color({
   title: title2 = "Color"
 }) {
-  const { focusIdx: focusIdx2 } = useFocusIdx();
+  const { focusIdx } = useFocusIdx();
   return /* @__PURE__ */ React__default.createElement(ColorPickerField, {
     label: title2,
-    name: `${focusIdx2}.attributes.color`,
+    name: `${focusIdx}.attributes.color`,
     alignment: "center"
   });
 }
@@ -37648,26 +37648,26 @@ const options$6 = [
   }
 ];
 function Align({ inline }) {
-  const { focusIdx: focusIdx2 } = useFocusIdx();
+  const { focusIdx } = useFocusIdx();
   return /* @__PURE__ */ React__default.createElement(RadioGroupField, {
     label: "Align",
-    name: `${focusIdx2}.attributes.align`,
+    name: `${focusIdx}.attributes.align`,
     options: options$6
   });
 }
-function LineHeight({ name: name2 }) {
-  const { focusIdx: focusIdx2 } = useFocusIdx();
+function LineHeight({ name }) {
+  const { focusIdx } = useFocusIdx();
   return /* @__PURE__ */ React__default.createElement(InputWithUnitField, {
     label: "Line height",
     unitOptions: "percent",
-    name: name2 || `${focusIdx2}.attributes.line-height`
+    name: name || `${focusIdx}.attributes.line-height`
   });
 }
-function LetterSpacing({ name: name2 }) {
-  const { focusIdx: focusIdx2 } = useFocusIdx();
+function LetterSpacing({ name }) {
+  const { focusIdx } = useFocusIdx();
   return /* @__PURE__ */ React__default.createElement(InputWithUnitField, {
     label: "Letter spacing",
-    name: name2 || `${focusIdx2}.attributes.letter-spacing`
+    name: name || `${focusIdx}.attributes.letter-spacing`
   });
 }
 const ShadowDom = (props) => {
@@ -37687,37 +37687,37 @@ const CodeMirrorEditorPromise = import("./index3.js");
 const CodeMirrorEditor = React__default.lazy(() => CodeMirrorEditorPromise);
 const HtmlEditor = (props) => {
   const { visible, setVisible } = props;
-  const { focusBlock: focusBlock2, setValueByIdx: setValueByIdx2 } = useBlock();
-  const { pageData: pageData2 } = useEditorContext();
-  const { focusIdx: focusIdx2 } = useFocusIdx();
-  const [content, setContent] = useState(focusBlock2 == null ? void 0 : focusBlock2.data.value.content);
-  const isTable = (focusBlock2 == null ? void 0 : focusBlock2.type) === BasicType.TABLE;
+  const { focusBlock, setValueByIdx } = useBlock();
+  const { pageData } = useEditorContext();
+  const { focusIdx } = useFocusIdx();
+  const [content, setContent] = useState(focusBlock == null ? void 0 : focusBlock.data.value.content);
+  const isTable = (focusBlock == null ? void 0 : focusBlock.type) === BasicType.TABLE;
   useEffect(() => {
-    setContent(focusBlock2 == null ? void 0 : focusBlock2.data.value.content);
-  }, [focusBlock2 == null ? void 0 : focusBlock2.data.value.content]);
+    setContent(focusBlock == null ? void 0 : focusBlock.data.value.content);
+  }, [focusBlock == null ? void 0 : focusBlock.data.value.content]);
   const onClose = () => {
     setVisible(false);
   };
   const onSave = () => {
-    if (!focusBlock2)
+    if (!focusBlock)
       return;
-    focusBlock2.data.value.content = content;
-    setValueByIdx2(focusIdx2, __spreadValues({}, focusBlock2));
+    focusBlock.data.value.content = content;
+    setValueByIdx(focusIdx, __spreadValues({}, focusBlock));
     onClose();
   };
   const styles2 = useMemo(() => {
-    if (!focusBlock2)
+    if (!focusBlock)
       return {};
-    const attributes = focusBlock2.attributes;
+    const attributes = focusBlock.attributes;
     return {
-      color: attributes.color || pageData2.data.value["text-color"],
-      fontSize: attributes["font-size"] || pageData2.data.value["font-size"],
-      fontFamily: attributes["font-family"] || pageData2.data.value["font-family"],
-      fontWeight: attributes["font-weight"] || pageData2.data.value["font-weight"],
+      color: attributes.color || pageData.data.value["text-color"],
+      fontSize: attributes["font-size"] || pageData.data.value["font-size"],
+      fontFamily: attributes["font-family"] || pageData.data.value["font-family"],
+      fontWeight: attributes["font-weight"] || pageData.data.value["font-weight"],
       backgroundColor: attributes["container-background-color"],
       padding: attributes.padding
     };
-  }, [focusBlock2, pageData2.data.value]);
+  }, [focusBlock, pageData.data.value]);
   return /* @__PURE__ */ React__default.createElement(Drawer$1, {
     placement: "left",
     headerStyle: { display: "block", lineHeight: "48px" },
@@ -37760,7 +37760,7 @@ const HtmlEditor = (props) => {
     style: { flex: 1, height: "100%", overflow: "auto", marginRight: 10 }
   }, /* @__PURE__ */ React__default.createElement(ShadowDom, {
     style: __spreadProps(__spreadValues({}, styles2), {
-      width: pageData2.attributes.width || "600px",
+      width: pageData.attributes.width || "600px",
       margin: "auto"
     })
   }, isTable ? /* @__PURE__ */ React__default.createElement("table", null, /* @__PURE__ */ React__default.createElement("tbody", {
@@ -37833,20 +37833,20 @@ function Text() {
   }));
 }
 function Link() {
-  const { focusIdx: focusIdx2 } = useFocusIdx();
+  const { focusIdx } = useFocusIdx();
   return useMemo(() => {
     return /* @__PURE__ */ React__default.createElement(Grid.Row, null, /* @__PURE__ */ React__default.createElement(Grid.Col, {
       span: 11
     }, /* @__PURE__ */ React__default.createElement(TextField, {
       prefix: /* @__PURE__ */ React__default.createElement(IconLink$1, null),
       label: /* @__PURE__ */ React__default.createElement("span", null, "Href\xA0\xA0\xA0"),
-      name: `${focusIdx2}.attributes.href`
+      name: `${focusIdx}.attributes.href`
     })), /* @__PURE__ */ React__default.createElement(Grid.Col, {
       offset: 1,
       span: 11
     }, /* @__PURE__ */ React__default.createElement(SelectField, {
       label: "Target",
-      name: `${focusIdx2}.attributes.target`,
+      name: `${focusIdx}.attributes.target`,
       options: [
         {
           value: "",
@@ -37858,10 +37858,10 @@ function Link() {
         }
       ]
     })));
-  }, [focusIdx2]);
+  }, [focusIdx]);
 }
 function Image$1() {
-  const { focusIdx: focusIdx2 } = useFocusIdx();
+  const { focusIdx } = useFocusIdx();
   const { onUploadImage } = useEditorProps();
   return /* @__PURE__ */ React__default.createElement(AttributesPanelWrapper, {
     style: { padding: 0 }
@@ -37876,12 +37876,12 @@ function Image$1() {
   }, /* @__PURE__ */ React__default.createElement(ImageUploaderField, {
     label: "src",
     labelHidden: true,
-    name: `${focusIdx2}.attributes.src`,
+    name: `${focusIdx}.attributes.src`,
     helpText: "The image suffix should be .jpg, jpeg, png, gif, etc. Otherwise, the picture may not be displayed normally.",
     uploadHandler: onUploadImage
   }), /* @__PURE__ */ React__default.createElement(ColorPickerField, {
     label: "Background color",
-    name: `${focusIdx2}.attributes.container-background-color`,
+    name: `${focusIdx}.attributes.container-background-color`,
     inline: true,
     alignment: "center"
   }))), /* @__PURE__ */ React__default.createElement(Collapse$1.Item, {
@@ -37912,18 +37912,18 @@ function Image$1() {
     span: 11
   }, /* @__PURE__ */ React__default.createElement(TextField, {
     label: "title",
-    name: `${focusIdx2}.attributes.title`
+    name: `${focusIdx}.attributes.title`
   })), /* @__PURE__ */ React__default.createElement(Grid.Col, {
     offset: 1,
     span: 11
   }, /* @__PURE__ */ React__default.createElement(TextField, {
     label: "alt",
-    name: `${focusIdx2}.attributes.alt`
+    name: `${focusIdx}.attributes.alt`
   }))), /* @__PURE__ */ React__default.createElement(Grid.Col, {
     span: 24
   }, /* @__PURE__ */ React__default.createElement(TextField, {
     label: "class name",
-    name: `${focusIdx2}.attributes.css-class`
+    name: `${focusIdx}.attributes.css-class`
   })))));
 }
 function Group() {
@@ -37966,21 +37966,21 @@ const options$5 = [
     label: "Right"
   }
 ];
-function TextAlign({ name: name2 }) {
-  const { focusIdx: focusIdx2 } = useFocusIdx();
+function TextAlign({ name }) {
+  const { focusIdx } = useFocusIdx();
   return useMemo(() => {
     return /* @__PURE__ */ React__default.createElement(Stack$4, null, /* @__PURE__ */ React__default.createElement(RadioGroupField, {
       label: "Text align",
-      name: name2 || `${focusIdx2}.attributes.text-align`,
+      name: name || `${focusIdx}.attributes.text-align`,
       options: options$5
     }));
-  }, [focusIdx2, name2]);
+  }, [focusIdx, name]);
 }
 function Decoration() {
-  const { focusIdx: focusIdx2 } = useFocusIdx();
+  const { focusIdx } = useFocusIdx();
   return useMemo(() => {
     return /* @__PURE__ */ React__default.createElement(Stack$4, {
-      key: focusIdx2,
+      key: focusIdx,
       vertical: true,
       spacing: "extraTight"
     }, /* @__PURE__ */ React__default.createElement(TextStyle, {
@@ -37988,11 +37988,11 @@ function Decoration() {
       size: "large"
     }, "Decoration"), /* @__PURE__ */ React__default.createElement(TextField, {
       label: "Border radius",
-      name: `${focusIdx2}.attributes.borderRadius`,
+      name: `${focusIdx}.attributes.borderRadius`,
       inline: true
     }), /* @__PURE__ */ React__default.createElement(TextField, {
       label: "Border",
-      name: `${focusIdx2}.attributes.border`,
+      name: `${focusIdx}.attributes.border`,
       inline: true,
       alignment: "center"
     }), /* @__PURE__ */ React__default.createElement(NumberField, {
@@ -38000,11 +38000,11 @@ function Decoration() {
       max: 1,
       min: 0,
       step: 0.1,
-      name: `${focusIdx2}.attributes.opacity`,
+      name: `${focusIdx}.attributes.opacity`,
       inline: true,
       alignment: "center"
     }));
-  }, [focusIdx2]);
+  }, [focusIdx]);
 }
 const options$4 = [
   {
@@ -38024,15 +38024,15 @@ const options$4 = [
     label: "capitalize"
   }
 ];
-function TextTransform({ name: name2 }) {
-  const { focusIdx: focusIdx2 } = useFocusIdx();
+function TextTransform({ name }) {
+  const { focusIdx } = useFocusIdx();
   return useMemo(() => {
     return /* @__PURE__ */ React__default.createElement(SelectField, {
       label: "Text transform",
-      name: name2 || `${focusIdx2}.attributes.text-transform`,
+      name: name || `${focusIdx}.attributes.text-transform`,
       options: options$4
     });
-  }, [focusIdx2, name2]);
+  }, [focusIdx, name]);
 }
 const options$3 = [
   {
@@ -38045,18 +38045,18 @@ const options$3 = [
   }
 ];
 function Direction() {
-  const { focusIdx: focusIdx2 } = useFocusIdx();
+  const { focusIdx } = useFocusIdx();
   return useMemo(() => {
     return /* @__PURE__ */ React__default.createElement(Stack$4, null, /* @__PURE__ */ React__default.createElement(RadioGroupField, {
       label: "Direction",
-      name: `${focusIdx2}.attributes.direction`,
+      name: `${focusIdx}.attributes.direction`,
       options: options$3,
       inline: true
     }));
-  }, [focusIdx2]);
+  }, [focusIdx]);
 }
 function Margin() {
-  const { focusIdx: focusIdx2 } = useFocusIdx();
+  const { focusIdx } = useFocusIdx();
   return useMemo(() => {
     return /* @__PURE__ */ React__default.createElement(Stack$4, {
       vertical: true,
@@ -38070,14 +38070,14 @@ function Margin() {
     }, /* @__PURE__ */ React__default.createElement(TextField, {
       label: "Top",
       quickchange: true,
-      name: `${focusIdx2}.attributes.marginTop`,
+      name: `${focusIdx}.attributes.marginTop`,
       inline: true
     })), /* @__PURE__ */ React__default.createElement(Stack$4.Item, {
       fill: true
     }, /* @__PURE__ */ React__default.createElement(TextField, {
       label: "Bottom",
       quickchange: true,
-      name: `${focusIdx2}.attributes.marginBottom`,
+      name: `${focusIdx}.attributes.marginBottom`,
       inline: true
     }))), /* @__PURE__ */ React__default.createElement(Stack$4, {
       wrap: false
@@ -38086,28 +38086,28 @@ function Margin() {
     }, /* @__PURE__ */ React__default.createElement(TextField, {
       label: "Left",
       quickchange: true,
-      name: `${focusIdx2}.attributes.marginLeft`,
+      name: `${focusIdx}.attributes.marginLeft`,
       inline: true
     })), /* @__PURE__ */ React__default.createElement(Stack$4.Item, {
       fill: true
     }, /* @__PURE__ */ React__default.createElement(TextField, {
       label: "Right",
       quickchange: true,
-      name: `${focusIdx2}.attributes.marginRight`,
+      name: `${focusIdx}.attributes.marginRight`,
       inline: true
     }))));
-  }, [focusIdx2]);
+  }, [focusIdx]);
 }
 function BorderColor() {
-  const { focusIdx: focusIdx2 } = useFocusIdx();
+  const { focusIdx } = useFocusIdx();
   return useMemo(() => {
     return /* @__PURE__ */ React__default.createElement(ColorPickerField, {
       label: "Color",
-      name: `${focusIdx2}.attributes.border-color`
+      name: `${focusIdx}.attributes.border-color`
     });
-  }, [focusIdx2]);
+  }, [focusIdx]);
 }
-function getContextMergeTags(mergeTags2, context, idx) {
+function getContextMergeTags(mergeTags, context, idx) {
   const loop = (currentIdx, combineMergeTags) => {
     var _a, _b;
     const parentBlockData = lodash.exports.get(context, currentIdx);
@@ -38144,18 +38144,18 @@ function getContextMergeTags(mergeTags2, context, idx) {
       return combineMergeTags;
     return loop(parentIdx, combineMergeTags);
   };
-  return loop(idx, lodash.exports.cloneDeep(mergeTags2));
+  return loop(idx, lodash.exports.cloneDeep(mergeTags));
 }
 const MergeTags$1 = React__default.memo((props) => {
   const [expandedKeys, setExpandedKeys] = useState([]);
-  const { focusIdx: focusIdx2 } = useFocusIdx();
+  const { focusIdx } = useFocusIdx();
   const {
-    mergeTags: mergeTags2 = {},
+    mergeTags = {},
     mergeTagGenerate,
     renderMergeTagContent
   } = useEditorProps();
   const { values: values2 } = useBlock();
-  const contextMergeTags = useMemo(() => getContextMergeTags(mergeTags2, values2, focusIdx2), [mergeTags2, values2, focusIdx2]);
+  const contextMergeTags = useMemo(() => getContextMergeTags(mergeTags, values2, focusIdx), [mergeTags, values2, focusIdx]);
   const treeOptions = useMemo(() => {
     const treeData = [];
     const deep = (key, title2, parent2, mapData = []) => {
@@ -38252,41 +38252,41 @@ const borderStyleOptions = [
   }
 ];
 function BorderStyle() {
-  const { focusIdx: focusIdx2 } = useFocusIdx();
+  const { focusIdx } = useFocusIdx();
   return useMemo(() => {
     return /* @__PURE__ */ React__default.createElement(SelectField, {
       label: "Style",
-      name: `${focusIdx2}.attributes.border-style`,
+      name: `${focusIdx}.attributes.border-style`,
       options: borderStyleOptions
     });
-  }, [focusIdx2]);
+  }, [focusIdx]);
 }
-function NavbarLinkPadding({ name: name2 }) {
+function NavbarLinkPadding({ name }) {
   return useMemo(() => {
     return /* @__PURE__ */ React__default.createElement(Stack$4, {
       vertical: true,
       spacing: "extraTight"
     }, /* @__PURE__ */ React__default.createElement(Padding, {
-      name: name2
+      name
     }));
-  }, [name2]);
+  }, [name]);
 }
 function BorderWidth() {
-  const { focusIdx: focusIdx2 } = useFocusIdx();
+  const { focusIdx } = useFocusIdx();
   return useMemo(() => {
     return /* @__PURE__ */ React__default.createElement(TextField, {
       label: "Width",
       quickchange: true,
-      name: `${focusIdx2}.attributes.border-width`
+      name: `${focusIdx}.attributes.border-width`
     });
-  }, [focusIdx2]);
+  }, [focusIdx]);
 }
 function Button() {
-  const { focusIdx: focusIdx2 } = useFocusIdx();
-  const { input } = useField(`${focusIdx2}.data.value.content`, {
+  const { focusIdx } = useFocusIdx();
+  const { input } = useField(`${focusIdx}.data.value.content`, {
     parse: (v) => v
   });
-  const { mergeTags: mergeTags2 } = useEditorProps();
+  const { mergeTags } = useEditorProps();
   return /* @__PURE__ */ React__default.createElement(AttributesPanelWrapper, null, /* @__PURE__ */ React__default.createElement(CollapseWrapper, {
     defaultActiveKey: ["-1", "0", "1", "2", "3"]
   }, /* @__PURE__ */ React__default.createElement(Collapse$1.Item, {
@@ -38295,7 +38295,7 @@ function Button() {
   }, /* @__PURE__ */ React__default.createElement(Space$1, {
     direction: "vertical"
   }, /* @__PURE__ */ React__default.createElement(TextField, {
-    label: /* @__PURE__ */ React__default.createElement(Space$1, null, /* @__PURE__ */ React__default.createElement("span", null, "Content"), mergeTags2 && /* @__PURE__ */ React__default.createElement(Popover$1, {
+    label: /* @__PURE__ */ React__default.createElement(Space$1, null, /* @__PURE__ */ React__default.createElement("span", null, "Content"), mergeTags && /* @__PURE__ */ React__default.createElement(Popover$1, {
       trigger: "click",
       content: /* @__PURE__ */ React__default.createElement(MergeTags$1, {
         value: input.value,
@@ -38307,7 +38307,7 @@ function Button() {
         iconName: "icon-merge-tags"
       })
     }))),
-    name: `${focusIdx2}.data.value.content`
+    name: `${focusIdx}.data.value.content`
   }), /* @__PURE__ */ React__default.createElement(Link, null))), /* @__PURE__ */ React__default.createElement(Collapse$1.Item, {
     name: "0",
     header: "Dimension"
@@ -38417,7 +38417,7 @@ function Divider() {
   }, /* @__PURE__ */ React__default.createElement(ClassName, null)))));
 }
 function Wrapper() {
-  const { focusIdx: focusIdx2 } = useFocusIdx();
+  const { focusIdx } = useFocusIdx();
   return /* @__PURE__ */ React__default.createElement(AttributesPanelWrapper, {
     style: { padding: 0 }
   }, /* @__PURE__ */ React__default.createElement(CollapseWrapper, {
@@ -38442,11 +38442,11 @@ function Wrapper() {
     spacing: "tight"
   }, /* @__PURE__ */ React__default.createElement(TextField, {
     label: "Border",
-    name: `${focusIdx2}.attributes.border`,
+    name: `${focusIdx}.attributes.border`,
     inline: true
   }), /* @__PURE__ */ React__default.createElement(TextField, {
     label: "Background border radius",
-    name: `${focusIdx2}.attributes.border-radius`,
+    name: `${focusIdx}.attributes.border-radius`,
     inline: true
   }))), /* @__PURE__ */ React__default.createElement(Collapse$1.Item, {
     name: "4",
@@ -38476,7 +38476,7 @@ function Spacer() {
   }, /* @__PURE__ */ React__default.createElement(ClassName, null)))));
 }
 function Raw() {
-  const { focusIdx: focusIdx2 } = useFocusIdx();
+  const { focusIdx } = useFocusIdx();
   const [visible, setVisible] = useState(false);
   return /* @__PURE__ */ React__default.createElement(AttributesPanelWrapper, {
     style: { padding: 20 },
@@ -38490,7 +38490,7 @@ function Raw() {
     }))
   }, /* @__PURE__ */ React__default.createElement(TextAreaField, {
     label: "",
-    name: `${focusIdx2}.data.value.content`,
+    name: `${focusIdx}.data.value.content`,
     rows: 5
   }), /* @__PURE__ */ React__default.createElement(HtmlEditor, {
     visible,
@@ -38522,7 +38522,7 @@ const alignOptions = [
   }
 ];
 function Accordion() {
-  const { focusIdx: focusIdx2 } = useFocusIdx();
+  const { focusIdx } = useFocusIdx();
   const { onUploadImage } = useEditorProps();
   return /* @__PURE__ */ React__default.createElement(AttributesPanelWrapper, null, /* @__PURE__ */ React__default.createElement(CollapseWrapper, {
     defaultActiveKey: ["0", "1", "2"]
@@ -38540,31 +38540,31 @@ function Accordion() {
     span: 11
   }, /* @__PURE__ */ React__default.createElement(InputWithUnitField, {
     label: "Icon width",
-    name: `${focusIdx2}.attributes.icon-width`
+    name: `${focusIdx}.attributes.icon-width`
   })), /* @__PURE__ */ React__default.createElement(Grid.Col, {
     offset: 1,
     span: 11
   }, /* @__PURE__ */ React__default.createElement(InputWithUnitField, {
     label: "Icon height",
-    name: `${focusIdx2}.attributes.icon-height`
+    name: `${focusIdx}.attributes.icon-height`
   }))), /* @__PURE__ */ React__default.createElement(Grid.Row, null, /* @__PURE__ */ React__default.createElement(Grid.Col, {
     span: 11
   }, /* @__PURE__ */ React__default.createElement(ImageUploaderField, {
     label: "Unwrapped icon",
-    name: `${focusIdx2}.attributes.icon-unwrapped-url`,
+    name: `${focusIdx}.attributes.icon-unwrapped-url`,
     uploadHandler: onUploadImage
   })), /* @__PURE__ */ React__default.createElement(Grid.Col, {
     offset: 1,
     span: 11
   }, /* @__PURE__ */ React__default.createElement(ImageUploaderField, {
     label: "Wrapped icon",
-    name: `${focusIdx2}.attributes.icon-wrapped-url`,
+    name: `${focusIdx}.attributes.icon-wrapped-url`,
     uploadHandler: onUploadImage
   }))), /* @__PURE__ */ React__default.createElement(Grid.Row, null, /* @__PURE__ */ React__default.createElement(Grid.Col, {
     span: 11
   }, /* @__PURE__ */ React__default.createElement(RadioGroupField, {
     label: "Icon position",
-    name: `${focusIdx2}.attributes.icon-position`,
+    name: `${focusIdx}.attributes.icon-position`,
     options: positionOptions
   })), /* @__PURE__ */ React__default.createElement(Grid.Col, {
     offset: 1,
@@ -38572,11 +38572,11 @@ function Accordion() {
   }, /* @__PURE__ */ React__default.createElement(SelectField, {
     style: { width: 120 },
     label: "Icon align",
-    name: `${focusIdx2}.attributes.icon-align`,
+    name: `${focusIdx}.attributes.icon-align`,
     options: alignOptions
   }))), /* @__PURE__ */ React__default.createElement(TextField, {
     label: "border",
-    name: `${focusIdx2}.attributes.border`
+    name: `${focusIdx}.attributes.border`
   }))), /* @__PURE__ */ React__default.createElement(Collapse$1.Item, {
     name: "4",
     header: "Extra"
@@ -38596,7 +38596,7 @@ function AccordionElement() {
   }, /* @__PURE__ */ React__default.createElement(Border, null), /* @__PURE__ */ React__default.createElement(BackgroundColor, null), /* @__PURE__ */ React__default.createElement(FontFamily, null)))));
 }
 function AccordionTitle() {
-  const { focusIdx: focusIdx2 } = useFocusIdx();
+  const { focusIdx } = useFocusIdx();
   return /* @__PURE__ */ React__default.createElement(AttributesPanelWrapper, null, /* @__PURE__ */ React__default.createElement(Collapse$1, {
     defaultActiveKey: ["0", "1", "2"]
   }, /* @__PURE__ */ React__default.createElement(Collapse$1.Item, {
@@ -38606,7 +38606,7 @@ function AccordionTitle() {
     direction: "vertical"
   }, /* @__PURE__ */ React__default.createElement(TextAreaField, {
     label: "Content",
-    name: `${focusIdx2}.data.value.content`
+    name: `${focusIdx}.data.value.content`
   }), /* @__PURE__ */ React__default.createElement(Grid.Row, null, /* @__PURE__ */ React__default.createElement(Grid.Col, {
     span: 11
   }, /* @__PURE__ */ React__default.createElement(Color, null)), /* @__PURE__ */ React__default.createElement(Grid.Col, {
@@ -38628,7 +38628,7 @@ function AccordionTitle() {
   })))));
 }
 function AccordionText() {
-  const { focusIdx: focusIdx2 } = useFocusIdx();
+  const { focusIdx } = useFocusIdx();
   return /* @__PURE__ */ React__default.createElement(AttributesPanelWrapper, null, /* @__PURE__ */ React__default.createElement(Collapse$1, {
     defaultActiveKey: ["0", "1", "2"]
   }, /* @__PURE__ */ React__default.createElement(Collapse$1.Item, {
@@ -38638,7 +38638,7 @@ function AccordionText() {
     direction: "vertical"
   }, /* @__PURE__ */ React__default.createElement(TextAreaField, {
     label: "Content",
-    name: `${focusIdx2}.data.value.content`,
+    name: `${focusIdx}.data.value.content`,
     autoSize: { minRows: 5 }
   }), /* @__PURE__ */ React__default.createElement(Grid.Row, null, /* @__PURE__ */ React__default.createElement(Grid.Col, {
     span: 11
@@ -38671,7 +38671,7 @@ const options$2 = [
   }
 ];
 function Carousel() {
-  const { focusIdx: focusIdx2 } = useFocusIdx();
+  const { focusIdx } = useFocusIdx();
   return /* @__PURE__ */ React__default.createElement(AttributesPanelWrapper, {
     style: { padding: 0 }
   }, /* @__PURE__ */ React__default.createElement(CollapseWrapper, {
@@ -38683,12 +38683,12 @@ function Carousel() {
     direction: "vertical"
   }, /* @__PURE__ */ React__default.createElement(InputWithUnitField, {
     label: "Thumbnail width",
-    name: `${focusIdx2}.attributes.tb-width`,
+    name: `${focusIdx}.attributes.tb-width`,
     quickchange: true,
     inline: true
   }), /* @__PURE__ */ React__default.createElement(RadioGroupField, {
     label: "Thumbnails",
-    name: `${focusIdx2}.attributes.thumbnails`,
+    name: `${focusIdx}.attributes.thumbnails`,
     options: options$2,
     inline: true
   }), /* @__PURE__ */ React__default.createElement(Align, {
@@ -38702,7 +38702,7 @@ function Carousel() {
     spacing: "tight"
   }, /* @__PURE__ */ React__default.createElement(EditTabField, {
     tabPosition: "top",
-    name: `${focusIdx2}.data.value.images`,
+    name: `${focusIdx}.data.value.images`,
     label: "",
     labelHidden: true,
     renderItem: (item2, index2) => /* @__PURE__ */ React__default.createElement(CarouselImage, {
@@ -38720,18 +38720,18 @@ function Carousel() {
     span: 11
   }, /* @__PURE__ */ React__default.createElement(TextField, {
     label: "Left icon",
-    name: `${focusIdx2}.attributes.left-icon`
+    name: `${focusIdx}.attributes.left-icon`
   })), /* @__PURE__ */ React__default.createElement(Grid.Col, {
     offset: 1,
     span: 11
   }, /* @__PURE__ */ React__default.createElement(TextField, {
     label: "Right icon",
-    name: `${focusIdx2}.attributes.right-icon`
+    name: `${focusIdx}.attributes.right-icon`
   }))), /* @__PURE__ */ React__default.createElement(Grid.Row, null, /* @__PURE__ */ React__default.createElement(Grid.Col, {
     span: 11
   }, /* @__PURE__ */ React__default.createElement(InputWithUnitField, {
     label: "Icon width",
-    name: `${focusIdx2}.attributes.icon-width`
+    name: `${focusIdx}.attributes.icon-width`
   })), /* @__PURE__ */ React__default.createElement(Grid.Col, {
     offset: 1,
     span: 11
@@ -38742,26 +38742,26 @@ function Carousel() {
     span: 11
   }, /* @__PURE__ */ React__default.createElement(ColorPickerField, {
     label: "Hovered border",
-    name: `${focusIdx2}.attributes.tb-hover-border-color`,
+    name: `${focusIdx}.attributes.tb-hover-border-color`,
     alignment: "center"
   })), /* @__PURE__ */ React__default.createElement(Grid.Col, {
     offset: 1,
     span: 11
   }, /* @__PURE__ */ React__default.createElement(ColorPickerField, {
     label: "Selected Border",
-    name: `${focusIdx2}.attributes.tb-selected-border-color`,
+    name: `${focusIdx}.attributes.tb-selected-border-color`,
     alignment: "center"
   }))), /* @__PURE__ */ React__default.createElement(Grid.Row, null, /* @__PURE__ */ React__default.createElement(Grid.Col, {
     span: 11
   }, /* @__PURE__ */ React__default.createElement(TextField, {
     label: "Border of the thumbnails",
-    name: `${focusIdx2}.attributes.tb-border`
+    name: `${focusIdx}.attributes.tb-border`
   })), /* @__PURE__ */ React__default.createElement(Grid.Col, {
     offset: 1,
     span: 11
   }, /* @__PURE__ */ React__default.createElement(TextField, {
     label: "Border radius of the thumbnails",
-    name: `${focusIdx2}.attributes.tb-border-radius`
+    name: `${focusIdx}.attributes.tb-border-radius`
   })))), /* @__PURE__ */ React__default.createElement(Collapse$1.Item, {
     name: "4",
     header: "Extra"
@@ -38773,14 +38773,14 @@ function CarouselImage({
   item: item2,
   index: index2
 }) {
-  const { focusIdx: focusIdx2 } = useFocusIdx();
+  const { focusIdx } = useFocusIdx();
   const { onUploadImage } = useEditorProps();
   return /* @__PURE__ */ React__default.createElement(Space$1, {
     direction: "vertical"
   }, /* @__PURE__ */ React__default.createElement(ImageUploaderField, {
     label: "Image",
     labelHidden: true,
-    name: `${focusIdx2}.data.value.images.[${index2}].src`,
+    name: `${focusIdx}.data.value.images.[${index2}].src`,
     helpText: "The image suffix should be .jpg, jpeg, png, gif, etc. Otherwise, the picture may not be displayed normally.",
     uploadHandler: onUploadImage
   }), /* @__PURE__ */ React__default.createElement(Grid.Row, null, /* @__PURE__ */ React__default.createElement(Grid.Col, {
@@ -38788,13 +38788,13 @@ function CarouselImage({
   }, /* @__PURE__ */ React__default.createElement(TextField, {
     prefix: /* @__PURE__ */ React__default.createElement(IconLink$1, null),
     label: "Url",
-    name: `${focusIdx2}.data.value.images.[${index2}].href`
+    name: `${focusIdx}.data.value.images.[${index2}].href`
   })), /* @__PURE__ */ React__default.createElement(Grid.Col, {
     offset: 1,
     span: 11
   }, /* @__PURE__ */ React__default.createElement(SelectField, {
     label: "Target",
-    name: `${focusIdx2}.data.value.images.[${index2}].target`,
+    name: `${focusIdx}.data.value.images.[${index2}].target`,
     options: [
       {
         value: "",
@@ -38807,7 +38807,7 @@ function CarouselImage({
     ]
   }))), /* @__PURE__ */ React__default.createElement(TextField, {
     label: "Title",
-    name: `${focusIdx2}.data.value.image.[${index2}].title`
+    name: `${focusIdx}.data.value.image.[${index2}].title`
   }));
 }
 const options$1 = [
@@ -38821,7 +38821,7 @@ const options$1 = [
   }
 ];
 function Hero() {
-  const { focusIdx: focusIdx2 } = useFocusIdx();
+  const { focusIdx } = useFocusIdx();
   const { onUploadImage } = useEditorProps();
   return /* @__PURE__ */ React__default.createElement(AttributesPanelWrapper, null, /* @__PURE__ */ React__default.createElement(CollapseWrapper, {
     defaultActiveKey: ["0", "1", "2"]
@@ -38832,7 +38832,7 @@ function Hero() {
     direction: "vertical"
   }, /* @__PURE__ */ React__default.createElement(RadioGroupField, {
     label: "Mode",
-    name: `${focusIdx2}.attributes.mode`,
+    name: `${focusIdx}.attributes.mode`,
     options: options$1
   }), /* @__PURE__ */ React__default.createElement(Grid.Row, null, /* @__PURE__ */ React__default.createElement(Grid.Col, {
     span: 11
@@ -38846,31 +38846,31 @@ function Hero() {
     direction: "vertical"
   }, /* @__PURE__ */ React__default.createElement(ImageUploaderField, {
     label: "src",
-    name: `${focusIdx2}.attributes.background-url`,
+    name: `${focusIdx}.attributes.background-url`,
     helpText: "The image suffix should be .jpg, jpeg, png, gif, etc. Otherwise, the picture may not be displayed normally.",
     uploadHandler: onUploadImage
   }), /* @__PURE__ */ React__default.createElement(Grid.Row, null, /* @__PURE__ */ React__default.createElement(Grid.Col, {
     span: 11
   }, /* @__PURE__ */ React__default.createElement(InputWithUnitField, {
     label: "Background width",
-    name: `${focusIdx2}.attributes.background-width`
+    name: `${focusIdx}.attributes.background-width`
   })), /* @__PURE__ */ React__default.createElement(Grid.Col, {
     offset: 1,
     span: 11
   }, /* @__PURE__ */ React__default.createElement(InputWithUnitField, {
     label: "Background height",
-    name: `${focusIdx2}.attributes.background-height`
+    name: `${focusIdx}.attributes.background-height`
   }))), /* @__PURE__ */ React__default.createElement(Grid.Row, null, /* @__PURE__ */ React__default.createElement(Grid.Col, {
     span: 11
   }, /* @__PURE__ */ React__default.createElement(TextField, {
     label: "Background position",
-    name: `${focusIdx2}.attributes.background-position`
+    name: `${focusIdx}.attributes.background-position`
   })), /* @__PURE__ */ React__default.createElement(Grid.Col, {
     offset: 1,
     span: 11
   }, /* @__PURE__ */ React__default.createElement(InputWithUnitField, {
     label: "Border radius",
-    name: `${focusIdx2}.attributes.border-radius`,
+    name: `${focusIdx}.attributes.border-radius`,
     unitOptions: "percent"
   })), /* @__PURE__ */ React__default.createElement(Grid.Col, {
     span: 11
@@ -38882,7 +38882,7 @@ function Hero() {
   }, /* @__PURE__ */ React__default.createElement(ClassName, null)))));
 }
 function Navbar() {
-  const { focusIdx: focusIdx2 } = useFocusIdx();
+  const { focusIdx } = useFocusIdx();
   return /* @__PURE__ */ React__default.createElement(AttributesPanelWrapper, {
     style: { padding: 0 }
   }, /* @__PURE__ */ React__default.createElement(CollapseWrapper, {
@@ -38902,7 +38902,7 @@ function Navbar() {
     style: { width: "100%" }
   }, /* @__PURE__ */ React__default.createElement(EditTabField, {
     tabPosition: "top",
-    name: `${focusIdx2}.data.value.links`,
+    name: `${focusIdx}.data.value.links`,
     label: "Links",
     labelHidden: true,
     renderItem: (item2, index2) => /* @__PURE__ */ React__default.createElement(NavbarLink, {
@@ -38927,7 +38927,7 @@ function NavbarLink({
   item: item2,
   index: index2
 }) {
-  const { focusIdx: focusIdx2 } = useFocusIdx();
+  const { focusIdx } = useFocusIdx();
   return /* @__PURE__ */ React__default.createElement("div", {
     className: "NavbarLink"
   }, /* @__PURE__ */ React__default.createElement(Space$1, {
@@ -38937,65 +38937,65 @@ function NavbarLink({
     span: 11
   }, /* @__PURE__ */ React__default.createElement(TextField, {
     label: "Content",
-    name: `${focusIdx2}.data.value.links.[${index2}].content`
+    name: `${focusIdx}.data.value.links.[${index2}].content`
   })), /* @__PURE__ */ React__default.createElement(Grid.Col, {
     offset: 1,
     span: 11
   }, /* @__PURE__ */ React__default.createElement(ColorPickerField, {
     label: "Color",
-    name: `${focusIdx2}.data.value.links.[${index2}].color`,
+    name: `${focusIdx}.data.value.links.[${index2}].color`,
     alignment: "center"
   }))), /* @__PURE__ */ React__default.createElement(Grid.Row, null, /* @__PURE__ */ React__default.createElement(Grid.Col, {
     span: 11
   }, /* @__PURE__ */ React__default.createElement(FontFamily, {
-    name: `${focusIdx2}.data.value.links.[${index2}].font-family`
+    name: `${focusIdx}.data.value.links.[${index2}].font-family`
   })), /* @__PURE__ */ React__default.createElement(Grid.Col, {
     offset: 1,
     span: 11
   }, /* @__PURE__ */ React__default.createElement(TextField, {
     label: "Font size",
     quickchange: true,
-    name: `${focusIdx2}.data.value.links.[${index2}].font-size`
+    name: `${focusIdx}.data.value.links.[${index2}].font-size`
   }))), /* @__PURE__ */ React__default.createElement(Grid.Row, null, /* @__PURE__ */ React__default.createElement(Grid.Col, {
     span: 11
   }, /* @__PURE__ */ React__default.createElement(LineHeight, {
-    name: `${focusIdx2}.data.value.links.[${index2}].line-height`
+    name: `${focusIdx}.data.value.links.[${index2}].line-height`
   })), /* @__PURE__ */ React__default.createElement(Grid.Col, {
     offset: 1,
     span: 11
   }, /* @__PURE__ */ React__default.createElement(LetterSpacing, {
-    name: `${focusIdx2}.data.value.links.[${index2}].letter-spacing`
+    name: `${focusIdx}.data.value.links.[${index2}].letter-spacing`
   }))), /* @__PURE__ */ React__default.createElement(Grid.Row, null, /* @__PURE__ */ React__default.createElement(Grid.Col, {
     span: 11
   }, /* @__PURE__ */ React__default.createElement(TextDecoration, {
-    name: `${focusIdx2}.data.value.links.[${index2}].text-decoration`
+    name: `${focusIdx}.data.value.links.[${index2}].text-decoration`
   })), /* @__PURE__ */ React__default.createElement(Grid.Col, {
     offset: 1,
     span: 11
   }, /* @__PURE__ */ React__default.createElement(FontWeight, {
-    name: `${focusIdx2}.data.value.links.[${index2}].font-weight`
+    name: `${focusIdx}.data.value.links.[${index2}].font-weight`
   }))), /* @__PURE__ */ React__default.createElement(Grid.Row, null, /* @__PURE__ */ React__default.createElement(Grid.Col, {
     span: 11
   }, /* @__PURE__ */ React__default.createElement(TextTransform, {
-    name: `${focusIdx2}.data.value.links.[${index2}].text-transform`
+    name: `${focusIdx}.data.value.links.[${index2}].text-transform`
   })), /* @__PURE__ */ React__default.createElement(Grid.Col, {
     offset: 1,
     span: 11
   })), /* @__PURE__ */ React__default.createElement(FontStyle, {
-    name: `${focusIdx2}.data.value.links.[${index2}].font-style`
+    name: `${focusIdx}.data.value.links.[${index2}].font-style`
   }), /* @__PURE__ */ React__default.createElement(Grid.Row, null, /* @__PURE__ */ React__default.createElement(Grid.Col, {
     span: 11
   }, /* @__PURE__ */ React__default.createElement(TextField, {
     prefix: /* @__PURE__ */ React__default.createElement(IconLink$1, null),
     label: /* @__PURE__ */ React__default.createElement("span", null, "Url"),
-    name: `${focusIdx2}.data.value.links.[${index2}].href`
+    name: `${focusIdx}.data.value.links.[${index2}].href`
   })), /* @__PURE__ */ React__default.createElement(Grid.Col, {
     offset: 1,
     span: 11
   }, /* @__PURE__ */ React__default.createElement(SelectField, {
     style: { minWidth: 65 },
     label: "Target",
-    name: `${focusIdx2}.data.value.links.[${index2}].target`,
+    name: `${focusIdx}.data.value.links.[${index2}].target`,
     options: [
       {
         value: "_blank",
@@ -39008,7 +39008,7 @@ function NavbarLink({
     ]
   }))), /* @__PURE__ */ React__default.createElement(NavbarLinkPadding, {
     key: index2,
-    name: `${focusIdx2}.data.value.links.[${index2}].padding`
+    name: `${focusIdx}.data.value.links.[${index2}].padding`
   }), /* @__PURE__ */ React__default.createElement("div", null)));
 }
 const options = [
@@ -39022,9 +39022,9 @@ const options = [
   }
 ];
 function Social() {
-  const { focusIdx: focusIdx2 } = useFocusIdx();
-  const { focusBlock: focusBlock2 } = useBlock();
-  const value = focusBlock2 == null ? void 0 : focusBlock2.data.value;
+  const { focusIdx } = useFocusIdx();
+  const { focusBlock } = useBlock();
+  const value = focusBlock == null ? void 0 : focusBlock.data.value;
   if (!value)
     return null;
   return /* @__PURE__ */ React__default.createElement(AttributesPanelWrapper, {
@@ -39038,7 +39038,7 @@ function Social() {
     direction: "vertical"
   }, /* @__PURE__ */ React__default.createElement(RadioGroupField, {
     label: "Mode",
-    name: `${focusIdx2}.attributes.mode`,
+    name: `${focusIdx}.attributes.mode`,
     options
   }), /* @__PURE__ */ React__default.createElement(Align, null))), /* @__PURE__ */ React__default.createElement(Collapse$1.Item, {
     name: "3",
@@ -39073,7 +39073,7 @@ function Social() {
     contentStyle: { padding: 10 }
   }, /* @__PURE__ */ React__default.createElement(EditGridTabField, {
     tabPosition: "top",
-    name: `${focusIdx2}.data.value.elements`,
+    name: `${focusIdx}.data.value.elements`,
     label: "",
     labelHidden: true,
     renderItem: (item2, index2) => /* @__PURE__ */ React__default.createElement(SocialElement, {
@@ -39090,13 +39090,13 @@ function Social() {
     span: 11
   }, /* @__PURE__ */ React__default.createElement(InputWithUnitField, {
     label: "Icon width",
-    name: `${focusIdx2}.attributes.icon-size`
+    name: `${focusIdx}.attributes.icon-size`
   })), /* @__PURE__ */ React__default.createElement(Grid.Col, {
     offset: 1,
     span: 11
   }, /* @__PURE__ */ React__default.createElement(TextField, {
     label: "Border radius",
-    name: `${focusIdx2}.attributes.border-radius`
+    name: `${focusIdx}.attributes.border-radius`
   }))), /* @__PURE__ */ React__default.createElement(Padding, null), /* @__PURE__ */ React__default.createElement(Padding, {
     attributeName: "inner-padding",
     title: "Icon padding"
@@ -39113,7 +39113,7 @@ function Social() {
 function SocialElement({
   index: index2
 }) {
-  const { focusIdx: focusIdx2 } = useFocusIdx();
+  const { focusIdx } = useFocusIdx();
   const { onUploadImage, socialIcons } = useEditorProps();
   const autoCompleteOptions = useMemo(() => {
     if (!socialIcons)
@@ -39131,13 +39131,13 @@ function SocialElement({
     label: "Image",
     autoCompleteOptions,
     labelHidden: true,
-    name: `${focusIdx2}.data.value.elements.[${index2}].src`,
+    name: `${focusIdx}.data.value.elements.[${index2}].src`,
     uploadHandler: onUploadImage
   }), /* @__PURE__ */ React__default.createElement(Grid.Row, null, /* @__PURE__ */ React__default.createElement(Grid.Col, {
     span: 11
   }, /* @__PURE__ */ React__default.createElement(TextField, {
     label: "Content",
-    name: `${focusIdx2}.data.value.elements.[${index2}].content`,
+    name: `${focusIdx}.data.value.elements.[${index2}].content`,
     quickchange: true
   })), /* @__PURE__ */ React__default.createElement(Grid.Col, {
     offset: 1,
@@ -39145,7 +39145,7 @@ function SocialElement({
   }, /* @__PURE__ */ React__default.createElement(TextField, {
     prefix: /* @__PURE__ */ React__default.createElement(IconLink$1, null),
     label: "Link",
-    name: `${focusIdx2}.data.value.elements.[${index2}].href`
+    name: `${focusIdx}.data.value.elements.[${index2}].href`
   }))));
 }
 function Table() {
@@ -39215,12 +39215,12 @@ const blocks = {
 };
 class BlockAttributeConfigurationManager {
   static add(componentMap) {
-    Object.keys(componentMap).forEach((name2) => {
-      this.map[name2] = componentMap[name2];
+    Object.keys(componentMap).forEach((name) => {
+      this.map[name] = componentMap[name];
     });
   }
-  static get(name2) {
-    return this.map[name2];
+  static get(name) {
+    return this.map[name];
   }
   static getMap() {
     return this.map;
@@ -39266,15 +39266,15 @@ const SelectionRangeProvider = (props) => {
   }, [props.children, value]);
 };
 function AttributePanel() {
-  const { values: values2, focusBlock: focusBlock2 } = useBlock();
+  const { values: values2, focusBlock } = useBlock();
   const { initialized } = useEditorContext();
-  const { focusIdx: focusIdx2 } = useFocusIdx();
-  const Com = focusBlock2 && BlockAttributeConfigurationManager.get(focusBlock2.type);
+  const { focusIdx } = useFocusIdx();
+  const Com = focusBlock && BlockAttributeConfigurationManager.get(focusBlock.type);
   const shadowRoot = getShadowRoot();
   if (!initialized)
     return null;
   return /* @__PURE__ */ React__default.createElement(SelectionRangeProvider, null, /* @__PURE__ */ React__default.createElement(PresetColorsProvider, null, Com ? /* @__PURE__ */ React__default.createElement(Com, {
-    key: focusIdx2
+    key: focusIdx
   }) : /* @__PURE__ */ React__default.createElement("div", {
     style: { marginTop: 200, padding: "0 50px" }
   }, /* @__PURE__ */ React__default.createElement(TextStyle, {
@@ -39282,7 +39282,7 @@ function AttributePanel() {
   }, t("No matching components"))), /* @__PURE__ */ React__default.createElement("div", {
     style: { position: "absolute" }
   }, /* @__PURE__ */ React__default.createElement(RichTextField, {
-    idx: focusIdx2
+    idx: focusIdx
   })), shadowRoot && ReactDOM.createPortal(/* @__PURE__ */ React__default.createElement("style", null, `
               .email-block [contentEditable="true"],
               .email-block [contentEditable="true"] * {
@@ -39417,7 +39417,7 @@ function IconFontColor({ selectionRange, execCommand, getPopoverMountNode }) {
 }
 function BasicTools() {
   const { copyBlock, removeBlock } = useBlock();
-  const { focusIdx: focusIdx2, setFocusIdx } = useFocusIdx();
+  const { focusIdx, setFocusIdx } = useFocusIdx();
   const { modal, setModalVisible } = useAddToCollection();
   const { onAddCollection } = useEditorProps();
   const handleAddToCollection = () => {
@@ -39430,13 +39430,13 @@ function BasicTools() {
     if (document.activeElement instanceof HTMLElement) {
       document.activeElement.blur();
     }
-    copyBlock(focusIdx2);
+    copyBlock(focusIdx);
   };
   const handleDelete = () => {
     if (document.activeElement instanceof HTMLElement) {
       document.activeElement.blur();
     }
-    removeBlock(focusIdx2);
+    removeBlock(focusIdx);
   };
   return /* @__PURE__ */ React__default.createElement("div", {
     style: { marginRight: 40 }
@@ -39717,7 +39717,7 @@ function FontSize(props) {
   }));
 }
 function Tools(props) {
-  const { mergeTags: mergeTags2, enabledMergeTagsBadge, disableBlockOptions = false } = useEditorProps();
+  const { mergeTags, enabledMergeTagsBadge, disableBlockOptions = false } = useEditorProps();
   const { focusBlockNode } = useFocusBlockLayout();
   const { selectionRange, restoreRange, setRangeByElement } = useSelectionRange();
   const execCommand = useCallback((cmd, val) => {
@@ -39793,7 +39793,7 @@ function Tools(props) {
       display: "flex",
       alignItems: "center"
     }
-  }, !disableBlockOptions && /* @__PURE__ */ React__default.createElement(BasicTools, null), mergeTags2 && /* @__PURE__ */ React__default.createElement(MergeTags, {
+  }, !disableBlockOptions && /* @__PURE__ */ React__default.createElement(BasicTools, null), mergeTags && /* @__PURE__ */ React__default.createElement(MergeTags, {
     execCommand,
     getPopupContainer: getPopoverMountNode
   }), /* @__PURE__ */ React__default.createElement("div", {
@@ -40401,12 +40401,12 @@ function getBlockTitle(blockData, isFromContent = true) {
   return blockName;
 }
 function BlockLayer(props) {
-  const { pageData: pageData2 } = useEditorContext();
+  const { pageData } = useEditorContext();
   const { disableBlockOptions } = useEditorProps();
   const { renderTitle: propsRenderTitle } = props;
-  const { focusIdx: focusIdx2, setFocusIdx } = useFocusIdx();
+  const { focusIdx, setFocusIdx } = useFocusIdx();
   const { setHoverIdx, setIsDragging, setDirection } = useHoverIdx();
-  const { moveBlock, setValueByIdx: setValueByIdx2, copyBlock, removeBlock, values: values2 } = useBlock();
+  const { moveBlock, setValueByIdx, copyBlock, removeBlock, values: values2 } = useBlock();
   const { setBlockLayerRef, allowDrop, removeHightLightClassName } = useAvatarWrapperDrop();
   const valueRef = useRefState(values2);
   const [contextMenuData, setContextMenuData] = useState(null);
@@ -40415,9 +40415,9 @@ function BlockLayer(props) {
     const blockData = lodash.exports.get(valueRef.current, id);
     if (blockData) {
       blockData.data.hidden = !Boolean(blockData.data.hidden);
-      setValueByIdx2(id, blockData);
+      setValueByIdx(id, blockData);
     }
-  }, [setValueByIdx2, valueRef]);
+  }, [setValueByIdx, valueRef]);
   const renderTitle = useCallback((data) => {
     const isPage = data.type === BasicType.PAGE || data.type === BasicType.POD_CUSTOM_PAGE;
     const title2 = propsRenderTitle ? propsRenderTitle(data) : getBlockTitle(data);
@@ -40448,7 +40448,7 @@ function BlockLayer(props) {
     })));
   }, [onToggleVisible, propsRenderTitle]);
   const treeData = useMemo(() => {
-    const copyData = lodash.exports.cloneDeep(pageData2);
+    const copyData = lodash.exports.cloneDeep(pageData);
     const loop = (item2, id, parent2) => {
       item2.id = id;
       item2.parent = parent2;
@@ -40456,7 +40456,7 @@ function BlockLayer(props) {
     };
     loop(copyData, getPageIdx(), null);
     return [copyData];
-  }, [pageData2]);
+  }, [pageData]);
   const onSelect = useCallback((selectedId) => {
     setFocusIdx(selectedId);
     setTimeout(() => {
@@ -40520,22 +40520,22 @@ function BlockLayer(props) {
     };
   })(), [allowDrop, removeHightLightClassName, setDirection, setHoverIdx]);
   const selectedKeys = useMemo(() => {
-    if (!focusIdx2)
+    if (!focusIdx)
       return [];
-    return [focusIdx2];
-  }, [focusIdx2]);
+    return [focusIdx];
+  }, [focusIdx]);
   const expandedKeys = useMemo(() => {
-    if (!focusIdx2)
+    if (!focusIdx)
       return [];
-    let currentIdx = getParentIdx(focusIdx2);
+    let currentIdx = getParentIdx(focusIdx);
     const keys2 = [];
     while (currentIdx) {
       keys2.push(currentIdx);
       currentIdx = getParentIdx(currentIdx);
     }
     return keys2;
-  }, [focusIdx2]);
-  const hasFocus = Boolean(focusIdx2);
+  }, [focusIdx]);
+  const hasFocus = Boolean(focusIdx);
   if (!hasFocus)
     return null;
   return /* @__PURE__ */ React__default.createElement("div", __spreadValues({
@@ -40583,8 +40583,8 @@ class BlockMarketManager {
   static notify() {
     this.subscriptHandles.forEach((fn) => fn(this.category));
   }
-  static getCategory(name2) {
-    return this.category.find((item2) => item2.name === name2);
+  static getCategory(name) {
+    return this.category.find((item2) => item2.name === name);
   }
   static getCategories() {
     return this.category;
@@ -40599,13 +40599,13 @@ class BlockMarketManager {
     });
     this.notify();
   }
-  static addCategory(name2, title2, blocks2) {
-    const index2 = this.category.findIndex((item2) => item2.name === name2);
+  static addCategory(name, title2, blocks2) {
+    const index2 = this.category.findIndex((item2) => item2.name === name);
     if (index2 !== -1) {
       this.category.splice(index2, 1);
     }
     this.category.push({
-      name: name2,
+      name,
       title: title2,
       blocks: blocks2
     });
@@ -40617,8 +40617,8 @@ class BlockMarketManager {
     });
     this.notify();
   }
-  static removeCategory(name2) {
-    this.category = this.category.filter((item2) => item2.name !== name2);
+  static removeCategory(name) {
+    this.category = this.category.filter((item2) => item2.name !== name);
     this.notify();
   }
 }
@@ -40783,8 +40783,8 @@ const defaultImagesMap = {
   IMAGE_71: "https://easy-email-m-ryan.vercel.app/images/53277265-8e54-43d0-b9d0-d34cd1639861-adb7a48a-8382-43a1-ad59-7c84764a3b21.png"
 };
 ImageManager.add(defaultImagesMap);
-function getImg(name2) {
-  return ImageManager.get(name2);
+function getImg(name) {
+  return ImageManager.get(name);
 }
 function Picture(props) {
   var _a, _b;
@@ -42764,17 +42764,17 @@ const BlocksPanel = (props) => {
 const BlockPanelItem = React__default.memo((props) => {
   return /* @__PURE__ */ React__default.createElement(Tabs$1, {
     tabPosition: "left"
-  }, props.category.blocks.map((block2, index2) => {
+  }, props.category.blocks.map((block, index2) => {
     return /* @__PURE__ */ React__default.createElement(Tabs$1.TabPane, {
       style: { padding: 0, height: 500 },
-      key: block2.title,
+      key: block.title,
       title: /* @__PURE__ */ React__default.createElement(Stack$4, {
         alignment: "center",
         spacing: "extraTight"
       }, /* @__PURE__ */ React__default.createElement("div", {
         className: styles$6.blockItem
-      }, block2.title), block2.description && /* @__PURE__ */ React__default.createElement(Help, {
-        title: block2.description
+      }, block.title), block.description && /* @__PURE__ */ React__default.createElement(Help, {
+        title: block.description
       }))
     }, /* @__PURE__ */ React__default.createElement("div", {
       className: "small-scrollbar",
@@ -42785,17 +42785,17 @@ const BlockPanelItem = React__default.memo((props) => {
         overflowX: "hidden",
         padding: "24px 48px 24px 24px"
       }
-    }, block2.component && /* @__PURE__ */ React__default.createElement(block2.component, null)));
+    }, block.component && /* @__PURE__ */ React__default.createElement(block.component, null)));
   }));
 });
 function DragIcon(props) {
-  const block2 = BlockManager.getBlockByType(props.type);
+  const block = BlockManager.getBlockByType(props.type);
   return /* @__PURE__ */ React__default.createElement(BlockAvatarWrapper, {
     type: props.type,
     payload: props.payload
   }, /* @__PURE__ */ React__default.createElement(Button$4, {
     type: "text",
-    title: block2 == null ? void 0 : block2.name,
+    title: block == null ? void 0 : block.name,
     icon: /* @__PURE__ */ React__default.createElement(IconFont, {
       iconName: getIconNameByBlockType(props.type),
       style: {
@@ -42889,7 +42889,7 @@ function ShortcutToolbar() {
   }));
 }
 function SourceCodePanel() {
-  const { setValueByIdx, focusBlock, values } = useBlock();
+  const { setValueByIdx, focusBlock, values: values2 } = useBlock();
   const { focusIdx } = useFocusIdx();
   const [mjmlText, setMjmlText] = useState("");
   const { pageData } = useEditorContext();
@@ -42901,24 +42901,24 @@ function SourceCodePanel() {
   }, [focusBlock]);
   const onChangeCode = useCallback((event) => {
     try {
-      const parseValue = JSON.parse(JSON.stringify(eval("(" + event.target.value + ")")));
-      const block = BlockManager.getBlockByType(parseValue.type);
+      const parseValue2 = JSON.parse(event.target.value);
+      const block = BlockManager.getBlockByType(parseValue2.type);
       if (!block) {
         throw new Error("Invalid content");
       }
-      if (!parseValue.data || !parseValue.data.value || !parseValue.attributes || !Array.isArray(parseValue.children)) {
+      if (!parseValue2.data || !parseValue2.data.value || !parseValue2.attributes || !Array.isArray(parseValue2.children)) {
         throw new Error("Invalid content");
       }
-      setValueByIdx(focusIdx, parseValue);
+      setValueByIdx(focusIdx, parseValue2);
     } catch (error2) {
       Message$1.error((error2 == null ? void 0 : error2.message) || error2);
     }
   }, [focusIdx, setValueByIdx]);
-  const onMjmlChange = useCallback((event2) => {
+  const onMjmlChange = useCallback((event) => {
     try {
-      const parseValue2 = MjmlToJson(event2.target.value);
+      const parseValue2 = MjmlToJson(event.target.value);
       if (parseValue2.type !== BasicType.PAGE) {
-        const parentBlock = getParentByIdx(values, focusIdx);
+        const parentBlock = getParentByIdx(values2, focusIdx);
         const parseBlock = BlockManager.getBlockByType(parseValue2.type);
         if (!(parseBlock == null ? void 0 : parseBlock.validParentType.includes(parentBlock == null ? void 0 : parentBlock.type))) {
           throw new Error("Invalid content");
@@ -42930,7 +42930,7 @@ function SourceCodePanel() {
     } catch (error2) {
       Message$1.error("Invalid content");
     }
-  }, [focusIdx, setValueByIdx, values]);
+  }, [focusIdx, setValueByIdx, values2]);
   const onChangeMjmlText = useCallback((value) => {
     setMjmlText(value);
   }, []);
@@ -42967,13 +42967,13 @@ function SourceCodePanel() {
   })));
 }
 function Toolbar(props) {
-  const { moveBlock, copyBlock, removeBlock, focusBlock: focusBlock2 } = useBlock();
-  const { focusIdx: focusIdx2, setFocusIdx } = useFocusIdx();
+  const { moveBlock, copyBlock, removeBlock, focusBlock } = useBlock();
+  const { focusIdx, setFocusIdx } = useFocusIdx();
   const { modal, setModalVisible } = useAddToCollection();
   const editorProps = useEditorProps();
   const { disableBlockOptions = false } = props;
-  const isPage = (focusBlock2 == null ? void 0 : focusBlock2.type) === BasicType.PAGE;
-  const isText = isTextBlock(focusBlock2 == null ? void 0 : focusBlock2.type);
+  const isPage = (focusBlock == null ? void 0 : focusBlock.type) === BasicType.PAGE;
+  const isText = isTextBlock(focusBlock == null ? void 0 : focusBlock.type);
   const handleAddToCollection = () => {
     if (document.activeElement instanceof HTMLElement) {
       document.activeElement.blur();
@@ -42984,13 +42984,13 @@ function Toolbar(props) {
     if (document.activeElement instanceof HTMLElement) {
       document.activeElement.blur();
     }
-    copyBlock(focusIdx2);
+    copyBlock(focusIdx);
   };
   const handleDelete = () => {
     if (document.activeElement instanceof HTMLElement) {
       document.activeElement.blur();
     }
-    removeBlock(focusIdx2);
+    removeBlock(focusIdx);
   };
   if (isText)
     return null;
@@ -43021,7 +43021,7 @@ function Toolbar(props) {
       maxWidth: 300,
       overflow: "hidden"
     }
-  }, focusBlock2 && getBlockTitle(focusBlock2, false)), !disableBlockOptions && !editorProps.disableBlockOptions && /* @__PURE__ */ React__default.createElement("div", {
+  }, focusBlock && getBlockTitle(focusBlock, false)), !disableBlockOptions && !editorProps.disableBlockOptions && /* @__PURE__ */ React__default.createElement("div", {
     onClick: (e) => {
       e.stopPropagation();
     },
@@ -43064,12 +43064,12 @@ function ToolItem(props) {
   });
 }
 function FocusTooltip() {
-  const { focusBlock: focusBlock2 } = useBlock();
-  const { focusIdx: focusIdx2 } = useFocusIdx();
+  const { focusBlock } = useBlock();
+  const { focusIdx } = useFocusIdx();
   const { focusBlockNode } = useFocusBlockLayout();
-  const isPage = (focusBlock2 == null ? void 0 : focusBlock2.type) === BasicType.PAGE;
+  const isPage = (focusBlock == null ? void 0 : focusBlock.type) === BasicType.PAGE;
   const editorProps = useEditorProps();
-  if (!focusBlockNode || !focusBlock2)
+  if (!focusBlockNode || !focusBlock)
     return null;
   return /* @__PURE__ */ React__default.createElement(React__default.Fragment, null, createPortal(/* @__PURE__ */ React__default.createElement("div", {
     id: "easy-email-extensions-InteractivePrompt-FocusTooltip",
@@ -43087,7 +43087,7 @@ function FocusTooltip() {
                   position: relative;
                 }
 
-            `), !editorProps.disableBlockOptions && !focusBlock2.disableBlockOptions && /* @__PURE__ */ React__default.createElement("div", {
+            `), !editorProps.disableBlockOptions && !focusBlock.disableBlockOptions && /* @__PURE__ */ React__default.createElement("div", {
     style: {
       position: "absolute",
       zIndex: 9999,
@@ -43096,8 +43096,8 @@ function FocusTooltip() {
       display: isPage ? "none" : void 0
     }
   }, /* @__PURE__ */ React__default.createElement(BlockAvatarWrapper, {
-    idx: focusIdx2,
-    type: focusBlock2.type,
+    idx: focusIdx,
+    type: focusBlock.type,
     action: "move"
   }, /* @__PURE__ */ React__default.createElement("div", {
     style: {
@@ -43141,7 +43141,7 @@ function FocusTooltip() {
       height: "100%"
     }
   }, /* @__PURE__ */ React__default.createElement(Toolbar, {
-    disableBlockOptions: focusBlock2.disableBlockOptions
+    disableBlockOptions: focusBlock.disableBlockOptions
   }))), focusBlockNode));
 }
 function awaitForElement(idx) {
@@ -43172,7 +43172,7 @@ function awaitForElement(idx) {
 function HoverTooltip() {
   const { hoverIdx, direction, isDragging } = useHoverIdx();
   const lazyHoverIdx = useLazyState(hoverIdx, 60);
-  const { focusIdx: focusIdx2 } = useFocusIdx();
+  const { focusIdx } = useFocusIdx();
   const [isTop, setIsTop] = useState(false);
   const { initialized } = useEditorContext();
   const [blockNode, setBlockNode] = useState(null);
@@ -43202,12 +43202,12 @@ function HoverTooltip() {
       setBlockNode(null);
     }
   }, [lazyHoverIdx, initialized]);
-  const block2 = useMemo(() => {
+  const block = useMemo(() => {
     return blockNode ? BlockManager.getBlockByType(getNodeTypeFromClassName(blockNode.classList)) : null;
   }, [blockNode]);
-  if (focusIdx2 === hoverIdx && !isDragging)
+  if (focusIdx === hoverIdx && !isDragging)
     return null;
-  if (!block2 || !blockNode)
+  if (!block || !blockNode)
     return null;
   return /* @__PURE__ */ React__default.createElement(React__default.Fragment, null, createPortal(/* @__PURE__ */ React__default.createElement("div", {
     id: "easy-email-extensions-InteractivePrompt-HoverTooltip",
@@ -43223,7 +43223,7 @@ function HoverTooltip() {
   }, /* @__PURE__ */ React__default.createElement(TipNode, {
     type: isDragging ? "drag" : "hover",
     lineWidth: 1,
-    title: block2.name,
+    title: block.name,
     direction: isTop && direction === "top" ? "noEnoughTop" : direction,
     isDragging
   })), blockNode));
@@ -43582,7 +43582,7 @@ const removeAllActiveBadge = () => {
 function MergeTagBadgePrompt() {
   const { initialized } = useEditorContext();
   const popoverRef = useRef(null);
-  const { onChangeMergeTag, mergeTags: mergeTags2 } = useEditorProps();
+  const { onChangeMergeTag, mergeTags } = useEditorProps();
   const [text, setText] = useState("");
   const { setRangeByElement } = useSelectionRange();
   const root2 = initialized && getShadowRoot();
@@ -43629,7 +43629,7 @@ function MergeTagBadgePrompt() {
           focusMergeTag(target22);
           return;
         }
-        setText(lodash.exports.get(mergeTags2, namePath, ""));
+        setText(lodash.exports.get(mergeTags, namePath, ""));
         setTarget(target22);
       } else {
         if ((_a = popoverRef.current) == null ? void 0 : _a.contains(e.target))
@@ -43641,7 +43641,7 @@ function MergeTagBadgePrompt() {
     return () => {
       root2.removeEventListener("click", onClick2);
     };
-  }, [focusMergeTag, mergeTags2, onChangeMergeTag, root2]);
+  }, [focusMergeTag, mergeTags, onChangeMergeTag, root2]);
   const onChange = useCallback((ev) => {
     setText(ev.target.value);
   }, []);
@@ -43867,7 +43867,7 @@ function BlockItem({
   title: title2,
   filterType
 }) {
-  const block2 = BlockManager.getBlockByType(type);
+  const block = BlockManager.getBlockByType(type);
   return /* @__PURE__ */ React__default.createElement("div", {
     className: styles$2.blockItem
   }, /* @__PURE__ */ React__default.createElement(BlockAvatarWrapper, {
@@ -43880,7 +43880,7 @@ function BlockItem({
     iconName: getIconNameByBlockType(type)
   }), /* @__PURE__ */ React__default.createElement(Typography$1.Text, {
     style: { marginTop: 10, wordBreak: "normal" }
-  }, title2 || (block2 == null ? void 0 : block2.name)))));
+  }, title2 || (block == null ? void 0 : block.name)))));
 }
 function LayoutItem({
   columns,
@@ -44001,21 +44001,21 @@ var OverlayScrollbars$1 = { exports: {} };
       return {
         _cssPrefixes: cssPrefixes,
         _jsPrefixes: jsPrefixes,
-        _cssProperty: function(name2) {
-          var result = cssCache[name2];
-          if (cssCache[LEXICON.hOP](name2))
+        _cssProperty: function(name) {
+          var result = cssCache[name];
+          if (cssCache[LEXICON.hOP](name))
             return result;
-          var uppercasedName = firstLetterToUpper(name2);
+          var uppercasedName = firstLetterToUpper(name);
           var elmStyle = document2.createElement("div")[LEXICON.s];
           var resultPossibilities;
-          var i2 = 0;
+          var i = 0;
           var v;
           var currVendorWithoutDashes;
-          for (; i2 < cssPrefixes.length; i2++) {
-            currVendorWithoutDashes = cssPrefixes[i2].replace(/-/g, "");
+          for (; i < cssPrefixes.length; i++) {
+            currVendorWithoutDashes = cssPrefixes[i].replace(/-/g, "");
             resultPossibilities = [
-              name2,
-              cssPrefixes[i2] + name2,
+              name,
+              cssPrefixes[i] + name,
               currVendorWithoutDashes + uppercasedName,
               firstLetterToUpper(currVendorWithoutDashes) + uppercasedName
             ];
@@ -44026,23 +44026,23 @@ var OverlayScrollbars$1 = { exports: {} };
               }
             }
           }
-          cssCache[name2] = result;
+          cssCache[name] = result;
           return result;
         },
         _cssPropertyValue: function(property, values2, suffix) {
-          var name2 = property + " " + values2;
-          var result = cssCache[name2];
-          if (cssCache[LEXICON.hOP](name2))
+          var name = property + " " + values2;
+          var result = cssCache[name];
+          if (cssCache[LEXICON.hOP](name))
             return result;
           var dummyStyle = document2.createElement("div")[LEXICON.s];
           var possbleValues = values2.split(" ");
           var preparedSuffix = suffix || "";
-          var i2 = 0;
+          var i = 0;
           var v = -1;
           var prop;
-          for (; i2 < possbleValues[LEXICON.l]; i2++) {
+          for (; i < possbleValues[LEXICON.l]; i++) {
             for (; v < VENDORS._cssPrefixes[LEXICON.l]; v++) {
-              prop = v < 0 ? possbleValues[i2] : VENDORS._cssPrefixes[v] + possbleValues[i2];
+              prop = v < 0 ? possbleValues[i] : VENDORS._cssPrefixes[v] + possbleValues[i];
               dummyStyle.cssText = property + ":" + prop + preparedSuffix;
               if (dummyStyle[LEXICON.l]) {
                 result = prop;
@@ -44050,17 +44050,17 @@ var OverlayScrollbars$1 = { exports: {} };
               }
             }
           }
-          cssCache[name2] = result;
+          cssCache[name] = result;
           return result;
         },
-        _jsAPI: function(name2, isInterface, fallback) {
-          var i2 = 0;
-          var result = jsCache[name2];
-          if (!jsCache[LEXICON.hOP](name2)) {
-            result = window2[name2];
-            for (; i2 < jsPrefixes[LEXICON.l]; i2++)
-              result = result || window2[(isInterface ? jsPrefixes[i2] : jsPrefixes[i2].toLowerCase()) + firstLetterToUpper(name2)];
-            jsCache[name2] = result;
+        _jsAPI: function(name, isInterface, fallback) {
+          var i = 0;
+          var result = jsCache[name];
+          if (!jsCache[LEXICON.hOP](name)) {
+            result = window2[name];
+            for (; i < jsPrefixes[LEXICON.l]; i++)
+              result = result || window2[(isInterface ? jsPrefixes[i] : jsPrefixes[i].toLowerCase()) + firstLetterToUpper(name)];
+            jsCache[name] = result;
           }
           return result || fallback;
         }
@@ -44100,58 +44100,58 @@ var OverlayScrollbars$1 = { exports: {} };
         now: function() {
           return Date.now && Date.now() || new Date().getTime();
         },
-        stpP: function(event2) {
-          if (event2.stopPropagation)
-            event2.stopPropagation();
+        stpP: function(event) {
+          if (event.stopPropagation)
+            event.stopPropagation();
           else
-            event2.cancelBubble = true;
+            event.cancelBubble = true;
         },
-        prvD: function(event2) {
-          if (event2.preventDefault && event2.cancelable)
-            event2.preventDefault();
+        prvD: function(event) {
+          if (event.preventDefault && event.cancelable)
+            event.preventDefault();
           else
-            event2.returnValue = false;
+            event.returnValue = false;
         },
-        page: function(event2) {
-          event2 = event2.originalEvent || event2;
+        page: function(event) {
+          event = event.originalEvent || event;
           var strPage = "page";
           var strClient = "client";
           var strX = "X";
           var strY = "Y";
-          var target2 = event2.target || event2.srcElement || document2;
+          var target2 = event.target || event.srcElement || document2;
           var eventDoc = target2.ownerDocument || document2;
           var doc = eventDoc.documentElement;
           var body = eventDoc.body;
-          if (event2.touches !== undefined$1) {
-            var touch = event2.touches[0];
+          if (event.touches !== undefined$1) {
+            var touch = event.touches[0];
             return {
               x: touch[strPage + strX],
               y: touch[strPage + strY]
             };
           }
-          if (!event2[strPage + strX] && event2[strClient + strX] && event2[strClient + strX] != null) {
+          if (!event[strPage + strX] && event[strClient + strX] && event[strClient + strX] != null) {
             return {
-              x: event2[strClient + strX] + (doc && doc.scrollLeft || body && body.scrollLeft || 0) - (doc && doc.clientLeft || body && body.clientLeft || 0),
-              y: event2[strClient + strY] + (doc && doc.scrollTop || body && body.scrollTop || 0) - (doc && doc.clientTop || body && body.clientTop || 0)
+              x: event[strClient + strX] + (doc && doc.scrollLeft || body && body.scrollLeft || 0) - (doc && doc.clientLeft || body && body.clientLeft || 0),
+              y: event[strClient + strY] + (doc && doc.scrollTop || body && body.scrollTop || 0) - (doc && doc.clientTop || body && body.clientTop || 0)
             };
           }
           return {
-            x: event2[strPage + strX],
-            y: event2[strPage + strY]
+            x: event[strPage + strX],
+            y: event[strPage + strY]
           };
         },
-        mBtn: function(event2) {
-          var button = event2.button;
-          if (!event2.which && button !== undefined$1)
+        mBtn: function(event) {
+          var button = event.button;
+          if (!event.which && button !== undefined$1)
             return button & 1 ? 1 : button & 2 ? 3 : button & 4 ? 2 : 0;
           else
-            return event2.which;
+            return event.which;
         },
         inA: function(item2, arr) {
-          for (var i2 = 0; i2 < arr[LEXICON.l]; i2++)
+          for (var i = 0; i < arr[LEXICON.l]; i++)
             try {
-              if (arr[i2] === item2)
-                return i2;
+              if (arr[i] === item2)
+                return i;
             } catch (e) {
             }
           return -1;
@@ -44368,24 +44368,24 @@ var OverlayScrollbars$1 = { exports: {} };
         zoom: true
       };
       function extend() {
-        var src, copyIsArray, copy, name2, options2, clone, target2 = arguments[0] || {}, i2 = 1, length2 = arguments[LEXICON.l], deep = false;
+        var src, copyIsArray, copy, name, options2, clone, target2 = arguments[0] || {}, i = 1, length2 = arguments[LEXICON.l], deep = false;
         if (_type(target2) == TYPES.b) {
           deep = target2;
           target2 = arguments[1] || {};
-          i2 = 2;
+          i = 2;
         }
         if (_type(target2) != TYPES.o && !_type(target2) == TYPES.f) {
           target2 = {};
         }
-        if (length2 === i2) {
+        if (length2 === i) {
           target2 = FakejQuery;
-          --i2;
+          --i;
         }
-        for (; i2 < length2; i2++) {
-          if ((options2 = arguments[i2]) != null) {
-            for (name2 in options2) {
-              src = target2[name2];
-              copy = options2[name2];
+        for (; i < length2; i++) {
+          if ((options2 = arguments[i]) != null) {
+            for (name in options2) {
+              src = target2[name];
+              copy = options2[name];
               if (target2 === copy) {
                 continue;
               }
@@ -44396,9 +44396,9 @@ var OverlayScrollbars$1 = { exports: {} };
                 } else {
                   clone = src && isPlainObject2(src) ? src : {};
                 }
-                target2[name2] = extend(deep, clone, copy);
+                target2[name] = extend(deep, clone, copy);
               } else if (copy !== undefined$1) {
-                target2[name2] = copy;
+                target2[name] = copy;
               }
             }
           }
@@ -44406,16 +44406,16 @@ var OverlayScrollbars$1 = { exports: {} };
         return target2;
       }
       function inArray(item2, arr, fromIndex) {
-        for (var i2 = fromIndex || 0; i2 < arr[LEXICON.l]; i2++)
-          if (arr[i2] === item2)
-            return i2;
+        for (var i = fromIndex || 0; i < arr[LEXICON.l]; i++)
+          if (arr[i] === item2)
+            return i;
         return -1;
       }
       function isFunction2(obj) {
         return _type(obj) == TYPES.f;
       }
       function isEmptyObject2(obj) {
-        for (var name2 in obj)
+        for (var name in obj)
           return false;
         return true;
       }
@@ -44435,15 +44435,15 @@ var OverlayScrollbars$1 = { exports: {} };
         return _type(key) == TYPES.u || hasOwnProperty2.call(obj, key);
       }
       function each(obj, callback) {
-        var i2 = 0;
+        var i = 0;
         if (isArrayLike2(obj)) {
-          for (; i2 < obj[LEXICON.l]; i2++) {
-            if (callback.call(obj[i2], i2, obj[i2]) === false)
+          for (; i < obj[LEXICON.l]; i++) {
+            if (callback.call(obj[i], i, obj[i]) === false)
               break;
           }
         } else {
-          for (i2 in obj) {
-            if (callback.call(obj[i2], i2, obj[i2]) === false)
+          for (i in obj) {
+            if (callback.call(obj[i], i, obj[i]) === false)
               break;
           }
         }
@@ -44460,16 +44460,16 @@ var OverlayScrollbars$1 = { exports: {} };
       }
       function matches(elem, selector) {
         var nodeList = (elem.parentNode || document2).querySelectorAll(selector) || [];
-        var i2 = nodeList[LEXICON.l];
-        while (i2--)
-          if (nodeList[i2] == elem)
+        var i = nodeList[LEXICON.l];
+        while (i--)
+          if (nodeList[i] == elem)
             return true;
         return false;
       }
       function insertAdjacentElement(el, strategy, child) {
         if (COMPATIBILITY.isA(child)) {
-          for (var i2 = 0; i2 < child[LEXICON.l]; i2++)
-            insertAdjacentElement(el, strategy, child[i2]);
+          for (var i = 0; i < child[LEXICON.l]; i++)
+            insertAdjacentElement(el, strategy, child[i]);
         } else if (_type(child) == TYPES.s)
           el.insertAdjacentHTML(strategy, child);
         else
@@ -44511,7 +44511,7 @@ var OverlayScrollbars$1 = { exports: {} };
         var hasOptions = isPlainObject2(options2);
         var from = {};
         var to = {};
-        var i2 = 0;
+        var i = 0;
         var key;
         var animObj;
         var progress;
@@ -44531,9 +44531,9 @@ var OverlayScrollbars$1 = { exports: {} };
         duration2 = duration2 || 400;
         easing2 = easing2 || "swing";
         guaranteedNext = guaranteedNext || false;
-        for (; i2 < _animations[LEXICON.l]; i2++) {
-          if (_animations[i2].el === el) {
-            animObj = _animations[i2];
+        for (; i < _animations[LEXICON.l]; i++) {
+          if (_animations[i].el === el) {
+            animObj = _animations[i];
             break;
           }
         }
@@ -44630,9 +44630,9 @@ var OverlayScrollbars$1 = { exports: {} };
         var animObj;
         var qObj;
         var key;
-        var i2 = 0;
-        for (; i2 < _animations[LEXICON.l]; i2++) {
-          animObj = _animations[i2];
+        var i = 0;
+        for (; i < _animations[LEXICON.l]; i++) {
+          animObj = _animations[i];
           if (animObj.el === el) {
             if (animObj.q[LEXICON.l] > 0) {
               qObj = animObj.q[0];
@@ -44659,7 +44659,7 @@ var OverlayScrollbars$1 = { exports: {} };
           return this;
         var base = new FakejQuery();
         var elements = selector;
-        var i2 = 0;
+        var i = 0;
         var elms;
         var el;
         if (_type(selector) == TYPES.s) {
@@ -44671,14 +44671,14 @@ var OverlayScrollbars$1 = { exports: {} };
           } else {
             elms = document2.querySelectorAll(selector);
           }
-          for (; i2 < elms[LEXICON.l]; i2++)
-            elements.push(elms[i2]);
+          for (; i < elms[LEXICON.l]; i++)
+            elements.push(elms[i]);
         }
         if (elements) {
           if (_type(elements) != TYPES.s && (!isArrayLike2(elements) || elements === window2 || elements === elements.self))
             elements = [elements];
-          for (i2 = 0; i2 < elements[LEXICON.l]; i2++)
-            base[i2] = elements[i2];
+          for (i = 0; i < elements[LEXICON.l]; i++)
+            base[i] = elements[i];
           base[LEXICON.l] = elements[LEXICON.l];
         }
         return base;
@@ -44687,17 +44687,17 @@ var OverlayScrollbars$1 = { exports: {} };
         on: function(eventName, handler) {
           eventName = (eventName || _strEmpty).match(_rnothtmlwhite) || [_strEmpty];
           var eventNameLength = eventName[LEXICON.l];
-          var i2 = 0;
+          var i = 0;
           var el;
           return this.each(function() {
             el = this;
             try {
               if (el.addEventListener) {
-                for (; i2 < eventNameLength; i2++)
-                  el.addEventListener(eventName[i2], handler);
+                for (; i < eventNameLength; i++)
+                  el.addEventListener(eventName[i], handler);
               } else if (el.detachEvent) {
-                for (; i2 < eventNameLength; i2++)
-                  el.attachEvent("on" + eventName[i2], handler);
+                for (; i < eventNameLength; i++)
+                  el.attachEvent("on" + eventName[i], handler);
               }
             } catch (e) {
             }
@@ -44706,17 +44706,17 @@ var OverlayScrollbars$1 = { exports: {} };
         off: function(eventName, handler) {
           eventName = (eventName || _strEmpty).match(_rnothtmlwhite) || [_strEmpty];
           var eventNameLength = eventName[LEXICON.l];
-          var i2 = 0;
+          var i = 0;
           var el;
           return this.each(function() {
             el = this;
             try {
               if (el.removeEventListener) {
-                for (; i2 < eventNameLength; i2++)
-                  el.removeEventListener(eventName[i2], handler);
+                for (; i < eventNameLength; i++)
+                  el.removeEventListener(eventName[i], handler);
               } else if (el.detachEvent) {
-                for (; i2 < eventNameLength; i2++)
-                  el.detachEvent("on" + eventName[i2], handler);
+                for (; i < eventNameLength; i++)
+                  el.detachEvent("on" + eventName[i], handler);
               }
             } catch (e) {
             }
@@ -44726,7 +44726,7 @@ var OverlayScrollbars$1 = { exports: {} };
           eventName = (eventName || _strEmpty).match(_rnothtmlwhite) || [_strEmpty];
           return this.each(function() {
             var el = FakejQuery(this);
-            FakejQuery.each(eventName, function(i2, oneEventName) {
+            FakejQuery.each(eventName, function(i, oneEventName) {
               var oneHandler = function(e) {
                 handler.call(this, e);
                 el.off(oneEventName, oneHandler);
@@ -44737,13 +44737,13 @@ var OverlayScrollbars$1 = { exports: {} };
         },
         trigger: function(eventName) {
           var el;
-          var event2;
+          var event;
           return this.each(function() {
             el = this;
             if (document2.createEvent) {
-              event2 = document2.createEvent("HTMLEvents");
-              event2.initEvent(eventName, true, false);
-              el.dispatchEvent(event2);
+              event = document2.createEvent("HTMLEvents");
+              event.initEvent(eventName, true, false);
+              el.dispatchEvent(event);
             } else {
               el.fireEvent("on" + eventName);
             }
@@ -44779,7 +44779,7 @@ var OverlayScrollbars$1 = { exports: {} };
         },
         unwrap: function() {
           var parents = [];
-          var i2;
+          var i;
           var el;
           var parent2;
           this.each(function() {
@@ -44787,8 +44787,8 @@ var OverlayScrollbars$1 = { exports: {} };
             if (inArray(parent2, parents) === -1)
               parents.push(parent2);
           });
-          for (i2 = 0; i2 < parents[LEXICON.l]; i2++) {
-            el = parents[i2];
+          for (i = 0; i < parents[LEXICON.l]; i++) {
+            el = parents[i];
             parent2 = el.parentNode;
             while (el.firstChild)
               parent2.insertBefore(el.firstChild, el);
@@ -44797,7 +44797,7 @@ var OverlayScrollbars$1 = { exports: {} };
           return this;
         },
         wrapAll: function(wrapperHTML) {
-          var i2;
+          var i;
           var nodes = this;
           var wrapper2 = FakejQuery(wrapperHTML)[0];
           var deepest = wrapper2;
@@ -44805,8 +44805,8 @@ var OverlayScrollbars$1 = { exports: {} };
           var previousSibling = nodes[0].previousSibling;
           while (deepest.childNodes[LEXICON.l] > 0)
             deepest = deepest.childNodes[0];
-          for (i2 = 0; nodes[LEXICON.l] - i2; deepest.firstChild === nodes[0] && i2++)
-            deepest.appendChild(nodes[i2]);
+          for (i = 0; nodes[LEXICON.l] - i; deepest.firstChild === nodes[0] && i++)
+            deepest.appendChild(nodes[i]);
           var nextSibling = previousSibling ? previousSibling.nextSibling : parent2.firstChild;
           parent2.insertBefore(wrapper2, nextSibling);
           return this;
@@ -44849,10 +44849,10 @@ var OverlayScrollbars$1 = { exports: {} };
           }
         },
         hasClass: function(className) {
-          var elem, i2 = 0;
+          var elem, i = 0;
           var classNamePrepared = _strSpace + className + _strSpace;
           var classList;
-          while (elem = this[i2++]) {
+          while (elem = this[i++]) {
             classList = elem.classList;
             if (classList && classList.contains(className))
               return true;
@@ -44870,11 +44870,11 @@ var OverlayScrollbars$1 = { exports: {} };
           var finalValue;
           var supportClassList;
           var elmClassList;
-          var i2 = 0;
+          var i = 0;
           var v = 0;
           if (className) {
             classes = className.match(_rnothtmlwhite) || [];
-            while (elem = this[i2++]) {
+            while (elem = this[i++]) {
               elmClassList = elem.classList;
               if (supportClassList === undefined$1)
                 supportClassList = elmClassList !== undefined$1;
@@ -44906,11 +44906,11 @@ var OverlayScrollbars$1 = { exports: {} };
           var finalValue;
           var supportClassList;
           var elmClassList;
-          var i2 = 0;
+          var i = 0;
           var v = 0;
           if (className) {
             classes = className.match(_rnothtmlwhite) || [];
-            while (elem = this[i2++]) {
+            while (elem = this[i++]) {
               elmClassList = elem.classList;
               if (supportClassList === undefined$1)
                 supportClassList = elmClassList !== undefined$1;
@@ -44944,9 +44944,9 @@ var OverlayScrollbars$1 = { exports: {} };
           });
         },
         attr: function(attrName, value) {
-          var i2 = 0;
+          var i = 0;
           var el;
-          while (el = this[i2++]) {
+          while (el = this[i++]) {
             if (value === undefined$1)
               return el.getAttribute(attrName);
             el.setAttribute(attrName, value);
@@ -44976,9 +44976,9 @@ var OverlayScrollbars$1 = { exports: {} };
           };
         },
         scrollLeft: function(value) {
-          var i2 = 0;
+          var i = 0;
           var el;
-          while (el = this[i2++]) {
+          while (el = this[i++]) {
             if (value === undefined$1)
               return el[_strScrollLeft];
             el[_strScrollLeft] = value;
@@ -44986,9 +44986,9 @@ var OverlayScrollbars$1 = { exports: {} };
           return this;
         },
         scrollTop: function(value) {
-          var i2 = 0;
+          var i = 0;
           var el;
-          while (el = this[i2++]) {
+          while (el = this[i++]) {
             if (value === undefined$1)
               return el[_strScrollTop];
             el[_strScrollTop] = value;
@@ -45013,12 +45013,12 @@ var OverlayScrollbars$1 = { exports: {} };
         },
         find: function(selector) {
           var children = [];
-          var i2;
+          var i;
           this.each(function() {
             var el = this;
             var ch = el.querySelectorAll(selector);
-            for (i2 = 0; i2 < ch[LEXICON.l]; i2++)
-              children.push(ch[i2]);
+            for (i = 0; i < ch[LEXICON.l]; i++)
+              children.push(ch[i]);
           });
           return FakejQuery(children);
         },
@@ -45026,11 +45026,11 @@ var OverlayScrollbars$1 = { exports: {} };
           var children = [];
           var el;
           var ch;
-          var i2;
+          var i;
           this.each(function() {
             ch = this.children;
-            for (i2 = 0; i2 < ch[LEXICON.l]; i2++) {
-              el = ch[i2];
+            for (i = 0; i < ch[LEXICON.l]; i++) {
+              el = ch[i];
               if (selector) {
                 if (el.matches && el.matches(selector) || matches(el, selector))
                   children.push(el);
@@ -45052,9 +45052,9 @@ var OverlayScrollbars$1 = { exports: {} };
         },
         is: function(selector) {
           var el;
-          var i2;
-          for (i2 = 0; i2 < this[LEXICON.l]; i2++) {
-            el = this[i2];
+          var i;
+          for (i = 0; i < this[LEXICON.l]; i++) {
+            el = this[i];
             if (selector === ":visible")
               return elementIsVisible(el);
             if (selector === ":hidden")
@@ -45067,11 +45067,11 @@ var OverlayScrollbars$1 = { exports: {} };
         contents: function() {
           var contents = [];
           var childs;
-          var i2;
+          var i;
           this.each(function() {
             childs = this.childNodes;
-            for (i2 = 0; i2 < childs[LEXICON.l]; i2++)
-              contents.push(childs[i2]);
+            for (i = 0; i < childs[LEXICON.l]; i++)
+              contents.push(childs[i]);
           });
           return FakejQuery(contents);
         },
@@ -45249,7 +45249,7 @@ var OverlayScrollbars$1 = { exports: {} };
                   var isRestrictedValue;
                   var mainPossibility;
                   var currType;
-                  var i2;
+                  var i;
                   var v;
                   var j;
                   dataDiffValue = dataDiffValue === undefined$1 ? {} : dataDiffValue;
@@ -45263,8 +45263,8 @@ var OverlayScrollbars$1 = { exports: {} };
                       }
                     });
                   } else if (!templateIsComplex) {
-                    for (i2 = 0; i2 < templateTypes[LEXICON.l]; i2++) {
-                      currType = templateTypes[i2];
+                    for (i = 0; i < templateTypes[LEXICON.l]; i++) {
+                      currType = templateTypes[i];
                       templateValueType = type(currType);
                       isRestrictedValue = templateValueType == TYPES.s && inArray(currType, possibleTemplateTypes) === -1;
                       if (isRestrictedValue) {
@@ -45508,16 +45508,16 @@ var OverlayScrollbars$1 = { exports: {} };
             if (timeDelta > _loopInterval) {
               _loopTimeOld = timeNew - timeDelta % _loopInterval;
               lowestInterval = _loopIntervalDefault;
-              for (var i2 = 0; i2 < _loopingInstances[_strLength]; i2++) {
-                instance = _loopingInstances[i2];
+              for (var i = 0; i < _loopingInstances[_strLength]; i++) {
+                instance = _loopingInstances[i];
                 if (instance !== undefined$1) {
                   instanceOptions = instance.options();
                   instanceAutoUpdateAllowed = instanceOptions[_strAutoUpdate];
                   instanceAutoUpdateInterval = MATH.max(1, instanceOptions[_strAutoUpdateInterval]);
                   now2 = _getNow();
-                  if ((instanceAutoUpdateAllowed === true || instanceAutoUpdateAllowed === null) && now2 - _loopingInstancesIntervalCache[i2] > instanceAutoUpdateInterval) {
+                  if ((instanceAutoUpdateAllowed === true || instanceAutoUpdateAllowed === null) && now2 - _loopingInstancesIntervalCache[i] > instanceAutoUpdateInterval) {
                     instance.update("auto");
-                    _loopingInstancesIntervalCache[i2] = new Date(now2 += instanceAutoUpdateInterval);
+                    _loopingInstancesIntervalCache[i] = new Date(now2 += instanceAutoUpdateInterval);
                   }
                   lowestInterval = MATH.max(1, MATH.min(lowestInterval, instanceAutoUpdateInterval));
                 }
@@ -45805,7 +45805,7 @@ var OverlayScrollbars$1 = { exports: {} };
           var method = remove2 ? "removeEventListener" : "addEventListener";
           var onOff = remove2 ? "off" : "on";
           var events = collected ? false : eventNames.split(_strSpace);
-          var i2 = 0;
+          var i = 0;
           var passiveOrOptionsIsObj = FRAMEWORK.isPlainObject(passiveOrOptions);
           var passive = _supportPassiveEvents && (passiveOrOptionsIsObj ? passiveOrOptions._passive : passiveOrOptions) || false;
           var capture = passiveOrOptionsIsObj && (passiveOrOptions._capture || false);
@@ -45814,14 +45814,14 @@ var OverlayScrollbars$1 = { exports: {} };
             capture
           } : capture;
           if (collected) {
-            for (; i2 < eventNames[LEXICON.l]; i2++)
-              setupResponsiveEventListener(element, eventNames[i2], listener[i2], remove2, passiveOrOptions);
+            for (; i < eventNames[LEXICON.l]; i++)
+              setupResponsiveEventListener(element, eventNames[i], listener[i], remove2, passiveOrOptions);
           } else {
-            for (; i2 < events[LEXICON.l]; i2++) {
+            for (; i < events[LEXICON.l]; i++) {
               if (_supportPassiveEvents) {
-                element[0][method](events[i2], listener, nativeParam);
+                element[0][method](events[i], listener, nativeParam);
               } else {
-                element[onOff](events[i2], listener);
+                element[onOff](events[i], listener);
               }
             }
           }
@@ -45872,19 +45872,19 @@ var OverlayScrollbars$1 = { exports: {} };
                     heightCache = currHeight;
                     callback();
                   };
-                  var onScroll = function(event2) {
+                  var onScroll = function(event) {
                     currWidth = observerElement[LEXICON.oW];
                     currHeight = observerElement[LEXICON.oH];
                     isDirty = currWidth != widthCache || currHeight != heightCache;
-                    if (event2 && isDirty && !rAFId) {
+                    if (event && isDirty && !rAFId) {
                       COMPATIBILITY.cAF()(rAFId);
                       rAFId = COMPATIBILITY.rAF()(onResized);
-                    } else if (!event2)
+                    } else if (!event)
                       onResized();
                     reset();
-                    if (event2) {
-                      COMPATIBILITY.prvD(event2);
-                      COMPATIBILITY.stpP(event2);
+                    if (event) {
+                      COMPATIBILITY.prvD(event);
+                      COMPATIBILITY.stpP(event);
                     }
                     return false;
                   };
@@ -45955,11 +45955,11 @@ var OverlayScrollbars$1 = { exports: {} };
                   return result;
                 };
                 directionChanged();
-                addDestroyEventListener(targetElement, _strScroll, function(event2) {
+                addDestroyEventListener(targetElement, _strScroll, function(event) {
                   if (directionChanged())
                     update2();
-                  COMPATIBILITY.prvD(event2);
-                  COMPATIBILITY.stpP(event2);
+                  COMPATIBILITY.prvD(event);
+                  COMPATIBILITY.stpP(event);
                   return false;
                 });
               }
@@ -46008,8 +46008,8 @@ var OverlayScrollbars$1 = { exports: {} };
                   if (_domExists && mutationIsClass && !doUpdateForce) {
                     if (oldMutationVal.indexOf(_classNameHostElementForeign) > -1 && newClassVal.indexOf(_classNameHostElementForeign) < 0) {
                       hostClassNameRegex = createHostClassNameRegExp(true);
-                      _hostElementNative.className = newClassVal.split(_strSpace).concat(oldMutationVal.split(_strSpace).filter(function(name2) {
-                        return name2.match(hostClassNameRegex);
+                      _hostElementNative.className = newClassVal.split(_strSpace).concat(oldMutationVal.split(_strSpace).filter(function(name) {
+                        return name.match(hostClassNameRegex);
                       })).join(_strSpace);
                       doUpdate = doUpdateForce = true;
                     }
@@ -46117,19 +46117,19 @@ var OverlayScrollbars$1 = { exports: {} };
             }, 100);
           }
         }
-        function documentOnSelectStart(event2) {
-          COMPATIBILITY.prvD(event2);
+        function documentOnSelectStart(event) {
+          COMPATIBILITY.prvD(event);
           return false;
         }
-        function updateOnLoadCallback(event2) {
+        function updateOnLoadCallback(event) {
           if (!_destroyed) {
-            var target2 = event2.target;
-            var elm = FRAMEWORK(event2.target);
+            var target2 = event.target;
+            var elm = FRAMEWORK(event.target);
             var index2 = FRAMEWORK.inArray(target2, _updateOnLoadElms);
             if (index2 > -1) {
               _updateOnLoadElms.splice(index2, 1);
             }
-            eachUpdateOnLoad(function(i2, updateOnLoadSelector) {
+            eachUpdateOnLoad(function(i, updateOnLoadSelector) {
               if (elm.is(updateOnLoadSelector)) {
                 update2({ _contentSizeChanged: true });
               }
@@ -46160,14 +46160,14 @@ var OverlayScrollbars$1 = { exports: {} };
           var oldClasses = typeof oldClassNames == TYPES.s ? oldClassNames.split(_strSpace) : [];
           var diff = getArrayDifferences(oldClasses, currClasses);
           var idx = inArray(_classNameThemeNone, diff);
-          var i2;
+          var i;
           var regex;
           if (idx > -1)
             diff.splice(idx, 1);
           if (diff[LEXICON.l] > 0) {
             regex = createHostClassNameRegExp(true, true);
-            for (i2 = 0; i2 < diff.length; i2++) {
-              if (!diff[i2].match(regex)) {
+            for (i = 0; i < diff.length; i++) {
+              if (!diff[i].match(regex)) {
                 return true;
               }
             }
@@ -46305,9 +46305,9 @@ var OverlayScrollbars$1 = { exports: {} };
           var checkX = _overflowBehaviorCache.x === _strS || _overflowBehaviorCache.x === _strVS;
           var checkY = _overflowBehaviorCache.y === _strS || _overflowBehaviorCache.y === _strVS;
           var sizeIsAffected = false;
-          var checkPropertyName = function(arr, name2) {
-            for (var i2 = 0; i2 < arr[LEXICON.l]; i2++) {
-              if (arr[i2] === name2)
+          var checkPropertyName = function(arr, name) {
+            for (var i = 0; i < arr[LEXICON.l]; i++) {
+              if (arr[i] === name)
                 return true;
             }
             return false;
@@ -47035,8 +47035,8 @@ var OverlayScrollbars$1 = { exports: {} };
         }
         function updateElementsOnLoad() {
           if (!_isTextarea) {
-            eachUpdateOnLoad(function(i2, updateOnLoadSelector) {
-              _contentElement.find(updateOnLoadSelector).each(function(i3, el) {
+            eachUpdateOnLoad(function(i, updateOnLoadSelector) {
+              _contentElement.find(updateOnLoadSelector).each(function(i2, el) {
                 if (COMPATIBILITY.inA(el, _updateOnLoadElms) < 0) {
                   _updateOnLoadElms.push(el);
                   FRAMEWORK(el).off(_updateOnLoadEventName, updateOnLoadCallback).on(_updateOnLoadEventName, updateOnLoadCallback);
@@ -47100,7 +47100,7 @@ var OverlayScrollbars$1 = { exports: {} };
             removeClass3(_hostElement, hostElementClassNames);
           adoptAttrs = type(adoptAttrs) == TYPES.s ? adoptAttrs.split(_strSpace) : adoptAttrs;
           if (COMPATIBILITY.isA(adoptAttrs) && _isTextarea) {
-            each(adoptAttrs, function(i2, v) {
+            each(adoptAttrs, function(i, v) {
               if (type(v) == TYPES.s) {
                 adoptAttrsMap[v] = destroy ? _hostElement.attr(v) : _targetElement.attr(v);
               }
@@ -47142,7 +47142,7 @@ var OverlayScrollbars$1 = { exports: {} };
           } else {
             if (_domExists && _initialized) {
               _sizeObserverElement.children().remove();
-              each([_paddingElement, _viewportElement, _contentElement, _textareaCoverElement], function(i2, elm) {
+              each([_paddingElement, _viewportElement, _contentElement, _textareaCoverElement], function(i, elm) {
                 if (elm) {
                   removeClass3(elm.removeAttr(LEXICON.s), _classNamesDynamicDestroy);
                 }
@@ -47201,14 +47201,14 @@ var OverlayScrollbars$1 = { exports: {} };
             if (doClearInterval && _autoUpdateRecommended)
               clearInterval(textareaUpdateIntervalID);
           }
-          function textareaOnScroll(event2) {
+          function textareaOnScroll(event) {
             _targetElement[_strScrollLeft](_rtlScrollBehavior.i && _normalizeRTLCache ? 9999999 : 0);
             _targetElement[_strScrollTop](0);
-            COMPATIBILITY.prvD(event2);
-            COMPATIBILITY.stpP(event2);
+            COMPATIBILITY.prvD(event);
+            COMPATIBILITY.stpP(event);
             return false;
           }
-          function textareaOnDrop(event2) {
+          function textareaOnDrop(event) {
             setTimeout(function() {
               if (!_destroyed)
                 updateTextarea();
@@ -47224,8 +47224,8 @@ var OverlayScrollbars$1 = { exports: {} };
             removeClass3(_hostElement, strFocus);
             updateTextarea(true);
           }
-          function textareaOnKeyDown(event2) {
-            var keyCode = event2.keyCode;
+          function textareaOnKeyDown(event) {
+            var keyCode = event.keyCode;
             if (inArray(keyCode, textareaKeyDownRestrictedKeyCodes) < 0) {
               if (!textareaKeyDownKeyCodesList[LEXICON.l]) {
                 updateTextarea();
@@ -47235,8 +47235,8 @@ var OverlayScrollbars$1 = { exports: {} };
                 textareaKeyDownKeyCodesList.push(keyCode);
             }
           }
-          function textareaOnKeyUp(event2) {
-            var keyCode = event2.keyCode;
+          function textareaOnKeyUp(event) {
+            var keyCode = event.keyCode;
             var index2 = inArray(keyCode, textareaKeyDownKeyCodesList);
             if (inArray(keyCode, textareaKeyDownRestrictedKeyCodes) < 0) {
               if (index2 > -1)
@@ -47245,14 +47245,14 @@ var OverlayScrollbars$1 = { exports: {} };
                 updateTextarea(true);
             }
           }
-          function contentOnTransitionEnd(event2) {
+          function contentOnTransitionEnd(event) {
             if (_autoUpdateCache === true)
               return;
-            event2 = event2.originalEvent || event2;
-            if (isSizeAffectingCSSProperty(event2.propertyName))
+            event = event.originalEvent || event;
+            if (isSizeAffectingCSSProperty(event.propertyName))
               _base.update(_strAuto);
           }
-          function viewportOnScroll(event2) {
+          function viewportOnScroll(event) {
             if (!_sleeping) {
               if (scrollStopTimeoutId !== undefined$1)
                 clearTimeout(scrollStopTimeoutId);
@@ -47261,13 +47261,13 @@ var OverlayScrollbars$1 = { exports: {} };
                   refreshScrollbarsAutoHide(true);
                 if (!nativeOverlayScrollbarsAreActive())
                   addClass2(_hostElement, _classNameHostScrolling);
-                dispatchCallback("onScrollStart", event2);
+                dispatchCallback("onScrollStart", event);
               }
               if (!_scrollbarsHandlesDefineScrollPos) {
                 refreshScrollbarHandleOffset(true);
                 refreshScrollbarHandleOffset(false);
               }
-              dispatchCallback("onScroll", event2);
+              dispatchCallback("onScroll", event);
               scrollStopTimeoutId = setTimeout(function() {
                 if (!_destroyed) {
                   clearTimeout(scrollStopTimeoutId);
@@ -47276,7 +47276,7 @@ var OverlayScrollbars$1 = { exports: {} };
                     refreshScrollbarsAutoHide(false);
                   if (!nativeOverlayScrollbarsAreActive())
                     removeClass3(_hostElement, _classNameHostScrolling);
-                  dispatchCallback("onScrollStop", event2);
+                  dispatchCallback("onScrollStop", event);
                 }
               }, scrollStopDelay);
             }
@@ -47315,7 +47315,7 @@ var OverlayScrollbars$1 = { exports: {} };
             var track = scrollbarVars._track;
             var handle = scrollbarVars._handle;
             if (_domExists && _initialized) {
-              each([scrollbar, track, handle], function(i2, elm) {
+              each([scrollbar, track, handle], function(i, elm) {
                 removeClass3(elm.removeAttr(LEXICON.s), _classNamesDynamicDestroy);
               });
             } else {
@@ -47358,11 +47358,11 @@ var OverlayScrollbars$1 = { exports: {} };
           var mouseDownScroll;
           var mouseDownOffset;
           var mouseDownInvertedScale;
-          function getPointerPosition(event2) {
-            return _msieVersion && insideIFrame ? event2["screen" + XY] : COMPATIBILITY.page(event2)[xy];
+          function getPointerPosition(event) {
+            return _msieVersion && insideIFrame ? event["screen" + XY] : COMPATIBILITY.page(event)[xy];
           }
-          function getPreparedScrollbarsOption(name2) {
-            return _currentPreparedOptions.scrollbars[name2];
+          function getPreparedScrollbarsOption(name) {
+            return _currentPreparedOptions.scrollbars[name];
           }
           function increaseTrackScrollAmount() {
             scrollDurationFactor = 0.5;
@@ -47370,28 +47370,28 @@ var OverlayScrollbars$1 = { exports: {} };
           function decreaseTrackScrollAmount() {
             scrollDurationFactor = 1;
           }
-          function stopClickEventPropagation(event2) {
-            COMPATIBILITY.stpP(event2);
+          function stopClickEventPropagation(event) {
+            COMPATIBILITY.stpP(event);
           }
-          function documentKeyDown(event2) {
-            if (inArray(event2.keyCode, increaseDecreaseScrollAmountKeyCodes) > -1)
+          function documentKeyDown(event) {
+            if (inArray(event.keyCode, increaseDecreaseScrollAmountKeyCodes) > -1)
               increaseTrackScrollAmount();
           }
-          function documentKeyUp(event2) {
-            if (inArray(event2.keyCode, increaseDecreaseScrollAmountKeyCodes) > -1)
+          function documentKeyUp(event) {
+            if (inArray(event.keyCode, increaseDecreaseScrollAmountKeyCodes) > -1)
               decreaseTrackScrollAmount();
           }
-          function onMouseTouchDownContinue(event2) {
-            var originalEvent = event2.originalEvent || event2;
+          function onMouseTouchDownContinue(event) {
+            var originalEvent = event.originalEvent || event;
             var isTouchEvent = originalEvent.touches !== undefined$1;
-            return _sleeping || _destroyed || nativeOverlayScrollbarsAreActive() || !_scrollbarsDragScrollingCache || isTouchEvent && !getPreparedScrollbarsOption("touchSupport") ? false : COMPATIBILITY.mBtn(event2) === 1 || isTouchEvent;
+            return _sleeping || _destroyed || nativeOverlayScrollbarsAreActive() || !_scrollbarsDragScrollingCache || isTouchEvent && !getPreparedScrollbarsOption("touchSupport") ? false : COMPATIBILITY.mBtn(event) === 1 || isTouchEvent;
           }
-          function documentDragMove(event2) {
-            if (onMouseTouchDownContinue(event2)) {
+          function documentDragMove(event) {
+            if (onMouseTouchDownContinue(event)) {
               var trackLength = scrollbarVarsInfo._trackLength;
               var handleLength = scrollbarVarsInfo._handleLength;
               var scrollRange = scrollbarVarsInfo._maxScroll;
-              var scrollRaw = (getPointerPosition(event2) - mouseDownOffset) * mouseDownInvertedScale;
+              var scrollRaw = (getPointerPosition(event) - mouseDownOffset) * mouseDownInvertedScale;
               var scrollDeltaPercent = scrollRaw / (trackLength - handleLength);
               var scrollDelta = scrollRange * scrollDeltaPercent;
               scrollDelta = isFinite(scrollDelta) ? scrollDelta : 0;
@@ -47401,12 +47401,12 @@ var OverlayScrollbars$1 = { exports: {} };
               if (_scrollbarsHandlesDefineScrollPos)
                 refreshScrollbarHandleOffset(isHorizontal, mouseDownScroll + scrollDelta);
               if (!_supportPassiveEvents)
-                COMPATIBILITY.prvD(event2);
+                COMPATIBILITY.prvD(event);
             } else
-              documentMouseTouchUp(event2);
+              documentMouseTouchUp(event);
           }
-          function documentMouseTouchUp(event2) {
-            event2 = event2 || event2.originalEvent;
+          function documentMouseTouchUp(event) {
+            event = event || event.originalEvent;
             setupResponsiveEventListener(_documentElement, [_strMouseTouchMoveEvent, _strMouseTouchUpEvent, _strKeyDownEvent, _strKeyUpEvent, _strSelectStartEvent], [documentDragMove, documentMouseTouchUp, documentKeyDown, documentKeyUp, documentOnSelectStart], true);
             COMPATIBILITY.rAF()(function() {
               setupResponsiveEventListener(_documentElement, strClickEvent, stopClickEventPropagation, true, { _capture: true });
@@ -47427,26 +47427,26 @@ var OverlayScrollbars$1 = { exports: {} };
               clearTimeout(trackTimeout);
               trackTimeout = undefined$1;
             }
-            if (event2) {
+            if (event) {
               var rect = _hostElementNative[LEXICON.bCR]();
-              var mouseInsideHost = event2.clientX >= rect.left && event2.clientX <= rect.right && event2.clientY >= rect.top && event2.clientY <= rect.bottom;
+              var mouseInsideHost = event.clientX >= rect.left && event.clientX <= rect.right && event.clientY >= rect.top && event.clientY <= rect.bottom;
               if (!mouseInsideHost)
                 hostOnMouseLeave();
               if (_scrollbarsAutoHideScroll || _scrollbarsAutoHideMove)
                 refreshScrollbarsAutoHide(false);
             }
           }
-          function onHandleMouseTouchDown(event2) {
-            if (onMouseTouchDownContinue(event2))
-              onHandleMouseTouchDownAction(event2);
+          function onHandleMouseTouchDown(event) {
+            if (onMouseTouchDownContinue(event))
+              onHandleMouseTouchDownAction(event);
           }
-          function onHandleMouseTouchDownAction(event2) {
+          function onHandleMouseTouchDownAction(event) {
             mouseDownScroll = _viewportElement[scroll]();
             mouseDownScroll = isNaN(mouseDownScroll) ? 0 : mouseDownScroll;
             if (_isRTL && isHorizontal && !_rtlScrollBehavior.n || !_isRTL)
               mouseDownScroll = mouseDownScroll < 0 ? 0 : mouseDownScroll;
             mouseDownInvertedScale = getHostElementInvertedScale()[xy];
-            mouseDownOffset = getPointerPosition(event2);
+            mouseDownOffset = getPointerPosition(event);
             _scrollbarsHandlesDefineScrollPos = !getPreparedScrollbarsOption(strSnapHandle);
             addClass2(_bodyElement, _classNameDragging);
             addClass2(scrollbarVars._handle, strActive);
@@ -47456,18 +47456,18 @@ var OverlayScrollbars$1 = { exports: {} };
               setupResponsiveEventListener(_documentElement, strClickEvent, stopClickEventPropagation, false, { _capture: true });
             });
             if (_msieVersion || !_documentMixed)
-              COMPATIBILITY.prvD(event2);
-            COMPATIBILITY.stpP(event2);
+              COMPATIBILITY.prvD(event);
+            COMPATIBILITY.stpP(event);
           }
-          function onTrackMouseTouchDown(event2) {
-            if (onMouseTouchDownContinue(event2)) {
+          function onTrackMouseTouchDown(event) {
+            if (onMouseTouchDownContinue(event)) {
               var handleToViewportRatio = scrollbarVars._info._handleLength / Math.round(MATH.min(1, _viewportSize[scrollbarVars._w_h] / _contentScrollSizeCache[scrollbarVars._w_h]) * scrollbarVars._info._trackLength);
               var scrollDistance = MATH.round(_viewportSize[scrollbarVars._w_h] * handleToViewportRatio);
               var scrollBaseDuration = 270 * handleToViewportRatio;
               var scrollFirstIterationDelay = 400 * handleToViewportRatio;
               var trackOffset = scrollbarVars._track.offset()[scrollbarVars._left_top];
-              var ctrlKey = event2.ctrlKey;
-              var instantScroll = event2.shiftKey;
+              var ctrlKey = event.ctrlKey;
+              var instantScroll = event.shiftKey;
               var instantScrollTransition = instantScroll && ctrlKey;
               var isFirstIteration = true;
               var easing2 = "linear";
@@ -47479,7 +47479,7 @@ var OverlayScrollbars$1 = { exports: {} };
               };
               var scrollActionInstantFinished = function() {
                 scrollActionFinsished();
-                onHandleMouseTouchDownAction(event2);
+                onHandleMouseTouchDownAction(event);
               };
               var scrollAction = function() {
                 if (!_destroyed) {
@@ -47542,36 +47542,36 @@ var OverlayScrollbars$1 = { exports: {} };
               if (ctrlKey)
                 increaseTrackScrollAmount();
               mouseDownInvertedScale = getHostElementInvertedScale()[xy];
-              mouseDownOffset = COMPATIBILITY.page(event2)[xy];
+              mouseDownOffset = COMPATIBILITY.page(event)[xy];
               _scrollbarsHandlesDefineScrollPos = !getPreparedScrollbarsOption(strSnapHandle);
               addClass2(_bodyElement, _classNameDragging);
               addClass2(scrollbarVars._track, strActive);
               addClass2(scrollbarVars._scrollbar, strActive);
               setupResponsiveEventListener(_documentElement, [_strMouseTouchUpEvent, _strKeyDownEvent, _strKeyUpEvent, _strSelectStartEvent], [documentMouseTouchUp, documentKeyDown, documentKeyUp, documentOnSelectStart]);
               scrollAction();
-              COMPATIBILITY.prvD(event2);
-              COMPATIBILITY.stpP(event2);
+              COMPATIBILITY.prvD(event);
+              COMPATIBILITY.stpP(event);
             }
           }
-          function onTrackMouseTouchEnter(event2) {
+          function onTrackMouseTouchEnter(event) {
             _scrollbarsHandleHovered = true;
             if (_scrollbarsAutoHideScroll || _scrollbarsAutoHideMove)
               refreshScrollbarsAutoHide(true);
           }
-          function onTrackMouseTouchLeave(event2) {
+          function onTrackMouseTouchLeave(event) {
             _scrollbarsHandleHovered = false;
             if (_scrollbarsAutoHideScroll || _scrollbarsAutoHideMove)
               refreshScrollbarsAutoHide(false);
           }
-          function onScrollbarMouseTouchDown(event2) {
-            COMPATIBILITY.stpP(event2);
+          function onScrollbarMouseTouchDown(event) {
+            COMPATIBILITY.stpP(event);
           }
           addDestroyEventListener(scrollbarVars._handle, _strMouseTouchDownEvent, onHandleMouseTouchDown);
           addDestroyEventListener(scrollbarVars._track, [_strMouseTouchDownEvent, _strMouseEnter, _strMouseLeave], [onTrackMouseTouchDown, onTrackMouseTouchEnter, onTrackMouseTouchLeave]);
           addDestroyEventListener(scrollbarVars._scrollbar, _strMouseTouchDownEvent, onScrollbarMouseTouchDown);
           if (_supportTransition) {
-            addDestroyEventListener(scrollbarVars._scrollbar, _strTransitionEndEvent, function(event2) {
-              if (event2.target !== scrollbarVars._scrollbar[0])
+            addDestroyEventListener(scrollbarVars._scrollbar, _strTransitionEndEvent, function(event) {
+              if (event.target !== scrollbarVars._scrollbar[0])
                 return;
               refreshScrollbarHandleLength(isHorizontal);
               refreshScrollbarHandleOffset(isHorizontal);
@@ -47719,22 +47719,22 @@ var OverlayScrollbars$1 = { exports: {} };
           var mouseDownSize = {};
           var mouseDownInvertedScale = {};
           var reconnectMutationObserver;
-          function documentDragMove(event2) {
-            if (onMouseTouchDownContinue(event2)) {
-              var pageOffset = getCoordinates(event2);
+          function documentDragMove(event) {
+            if (onMouseTouchDownContinue(event)) {
+              var pageOffset = getCoordinates(event);
               var hostElementCSS = {};
               if (_resizeHorizontal || _resizeBoth)
                 hostElementCSS[_strWidth] = mouseDownSize.w + (pageOffset.x - mouseDownPosition.x) * mouseDownInvertedScale.x;
               if (_resizeVertical || _resizeBoth)
                 hostElementCSS[_strHeight] = mouseDownSize.h + (pageOffset.y - mouseDownPosition.y) * mouseDownInvertedScale.y;
               _hostElement.css(hostElementCSS);
-              COMPATIBILITY.stpP(event2);
+              COMPATIBILITY.stpP(event);
             } else {
-              documentMouseTouchUp(event2);
+              documentMouseTouchUp(event);
             }
           }
-          function documentMouseTouchUp(event2) {
-            var eventIsTrusted = event2 !== undefined$1;
+          function documentMouseTouchUp(event) {
+            var eventIsTrusted = event !== undefined$1;
             setupResponsiveEventListener(_documentElement, [_strSelectStartEvent, _strMouseTouchMoveEvent, _strMouseTouchUpEvent], [documentOnSelectStart, documentDragMove, documentMouseTouchUp], true);
             removeClass3(_bodyElement, _classNameDragging);
             if (_scrollbarCornerElement.releaseCapture)
@@ -47746,21 +47746,21 @@ var OverlayScrollbars$1 = { exports: {} };
             }
             reconnectMutationObserver = false;
           }
-          function onMouseTouchDownContinue(event2) {
-            var originalEvent = event2.originalEvent || event2;
+          function onMouseTouchDownContinue(event) {
+            var originalEvent = event.originalEvent || event;
             var isTouchEvent = originalEvent.touches !== undefined$1;
-            return _sleeping || _destroyed ? false : COMPATIBILITY.mBtn(event2) === 1 || isTouchEvent;
+            return _sleeping || _destroyed ? false : COMPATIBILITY.mBtn(event) === 1 || isTouchEvent;
           }
-          function getCoordinates(event2) {
-            return _msieVersion && insideIFrame ? { x: event2.screenX, y: event2.screenY } : COMPATIBILITY.page(event2);
+          function getCoordinates(event) {
+            return _msieVersion && insideIFrame ? { x: event.screenX, y: event.screenY } : COMPATIBILITY.page(event);
           }
-          addDestroyEventListener(_scrollbarCornerElement, _strMouseTouchDownEvent, function(event2) {
-            if (onMouseTouchDownContinue(event2) && !_resizeNone) {
+          addDestroyEventListener(_scrollbarCornerElement, _strMouseTouchDownEvent, function(event) {
+            if (onMouseTouchDownContinue(event) && !_resizeNone) {
               if (_mutationObserversConnected) {
                 reconnectMutationObserver = true;
                 disconnectMutationObservers();
               }
-              mouseDownPosition = getCoordinates(event2);
+              mouseDownPosition = getCoordinates(event);
               mouseDownSize.w = _hostElementNative[LEXICON.oW] - (!_isBorderBox ? _paddingX : 0);
               mouseDownSize.h = _hostElementNative[LEXICON.oH] - (!_isBorderBox ? _paddingY : 0);
               mouseDownInvertedScale = getHostElementInvertedScale();
@@ -47768,17 +47768,17 @@ var OverlayScrollbars$1 = { exports: {} };
               addClass2(_bodyElement, _classNameDragging);
               if (_scrollbarCornerElement.setCapture)
                 _scrollbarCornerElement.setCapture();
-              COMPATIBILITY.prvD(event2);
-              COMPATIBILITY.stpP(event2);
+              COMPATIBILITY.prvD(event);
+              COMPATIBILITY.stpP(event);
             }
           });
         }
-        function dispatchCallback(name2, args, dependent) {
+        function dispatchCallback(name, args, dependent) {
           if (dependent === false)
             return;
           if (_initialized) {
-            var callback = _currentPreparedOptions.callbacks[name2];
-            var extensionOnName = name2;
+            var callback = _currentPreparedOptions.callbacks[name];
+            var extensionOnName = name;
             var ext;
             if (extensionOnName.substr(0, 2) === "on")
               extensionOnName = extensionOnName.substr(2, 1).toLowerCase() + extensionOnName.substr(3);
@@ -47790,7 +47790,7 @@ var OverlayScrollbars$1 = { exports: {} };
                 ext.on(extensionOnName, args);
             });
           } else if (!_destroyed)
-            _callbacksInitQeueue.push({ n: name2, a: args });
+            _callbacksInitQeueue.push({ n: name, a: args });
         }
         function setTopRightBottomLeft(targetCSSObject, prefix, values2) {
           prefix = prefix || _strEmpty;
@@ -47822,7 +47822,7 @@ var OverlayScrollbars$1 = { exports: {} };
           var result = [];
           var strResult;
           var valueArray;
-          var i2 = 0;
+          var i = 0;
           var j;
           var splitCssStyleByComma = function(str) {
             strResult = [];
@@ -47834,23 +47834,23 @@ var OverlayScrollbars$1 = { exports: {} };
             }
             return strResult;
           };
-          for (; i2 < properties[LEXICON.l]; i2++) {
-            valueArray = splitCssStyleByComma(element.css(transitionStr + "-" + properties[i2]));
+          for (; i < properties[LEXICON.l]; i++) {
+            valueArray = splitCssStyleByComma(element.css(transitionStr + "-" + properties[i]));
             for (j = 0; j < valueArray[LEXICON.l]; j++)
               result[j] = (result[j] ? result[j] + _strSpace : _strEmpty) + valueArray[j];
           }
           return result.join(", ");
         }
         function createHostClassNameRegExp(withCurrClassNameOption, withOldClassNameOption) {
-          var i2;
+          var i;
           var split;
           var appendix;
           var appendClasses = function(classes, condition) {
             appendix = "";
             if (condition && typeof classes == TYPES.s) {
               split = classes.split(_strSpace);
-              for (i2 = 0; i2 < split[LEXICON.l]; i2++)
-                appendix += "|" + split[i2] + "$";
+              for (i = 0; i < split[LEXICON.l]; i++)
+                appendix += "|" + split[i] + "$";
             }
             return appendix;
           };
@@ -47872,15 +47872,15 @@ var OverlayScrollbars$1 = { exports: {} };
         function getArrayDifferences(a1, a2) {
           var a = [];
           var diff = [];
-          var i2;
+          var i;
           var k;
-          for (i2 = 0; i2 < a1.length; i2++)
-            a[a1[i2]] = true;
-          for (i2 = 0; i2 < a2.length; i2++) {
-            if (a[a2[i2]])
-              delete a[a2[i2]];
+          for (i = 0; i < a1.length; i++)
+            a[a1[i]] = true;
+          for (i = 0; i < a2.length; i++) {
+            if (a[a2[i]])
+              delete a[a2[i]];
             else
-              a[a2[i2]] = true;
+              a[a2[i]] = true;
           }
           for (k in a)
             diff.push(k);
@@ -47904,11 +47904,11 @@ var OverlayScrollbars$1 = { exports: {} };
           var cursorRow = textareaCurrentCursorRowSplit[LEXICON.l];
           var cursorCol = textareaCurrentCursorRowSplit[textareaCurrentCursorRowSplit[LEXICON.l] - 1][LEXICON.l];
           var rowCols;
-          var i2;
-          for (i2 = 0; i2 < textareaRowSplit[LEXICON.l]; i2++) {
-            rowCols = textareaRowSplit[i2][LEXICON.l];
+          var i;
+          for (i = 0; i < textareaRowSplit[LEXICON.l]; i++) {
+            rowCols = textareaRowSplit[i][LEXICON.l];
             if (rowCols > textareaLastCol) {
-              widestRow = i2 + 1;
+              widestRow = i + 1;
               textareaLastCol = rowCols;
             }
           }
@@ -47946,13 +47946,13 @@ var OverlayScrollbars$1 = { exports: {} };
         }
         function getObjectPropVal(obj, path) {
           var splits = path.split(_strDot);
-          var i2 = 0;
+          var i = 0;
           var val;
-          for (; i2 < splits.length; i2++) {
-            if (!obj[LEXICON.hOP](splits[i2]))
+          for (; i < splits.length; i++) {
+            if (!obj[LEXICON.hOP](splits[i]))
               return;
-            val = obj[splits[i2]];
-            if (i2 < splits.length && type(val) == TYPES.o)
+            val = obj[splits[i]];
+            if (i < splits.length && type(val) == TYPES.o)
               obj = val;
           }
           return val;
@@ -47960,11 +47960,11 @@ var OverlayScrollbars$1 = { exports: {} };
         function setObjectPropVal(obj, path, val) {
           var splits = path.split(_strDot);
           var splitsLength = splits.length;
-          var i2 = 0;
+          var i = 0;
           var extendObj = {};
           var extendObjRoot = extendObj;
-          for (; i2 < splitsLength; i2++)
-            extendObj = extendObj[splits[i2]] = i2 + 1 < splitsLength ? {} : val;
+          for (; i < splitsLength; i++)
+            extendObj = extendObj[splits[i]] = i + 1 < splitsLength ? {} : val;
           FRAMEWORK.extend(obj, extendObjRoot, true);
         }
         function eachUpdateOnLoad(action) {
@@ -48096,8 +48096,8 @@ var OverlayScrollbars$1 = { exports: {} };
           setupScrollbarsDOM(true);
           setupScrollbarCornerDOM(true);
           setupStructureDOM(true);
-          for (var i2 = 0; i2 < _updateOnLoadElms[LEXICON.l]; i2++)
-            FRAMEWORK(_updateOnLoadElms[i2]).off(_updateOnLoadEventName, updateOnLoadCallback);
+          for (var i = 0; i < _updateOnLoadElms[LEXICON.l]; i++)
+            FRAMEWORK(_updateOnLoadElms[i]).off(_updateOnLoadEventName, updateOnLoadCallback);
           _updateOnLoadElms = undefined$1;
           _destroyed = true;
           _sleeping = true;
@@ -48161,7 +48161,7 @@ var OverlayScrollbars$1 = { exports: {} };
           var coordinatesOperators = ["+=", "-=", "*=", "/="];
           var durationIsObject = type(duration2) == TYPES.o;
           var completeCallback = durationIsObject ? duration2.complete : complete;
-          var i2;
+          var i;
           var finalScroll = {};
           var specialEasing = {};
           var doScrollLeft;
@@ -48198,8 +48198,8 @@ var OverlayScrollbars$1 = { exports: {} };
             completeCallback();
           };
           function checkSettingsStringValue(currValue, allowedValues) {
-            for (i2 = 0; i2 < allowedValues[strLength]; i2++) {
-              if (currValue === allowedValues[i2])
+            for (i = 0; i < allowedValues[strLength]; i++) {
+              if (currValue === allowedValues[i])
                 return true;
             }
             return false;
@@ -48210,9 +48210,9 @@ var OverlayScrollbars$1 = { exports: {} };
             if (COMPATIBILITY.isA(coordinates2))
               return isX ? coordinates2[0] : coordinates2[1];
             else if (type(coordinates2) == TYPES.o) {
-              for (i2 = 0; i2 < coordinateProps[strLength]; i2++)
-                if (coordinateProps[i2] in coordinates2)
-                  return coordinates2[coordinateProps[i2]];
+              for (i = 0; i < coordinateProps[strLength]; i++)
+                if (coordinateProps[i] in coordinates2)
+                  return coordinates2[coordinateProps[i]];
             }
           }
           function getFinalScroll(isX, rawScroll) {
@@ -48227,7 +48227,45 @@ var OverlayScrollbars$1 = { exports: {} };
             var isRTLisX = _isRTL && isX;
             var normalizeShortcuts = isRTLisX && _rtlScrollBehavior.n && !normalizeRTL;
             var strReplace = "replace";
-            var evalFunc = eval;
+            var evalFunc = function(expression) {
+              expression = String(expression);
+              if (/[^0-9eE.+\-*\/()\s]/.test(expression) || /\+\+|--/.test(expression)) {
+                return NaN;
+              }
+              var tokens = expression.match(/(?:\d+\.?\d*|\.\d+)(?:[eE][+-]?\d+)?|[-+*\/()]/g) || [];
+              if (tokens.join("") !== expression.replace(/\s+/g, "")) {
+                return NaN;
+              }
+              var position = 0;
+              var parseFactor = function() {
+                var token = tokens[position++];
+                if (token === "-")
+                  return -parseFactor();
+                if (token === "+")
+                  return parseFactor();
+                if (token === "(") {
+                  var inner = parseExpression();
+                  return tokens[position++] === ")" ? inner : NaN;
+                }
+                return parseFloat(token);
+              };
+              var parseTerm = function() {
+                var value = parseFactor();
+                while (tokens[position] === "*" || tokens[position] === "/") {
+                  value = tokens[position++] === "*" ? value * parseFactor() : value / parseFactor();
+                }
+                return value;
+              };
+              var parseExpression = function() {
+                var value = parseTerm();
+                while (tokens[position] === "+" || tokens[position] === "-") {
+                  value = tokens[position++] === "+" ? value + parseTerm() : value - parseTerm();
+                }
+                return value;
+              };
+              var result = parseExpression();
+              return position === tokens.length ? result : NaN;
+            };
             var possibleOperator;
             if (isString2) {
               if (rawScroll[strLength] > 2) {
@@ -48284,8 +48322,8 @@ var OverlayScrollbars$1 = { exports: {} };
               else {
                 if (valueArrLength === 1)
                   value[1] = defaultValue;
-                for (i2 = 0; i2 < valueArrLength; i2++) {
-                  valueArrItem = value[i2];
+                for (i = 0; i < valueArrLength; i++) {
+                  valueArrItem = value[i];
                   if (type(valueArrItem) != valueInternalType || !checkSettingsStringValue(valueArrItem, allowedValues)) {
                     value = resultDefault;
                     break;
@@ -48303,13 +48341,13 @@ var OverlayScrollbars$1 = { exports: {} };
             var currValue;
             var currValueType;
             var valueDirections = [_strTop, _strRight, _strBottom, _strLeft];
-            for (i2 = 0; i2 < marginTopRightBottomLeftArray[strLength]; i2++) {
-              if (i2 === valueDirections[strLength])
+            for (i = 0; i < marginTopRightBottomLeftArray[strLength]; i++) {
+              if (i === valueDirections[strLength])
                 break;
-              currValue = marginTopRightBottomLeftArray[i2];
+              currValue = marginTopRightBottomLeftArray[i];
               currValueType = type(currValue);
               if (currValueType == TYPES.b)
-                result.push(currValue ? parseToZeroOrNumber(finalElement.css(_strMarginMinus + valueDirections[i2])) : 0);
+                result.push(currValue ? parseToZeroOrNumber(finalElement.css(_strMarginMinus + valueDirections[i])) : 0);
               else
                 result.push(currValueType == TYPES.n ? currValue : 0);
             }
@@ -48319,7 +48357,7 @@ var OverlayScrollbars$1 = { exports: {} };
             var margin = coordinatesIsElementObj ? coordinates.margin : 0;
             var axis = coordinatesIsElementObj ? coordinates.axis : 0;
             var scroll = coordinatesIsElementObj ? coordinates.scroll : 0;
-            var block2 = coordinatesIsElementObj ? coordinates.block : 0;
+            var block = coordinatesIsElementObj ? coordinates.block : 0;
             var marginDefault = [0, 0, 0, 0];
             var marginType = type(margin);
             var marginLength;
@@ -48341,7 +48379,7 @@ var OverlayScrollbars$1 = { exports: {} };
                 margin = marginDefault;
               settingsAxis = checkSettingsStringValue(axis, elementObjSettingsAxisValues) ? axis : "xy";
               settingsScroll = getPerAxisValue(scroll, TYPES.s, strAlways, elementObjSettingsScrollValues);
-              settingsBlock = getPerAxisValue(block2, TYPES.s, strBegin, elementObjSettingsBlockValues);
+              settingsBlock = getPerAxisValue(block, TYPES.s, strBegin, elementObjSettingsBlockValues);
               settingsMargin = margin;
               var viewportScroll = {
                 l: _scrollHorizontalInfo._currentScroll,
@@ -48506,17 +48544,17 @@ var OverlayScrollbars$1 = { exports: {} };
         _base.ext = function(extName) {
           var result;
           var privateMethods = _extensionsPrivateMethods.split(" ");
-          var i2 = 0;
+          var i = 0;
           if (type(extName) == TYPES.s) {
             if (_extensions[LEXICON.hOP](extName)) {
               result = extendDeep({}, _extensions[extName]);
-              for (; i2 < privateMethods.length; i2++)
-                delete result[privateMethods[i2]];
+              for (; i < privateMethods.length; i++)
+                delete result[privateMethods[i]];
             }
           } else {
             result = {};
-            for (i2 in _extensions)
-              result[i2] = extendDeep({}, _base.ext(i2));
+            for (i in _extensions)
+              result[i] = extendDeep({}, _base.ext(i));
           }
           return result;
         };
@@ -48671,13 +48709,13 @@ var OverlayScrollbars$1 = { exports: {} };
         initOverlayScrollbarsStatics();
         if (pluginTargetElements[LEXICON.l] > 0) {
           if (optsIsPlainObj) {
-            FRAMEWORK.each(pluginTargetElements, function(i2, v) {
+            FRAMEWORK.each(pluginTargetElements, function(i, v) {
               inst = v;
               if (inst !== undefined$1)
                 arr.push(OverlayScrollbarsInstance(inst, options2, extensions, _pluginsGlobals, _pluginsAutoUpdateLoop));
             });
           } else {
-            FRAMEWORK.each(pluginTargetElements, function(i2, v) {
+            FRAMEWORK.each(pluginTargetElements, function(i, v) {
               inst = INSTANCES(v);
               if (options2 === "!" && _plugin.valid(inst) || COMPATIBILITY.type(options2) == TYPES.f && options2(v, inst))
                 arr.push(inst);
@@ -48708,7 +48746,7 @@ var OverlayScrollbars$1 = { exports: {} };
       _plugin.extension = function(extensionName, extension, defaultOptions) {
         var extNameTypeString = COMPATIBILITY.type(extensionName) == TYPES.s;
         var argLen = arguments[LEXICON.l];
-        var i2 = 0;
+        var i = 0;
         if (argLen < 1 || !extNameTypeString) {
           return FRAMEWORK.extend(true, { length: _pluginsExtensions[LEXICON.l] }, _pluginsExtensions);
         } else if (extNameTypeString) {
@@ -48719,12 +48757,12 @@ var OverlayScrollbars$1 = { exports: {} };
               defaultOptions
             });
           } else {
-            for (; i2 < _pluginsExtensions[LEXICON.l]; i2++) {
-              if (_pluginsExtensions[i2].name === extensionName) {
+            for (; i < _pluginsExtensions[LEXICON.l]; i++) {
+              if (_pluginsExtensions[i].name === extensionName) {
                 if (argLen > 1)
-                  _pluginsExtensions.splice(i2, 1);
+                  _pluginsExtensions.splice(i, 1);
                 else
-                  return FRAMEWORK.extend(true, {}, _pluginsExtensions[i2]);
+                  return FRAMEWORK.extend(true, {}, _pluginsExtensions[i]);
               }
             }
           }
@@ -48768,9 +48806,9 @@ function __rest(s, e) {
     if (Object.prototype.hasOwnProperty.call(s, p) && e.indexOf(p) < 0)
       t2[p] = s[p];
   if (s != null && typeof Object.getOwnPropertySymbols === "function")
-    for (var i2 = 0, p = Object.getOwnPropertySymbols(s); i2 < p.length; i2++) {
-      if (e.indexOf(p[i2]) < 0 && Object.prototype.propertyIsEnumerable.call(s, p[i2]))
-        t2[p[i2]] = s[p[i2]];
+    for (var i = 0, p = Object.getOwnPropertySymbols(s); i < p.length; i++) {
+      if (e.indexOf(p[i]) < 0 && Object.prototype.propertyIsEnumerable.call(s, p[i]))
+        t2[p[i]] = s[p[i]];
     }
   return t2;
 }
@@ -48813,7 +48851,7 @@ function mergeHostClassNames(osInstance, className) {
   if (OverlayScrollbars.valid(osInstance)) {
     const { host } = osInstance.getElements();
     const regex = new RegExp(`(^os-host([-_].+|)$)|${osInstance.options().className.replace(/\s/g, "$|")}$`, "g");
-    const osClassNames = host.className.split(" ").filter((name2) => name2.match(regex)).join(" ");
+    const osClassNames = host.className.split(" ").filter((name) => name.match(regex)).join(" ");
     host.className = `${osClassNames} ${className || ""}`;
   }
 }
@@ -48888,11 +48926,11 @@ function ConfigurationDrawer({
   compact
 }) {
   const refWrapper = useRef(null);
-  const { focusIdx: focusIdx2, setFocusIdx } = useFocusIdx();
+  const { focusIdx, setFocusIdx } = useFocusIdx();
   const onClose = useCallback(() => {
     setFocusIdx("");
   }, [setFocusIdx]);
-  const visible = Boolean(focusIdx2);
+  const visible = Boolean(focusIdx);
   return useMemo(() => {
     return /* @__PURE__ */ React__default.createElement(React__default.Fragment, null, /* @__PURE__ */ React__default.createElement("div", {
       ref: refWrapper,
@@ -49030,7 +49068,7 @@ const StandardLayout = (props) => {
     showConfigurationsPanel = true,
     categories = defaultCategories
   } = props;
-  const { focusIdx: focusIdx2, setFocusIdx } = useFocusIdx();
+  const { focusIdx, setFocusIdx } = useFocusIdx();
   const { initialized } = useEditorContext();
   const shadowRoot = getShadowRoot();
   useEffect(() => {
@@ -49062,7 +49100,7 @@ const StandardLayout = (props) => {
   }, props.children), !compact && showEditPanel && /* @__PURE__ */ React__default.createElement(EditPanel, null), initialized && !showConfigurationsPanel && /* @__PURE__ */ React__default.createElement(SelectionRangeProvider, null, /* @__PURE__ */ React__default.createElement(PresetColorsProvider, null, /* @__PURE__ */ React__default.createElement("div", {
     style: { position: "absolute" }
   }, /* @__PURE__ */ React__default.createElement(RichTextField, {
-    idx: focusIdx2
+    idx: focusIdx
   })), !!shadowRoot && ReactDOM.createPortal(/* @__PURE__ */ React__default.createElement("style", null, `
                         .email-block [contentEditable="true"],
                         .email-block [contentEditable="true"] * {
