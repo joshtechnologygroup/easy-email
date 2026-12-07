@@ -39,3 +39,9 @@
     pointer-events: none;
   }
 }
+
+// Keyboard focus looks like hover. Kept in its own rule so browsers without :focus-visible
+// (iOS < 15.4) still apply the hover and selected styles above.
+.easy-email-editor-tabItem button:focus-visible {
+  color: rgb(var(--primary-6, #1890ff));
+}
