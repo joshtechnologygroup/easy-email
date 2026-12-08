@@ -6912,6 +6912,8 @@ const Button = (props) => {
     onClick: props.onClick,
     className: classnames("easy-email-editor-button", props.noBorder && "easy-email-editor-noBorder"),
     title: props.title,
+    "aria-label": props.ariaLabel,
+    "aria-pressed": props.ariaPressed,
     disabled: props.disabled,
     type: "button"
   }, props.children);
@@ -8165,17 +8167,26 @@ const Tabs = (props) => {
   }, /* @__PURE__ */ React.createElement(Stack, {
     distribution: "equalSpacing",
     alignment: "center"
+  }, /* @__PURE__ */ React.createElement("div", {
+    role: "group",
+    "aria-label": props.ariaLabel
   }, /* @__PURE__ */ React.createElement(Stack, {
     alignment: "center"
   }, React.Children.map(props.children, (item, index2) => {
+    const isActive = !activeTab && index2 === 0 || activeTab === item.key;
     return /* @__PURE__ */ React.createElement("div", {
       key: item.key,
       onClick: () => onClick(item.key),
-      className: classnames("easy-email-editor-tabItem", !activeTab && index2 === 0 && "easy-email-editor-tabActiveItem", activeTab === item.key && "easy-email-editor-tabActiveItem")
+      className: classnames("easy-email-editor-tabItem", isActive && "easy-email-editor-tabActiveItem")
     }, /* @__PURE__ */ React.createElement(Button, {
-      noBorder: true
-    }, item.props.tab));
-  })), props.tabBarMiddleContent, props.tabBarExtraContent)), React.Children.map(props.children, (item, index2) => {
+      noBorder: true,
+      title: item.props.label,
+      ariaLabel: item.props.label,
+      ariaPressed: isActive
+    }, item.props.label ? /* @__PURE__ */ React.createElement("div", {
+      "aria-hidden": "true"
+    }, item.props.tab) : item.props.tab));
+  }))), props.tabBarMiddleContent, props.tabBarExtraContent)), React.Children.map(props.children, (item, index2) => {
     const visible = !activeTab && index2 === 0 || item.key === activeTab;
     return /* @__PURE__ */ React.createElement("div", {
       style: {
@@ -8221,6 +8232,7 @@ const EmailEditor = () => {
         }, /* @__PURE__ */ React.createElement(IconFont, {
           iconName: "icon-editor"
         })),
+        label: "Edit",
         key: ActiveTabKeys.EDIT
       }, /* @__PURE__ */ React.createElement(EditEmailPreview, null))
     ] : [],
@@ -8231,6 +8243,7 @@ const EmailEditor = () => {
       }, /* @__PURE__ */ React.createElement(IconFont, {
         iconName: "icon-desktop"
       })),
+      label: "Desktop preview",
       key: ActiveTabKeys.PC
     }, /* @__PURE__ */ React.createElement(DesktopEmailPreview, null)),
     /* @__PURE__ */ React.createElement(TabPane, {
@@ -8240,6 +8253,7 @@ const EmailEditor = () => {
       }, /* @__PURE__ */ React.createElement(IconFont, {
         iconName: "icon-mobile"
       })),
+      label: "Mobile preview",
       key: ActiveTabKeys.MOBILE
     }, /* @__PURE__ */ React.createElement(MobileEmailPreview, null))
   ], [hideEditMode]);
@@ -8254,6 +8268,7 @@ const EmailEditor = () => {
       height: containerHeight
     }
   }, /* @__PURE__ */ React.createElement(Tabs, {
+    ariaLabel: "Email view",
     activeTab,
     onBeforeChange: onBeforeChangeTab,
     onChange: onChangeTab,

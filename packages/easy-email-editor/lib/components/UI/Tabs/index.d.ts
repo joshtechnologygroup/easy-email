@@ -9,9 +9,11 @@ export interface TabsProps {
     onBeforeChange?: (current: string, next: string) => boolean;
     defaultActiveTab?: string;
     activeTab?: string;
+    ariaLabel?: string;
 }
 export interface TabPaneProps {
     tab: React.ReactNode;
+    label?: string;
     key: string;
     style?: React.CSSProperties;
     className?: string;
